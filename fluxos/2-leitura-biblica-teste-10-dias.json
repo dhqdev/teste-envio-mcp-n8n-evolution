@@ -1,0 +1,3939 @@
+{
+ "name": "🧪 TESTE 10 dias · Leitura Bíblica (clone, pode apagar)",
+ "nodes": [
+  {
+   "parameters": {},
+   "id": "4045ef8d-36e7-4841-9179-ebeb860d2d8f",
+   "name": "▶️ Rodar manualmente (listar grupos / prévia / enviar agora)",
+   "type": "n8n-nodes-base.manualTrigger",
+   "typeVersion": 1,
+   "position": [
+    -880,
+    336
+   ]
+  },
+  {
+   "parameters": {
+    "rule": {
+     "interval": [
+      {
+       "field": "cronExpression",
+       "expression": "0 7 * * *"
+      }
+     ]
+    }
+   },
+   "id": "724d55c3-472d-4381-a495-920dc3913fd8",
+   "name": "⏰ Todo dia às 07:00",
+   "type": "n8n-nodes-base.scheduleTrigger",
+   "typeVersion": 1.2,
+   "position": [
+    -880,
+    -48
+   ]
+  },
+  {
+   "parameters": {
+    "assignments": {
+     "assignments": [
+      {
+       "id": "modo-agendado",
+       "name": "modo",
+       "type": "string",
+       "value": "agendado"
+      }
+     ]
+    },
+    "options": {}
+   },
+   "id": "f0b2017e-f681-4885-bd2e-3c27b47a24e4",
+   "name": "🏷️ Modo · Agendado",
+   "type": "n8n-nodes-base.set",
+   "typeVersion": 3.4,
+   "position": [
+    -656,
+    -48
+   ]
+  },
+  {
+   "parameters": {
+    "assignments": {
+     "assignments": [
+      {
+       "id": "cfg-instancia",
+       "name": "instancia_evolution",
+       "type": "string",
+       "value": "instancia_1, instancia_2, instancia_3"
+      },
+      {
+       "id": "cfg-admin",
+       "name": "admin_whatsapp",
+       "type": "string",
+       "value": "5511999999999"
+      },
+      {
+       "id": "cfg-g1-nome",
+       "name": "grupo1_nome",
+       "type": "string",
+       "value": "Estudo bíblico - ordem cronológica"
+      },
+      {
+       "id": "cfg-g1-jid",
+       "name": "grupo1_jid",
+       "type": "string",
+       "value": "ID_DO_GRUPO_3@g.us"
+      },
+      {
+       "id": "cfg-g1-inicio",
+       "name": "grupo1_inicio",
+       "type": "string",
+       "value": "2026-12-22"
+      },
+      {
+       "id": "cfg-g1-ativo",
+       "name": "grupo1_ativo",
+       "type": "boolean",
+       "value": true
+      },
+      {
+       "id": "cfg-g1-plano",
+       "name": "grupo1_plano",
+       "type": "string",
+       "value": "cronologica"
+      },
+      {
+       "id": "cfg-g2-nome",
+       "name": "grupo2_nome",
+       "type": "string",
+       "value": "Estudo bíblico - ordem alfabética"
+      },
+      {
+       "id": "cfg-g2-jid",
+       "name": "grupo2_jid",
+       "type": "string",
+       "value": "ID_DO_GRUPO_4@g.us"
+      },
+      {
+       "id": "cfg-g2-inicio",
+       "name": "grupo2_inicio",
+       "type": "string",
+       "value": "2026-12-22"
+      },
+      {
+       "id": "cfg-g2-ativo",
+       "name": "grupo2_ativo",
+       "type": "boolean",
+       "value": true
+      },
+      {
+       "id": "cfg-g2-plano",
+       "name": "grupo2_plano",
+       "type": "string",
+       "value": "alfabetica"
+      },
+      {
+       "id": "cfg-total",
+       "name": "total_dias",
+       "type": "number",
+       "value": 180
+      },
+      {
+       "id": "cfg-janela",
+       "name": "janela_minutos",
+       "type": "number",
+       "value": 25
+      },
+      {
+       "id": "cfg-gap-min",
+       "name": "intervalo_min_grupos",
+       "type": "number",
+       "value": 4
+      },
+      {
+       "id": "cfg-gap-max",
+       "name": "intervalo_max_grupos",
+       "type": "number",
+       "value": 12
+      },
+      {
+       "id": "cfg-assinatura",
+       "name": "assinatura",
+       "type": "string",
+       "value": "Nome da Pastora"
+      },
+      {
+       "id": "cfg-marcar",
+       "name": "marcar_todos",
+       "type": "boolean",
+       "value": false
+      },
+      {
+       "id": "cfg-relatorio",
+       "name": "relatorio_diario",
+       "type": "boolean",
+       "value": false
+      },
+      {
+       "id": "cfg-acao",
+       "name": "acao_manual",
+       "type": "string",
+       "value": "previa"
+      },
+      {
+       "id": "cfg-dia-previa",
+       "name": "dia_previa",
+       "type": "number",
+       "value": 70
+      },
+      {
+       "id": "cfg-audio",
+       "name": "audio_ativo",
+       "type": "boolean",
+       "value": true
+      },
+      {
+       "id": "cfg-modelo",
+       "name": "modelo_ia",
+       "type": "string",
+       "value": "openrouter/free"
+      },
+      {
+       "id": "cfg-tts-url",
+       "name": "tts_url",
+       "type": "string",
+       "value": "http://edge-tts:5050/v1/audio/speech"
+      },
+      {
+       "id": "cfg-voz",
+       "name": "voz_audio",
+       "type": "string",
+       "value": "pt-BR-FranciscaNeural"
+      },
+      {
+       "id": "cfg-vel",
+       "name": "velocidade_audio",
+       "type": "number",
+       "value": 1
+      },
+      {
+       "id": "cfg-som",
+       "name": "som_de_fundo",
+       "type": "string",
+       "value": "auto"
+      },
+      {
+       "id": "cfg-som-vol",
+       "name": "volume_do_som",
+       "type": "number",
+       "value": 30
+      }
+     ]
+    },
+    "includeOtherFields": true,
+    "options": {}
+   },
+   "id": "ddeaba20-5465-4e5e-a164-d5e7ad884acd",
+   "name": "⚙️ CONFIGURAÇÕES (edite aqui)",
+   "type": "n8n-nodes-base.set",
+   "typeVersion": 3.4,
+   "position": [
+    -320,
+    240
+   ]
+  },
+  {
+   "parameters": {
+    "rule": {
+     "interval": [
+      {
+       "field": "cronExpression",
+       "expression": "30 9 * * *"
+      },
+      {
+       "field": "cronExpression",
+       "expression": "0 11 * * *"
+      },
+      {
+       "field": "cronExpression",
+       "expression": "0 14 * * *"
+      },
+      {
+       "field": "cronExpression",
+       "expression": "0 16 * * *"
+      }
+     ]
+    }
+   },
+   "id": "ce6d754b-09b9-46e8-b633-fbb29d81c01a",
+   "name": "🔁 Repescagem às 09:30, 11:00, 14:00 e 16:00",
+   "type": "n8n-nodes-base.scheduleTrigger",
+   "typeVersion": 1.2,
+   "position": [
+    -880,
+    144
+   ]
+  },
+  {
+   "parameters": {
+    "assignments": {
+     "assignments": [
+      {
+       "id": "modo-repescagem",
+       "name": "modo",
+       "type": "string",
+       "value": "repescagem"
+      }
+     ]
+    },
+    "options": {}
+   },
+   "id": "9e4e9aca-f509-40c6-8c5f-42870792823d",
+   "name": "🏷️ Modo · Repescagem",
+   "type": "n8n-nodes-base.set",
+   "typeVersion": 3.4,
+   "position": [
+    -656,
+    144
+   ]
+  },
+  {
+   "parameters": {
+    "assignments": {
+     "assignments": [
+      {
+       "id": "modo-manual",
+       "name": "modo",
+       "type": "string",
+       "value": "manual"
+      }
+     ]
+    },
+    "options": {}
+   },
+   "id": "649de4d4-d4ca-4158-83ea-a93b35ec3c89",
+   "name": "🏷️ Modo · Manual",
+   "type": "n8n-nodes-base.set",
+   "typeVersion": 3.4,
+   "position": [
+    -656,
+    336
+   ]
+  },
+  {
+   "parameters": {},
+   "id": "14a44850-7722-4f2b-a71e-ba9e7ad88d82",
+   "name": "🚨 Se o fluxo falhar",
+   "type": "n8n-nodes-base.errorTrigger",
+   "typeVersion": 1,
+   "position": [
+    -880,
+    528
+   ]
+  },
+  {
+   "parameters": {
+    "assignments": {
+     "assignments": [
+      {
+       "id": "modo-erro",
+       "name": "modo",
+       "type": "string",
+       "value": "alerta_erro"
+      },
+      {
+       "id": "erro-msg",
+       "name": "erro_mensagem",
+       "type": "string",
+       "value": "={{ $json.execution?.error?.message ?? \"erro desconhecido\" }}"
+      },
+      {
+       "id": "erro-no",
+       "name": "erro_no",
+       "type": "string",
+       "value": "={{ $json.execution?.lastNodeExecuted ?? \"\" }}"
+      },
+      {
+       "id": "erro-url",
+       "name": "execucao_url",
+       "type": "string",
+       "value": "={{ $json.execution?.url ?? \"\" }}"
+      }
+     ]
+    },
+    "options": {}
+   },
+   "id": "d04beb70-d203-4529-8a2e-9e3ec28b4d42",
+   "name": "🏷️ Modo · Alerta de erro",
+   "type": "n8n-nodes-base.set",
+   "typeVersion": 3.4,
+   "position": [
+    -656,
+    528
+   ]
+  },
+  {
+   "parameters": {
+    "rules": {
+     "values": [
+      {
+       "conditions": {
+        "combinator": "and",
+        "conditions": [
+         {
+          "id": "5d8190e4-875d-49d9-9195-7a597ebb10a9",
+          "leftValue": "={{ $json.modo !== \"alerta_erro\" && !($json.modo === \"manual\" && /listar/i.test(String($json.acao_manual ?? \"\"))) }}",
+          "operator": {
+           "operation": "true",
+           "singleValue": true,
+           "type": "boolean"
+          },
+          "rightValue": ""
+         }
+        ],
+        "options": {
+         "caseSensitive": true,
+         "leftValue": "",
+         "typeValidation": "strict",
+         "version": 2
+        }
+       },
+       "renameOutput": true,
+       "outputKey": "Leitura do dia"
+      },
+      {
+       "conditions": {
+        "combinator": "and",
+        "conditions": [
+         {
+          "id": "90d41827-c895-489c-bdc3-f0145f48e00b",
+          "leftValue": "={{ $json.modo === \"manual\" && /listar/i.test(String($json.acao_manual ?? \"\")) }}",
+          "operator": {
+           "operation": "true",
+           "singleValue": true,
+           "type": "boolean"
+          },
+          "rightValue": ""
+         }
+        ],
+        "options": {
+         "caseSensitive": true,
+         "leftValue": "",
+         "typeValidation": "strict",
+         "version": 2
+        }
+       },
+       "renameOutput": true,
+       "outputKey": "Listar grupos"
+      },
+      {
+       "conditions": {
+        "combinator": "and",
+        "conditions": [
+         {
+          "id": "6bb6d7f5-c187-4852-b3f4-89bed4f373df",
+          "leftValue": "={{ $json.modo === \"alerta_erro\" }}",
+          "operator": {
+           "operation": "true",
+           "singleValue": true,
+           "type": "boolean"
+          },
+          "rightValue": ""
+         }
+        ],
+        "options": {
+         "caseSensitive": true,
+         "leftValue": "",
+         "typeValidation": "strict",
+         "version": 2
+        }
+       },
+       "renameOutput": true,
+       "outputKey": "Alerta de erro"
+      }
+     ]
+    },
+    "options": {}
+   },
+   "id": "2bb64699-2ca2-464c-bb75-b387991b6404",
+   "name": "🔀 Qual rotina?",
+   "type": "n8n-nodes-base.switch",
+   "typeVersion": 3.2,
+   "position": [
+    352,
+    240
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "combinator": "and",
+     "conditions": [
+      {
+       "leftValue": "={{ $now.setZone(\"America/Sao_Paulo\").toFormat(\"yyyy-MM-dd\") <= \"2026-12-31\" }}",
+       "operator": {
+        "operation": "true",
+        "singleValue": true,
+        "type": "boolean"
+       },
+       "rightValue": ""
+      }
+     ],
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 1
+     }
+    },
+    "options": {}
+   },
+   "id": "71ca13c0-a45b-4655-ac85-9a3c4bc30c91",
+   "name": "🧪 Só até 31/12 (fim do teste)",
+   "type": "n8n-nodes-base.filter",
+   "typeVersion": 2.2,
+   "position": [
+    656,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "combinator": "and",
+     "conditions": [
+      {
+       "leftValue": "={{ $json.enviar }}",
+       "operator": {
+        "operation": "true",
+        "singleValue": true,
+        "type": "boolean"
+       },
+       "rightValue": ""
+      }
+     ],
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 1
+     }
+    },
+    "options": {}
+   },
+   "id": "531acb0c-39e8-436c-ac92-7bc1fbf2eb11",
+   "name": "📮 Tem admin configurado?",
+   "type": "n8n-nodes-base.filter",
+   "typeVersion": 2.2,
+   "position": [
+    1232,
+    1280
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "messages-api",
+    "instanceName": "={{ $('📱 Número para os avisos').first().json.instancia }}",
+    "remoteJid": "={{ $json.admin }}",
+    "messageText": "={{ $json.texto }}",
+    "options_message": {
+     "delay": 1200,
+     "linkPreview": false
+    }
+   },
+   "id": "7d7b680e-785d-44a6-a0c5-3f3fed7a8559",
+   "name": "📲 Alerta para o admin",
+   "type": "n8n-nodes-evolution-api.evolutionApi",
+   "typeVersion": 1,
+   "position": [
+    1456,
+    1280
+   ],
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "evolutionApi": {
+     "name": "Evolution API"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "operation": "fetch-instances"
+   },
+   "id": "c2ce1166-db67-44ab-8db5-51ae2164ce47",
+   "name": "📡 Buscar instâncias (Evolution)",
+   "type": "n8n-nodes-evolution-api.evolutionApi",
+   "typeVersion": 1,
+   "position": [
+    912,
+    592
+   ],
+   "credentials": {
+    "evolutionApi": {
+     "name": "Evolution API"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "resource": "groups-api",
+    "operation": "fetch-groups",
+    "instanceName": "={{ $json.instancia }}",
+    "searchMethod": "fetchAll"
+   },
+   "id": "3a106d1a-6e43-463d-aee1-bff98641e91b",
+   "name": "👥 Buscar grupos",
+   "type": "n8n-nodes-evolution-api.evolutionApi",
+   "typeVersion": 1,
+   "position": [
+    1360,
+    592
+   ],
+   "credentials": {
+    "evolutionApi": {
+     "name": "Evolution API"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "operation": "get",
+    "dataTableId": {
+     "__rl": true,
+     "cachedResultName": "Leitura Bíblica · Plano 180 dias",
+     "mode": "id",
+     "value": "B1Gh33ouTwekAYmz"
+    },
+    "returnAll": true
+   },
+   "id": "006d8977-6409-49f6-afcf-c2c1e63c62b6",
+   "name": "📖 Ler plano cronológico",
+   "type": "n8n-nodes-base.dataTable",
+   "typeVersion": 1.1,
+   "position": [
+    960,
+    0
+   ],
+   "alwaysOutputData": true,
+   "executeOnce": true,
+   "retryOnFail": true,
+   "maxTries": 3,
+   "waitBetweenTries": 5000
+  },
+  {
+   "parameters": {
+    "operation": "get",
+    "dataTableId": {
+     "__rl": true,
+     "cachedResultName": "Leitura Bíblica · Plano 180 dias (ordem alfabética)",
+     "mode": "id",
+     "value": "5XqHt6H9D5uLkTKq"
+    },
+    "returnAll": true
+   },
+   "id": "6e441ea0-8105-4e9d-b110-c2f56b7edce7",
+   "name": "📖 Ler plano alfabético",
+   "type": "n8n-nodes-base.dataTable",
+   "typeVersion": 1.1,
+   "position": [
+    1184,
+    0
+   ],
+   "alwaysOutputData": true,
+   "executeOnce": true,
+   "retryOnFail": true,
+   "maxTries": 3,
+   "waitBetweenTries": 5000
+  },
+  {
+   "parameters": {
+    "operation": "get",
+    "dataTableId": {
+     "__rl": true,
+     "cachedResultName": "🧪 TESTE · Leitura Bíblica · Histórico (pode apagar)",
+     "mode": "id",
+     "value": "coo1zY6e9qmqQL4u"
+    },
+    "matchType": "allConditions",
+    "filters": {
+     "conditions": [
+      {
+       "keyName": "data",
+       "keyValue": "={{ $now.setZone(\"America/Sao_Paulo\").toFormat(\"yyyy-MM-dd\") }}"
+      }
+     ]
+    },
+    "returnAll": true
+   },
+   "id": "4cef0d45-4338-4ef5-828d-22da9f631797",
+   "name": "🗂️ Ler envios de hoje",
+   "type": "n8n-nodes-base.dataTable",
+   "typeVersion": 1.1,
+   "position": [
+    1408,
+    0
+   ],
+   "alwaysOutputData": true,
+   "executeOnce": true,
+   "retryOnFail": true,
+   "maxTries": 3,
+   "waitBetweenTries": 5000
+  },
+  {
+   "parameters": {
+    "resource": "Browser Rest Apis",
+    "operation": "Screenshot",
+    "timeout": 90000,
+    "blockAds": false,
+    "useCustomBody": true,
+    "customBody": "={{ $json.browserless_body }}",
+    "requestOptions": {}
+   },
+   "id": "41d0a724-9b78-4255-820b-27fb63ddc035",
+   "name": "📸 Renderizar imagem (Browserless)",
+   "type": "n8n-nodes-browserless.browserless",
+   "typeVersion": 2,
+   "position": [
+    4384,
+    0
+   ],
+   "retryOnFail": true,
+   "maxTries": 3,
+   "waitBetweenTries": 5000,
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "browserlessApi": {
+     "name": "Browserless"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "combinator": "and",
+     "conditions": [
+      {
+       "leftValue": "={{ $json.destino }}",
+       "operator": {
+        "operation": "notEmpty",
+        "singleValue": true,
+        "type": "string"
+       },
+       "rightValue": ""
+      }
+     ],
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 1
+     }
+    },
+    "options": {}
+   },
+   "id": "89781305-3e9a-4c9f-bc51-2a2510521b8f",
+   "name": "🎯 Tem destino?",
+   "type": "n8n-nodes-base.filter",
+   "typeVersion": 2.2,
+   "position": [
+    4832,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "combinator": "and",
+     "conditions": [
+      {
+       "leftValue": "={{ $json.enviar }}",
+       "operator": {
+        "operation": "true",
+        "singleValue": true,
+        "type": "boolean"
+       },
+       "rightValue": ""
+      }
+     ],
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 1
+     }
+    },
+    "options": {}
+   },
+   "id": "62368c68-d4f8-42fa-9c7c-9c5c12fc15fd",
+   "name": "📮 Enviar relatório?",
+   "type": "n8n-nodes-base.filter",
+   "typeVersion": 2.2,
+   "position": [
+    5568,
+    -288
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "messages-api",
+    "instanceName": "={{ $('📱 Rodízio: escolher o número').first().json.instancia }}",
+    "remoteJid": "={{ $json.admin }}",
+    "messageText": "={{ $json.texto }}",
+    "options_message": {
+     "delay": 1500,
+     "linkPreview": false
+    }
+   },
+   "id": "4aa0e6c2-af8e-4eaa-8f93-55d01c7f1158",
+   "name": "📲 Relatório para o admin",
+   "type": "n8n-nodes-evolution-api.evolutionApi",
+   "typeVersion": 1,
+   "position": [
+    5792,
+    -288
+   ],
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "evolutionApi": {
+     "name": "Evolution API"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "amount": "={{ $json.espera_seg }}"
+   },
+   "id": "386204de-6350-4558-8696-e57d016b836a",
+   "name": "⏳ Espera aleatória (anti-bloqueio)",
+   "type": "n8n-nodes-base.wait",
+   "typeVersion": 1.1,
+   "position": [
+    5408,
+    448
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "combinator": "and",
+     "conditions": [
+      {
+       "leftValue": "={{ $json.usar_imagem }}",
+       "operator": {
+        "operation": "true",
+        "singleValue": true,
+        "type": "boolean"
+       },
+       "rightValue": ""
+      }
+     ],
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 1
+     }
+    },
+    "options": {}
+   },
+   "id": "512be6d4-fde7-4a14-b1bf-236ca63168b4",
+   "name": "🧩 Imagem pronta?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    9216,
+    320
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "messages-api",
+    "operation": "send-image",
+    "instanceName": "={{ $json.instancia }}",
+    "remoteJid": "={{ $json.destino }}",
+    "media": "={{ $json.media_b64 }}",
+    "caption": "={{ $json.legenda }}",
+    "options_message": {
+     "delay": "={{ $json.delay_ms }}",
+     "mentions": {
+      "mentionsSettings": {
+       "mentionsEveryOne": "={{ $json.marcar_todos }}"
+      }
+     }
+    }
+   },
+   "id": "6a7a91c2-9ccc-4f60-9cdc-227ee290fe59",
+   "name": "📤 Enviar imagem + legenda",
+   "type": "n8n-nodes-evolution-api.evolutionApi",
+   "typeVersion": 1,
+   "position": [
+    9440,
+    224
+   ],
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "evolutionApi": {
+     "name": "Evolution API"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "dataTableId": {
+     "__rl": true,
+     "cachedResultName": "🧪 TESTE · Leitura Bíblica · Histórico (pode apagar)",
+     "mode": "id",
+     "value": "coo1zY6e9qmqQL4u"
+    },
+    "columns": {
+     "attemptToConvertTypes": false,
+     "convertFieldsToString": false,
+     "mappingMode": "defineBelow",
+     "matchingColumns": [],
+     "schema": [
+      {
+       "defaultMatch": false,
+       "display": true,
+       "displayName": "data",
+       "id": "data",
+       "readOnly": false,
+       "removed": false,
+       "required": false,
+       "type": "string"
+      },
+      {
+       "defaultMatch": false,
+       "display": true,
+       "displayName": "grupo",
+       "id": "grupo",
+       "readOnly": false,
+       "removed": false,
+       "required": false,
+       "type": "string"
+      },
+      {
+       "defaultMatch": false,
+       "display": true,
+       "displayName": "grupo_nome",
+       "id": "grupo_nome",
+       "readOnly": false,
+       "removed": false,
+       "required": false,
+       "type": "string"
+      },
+      {
+       "defaultMatch": false,
+       "display": true,
+       "displayName": "dia",
+       "id": "dia",
+       "readOnly": false,
+       "removed": false,
+       "required": false,
+       "type": "number"
+      },
+      {
+       "defaultMatch": false,
+       "display": true,
+       "displayName": "leitura",
+       "id": "leitura",
+       "readOnly": false,
+       "removed": false,
+       "required": false,
+       "type": "string"
+      },
+      {
+       "defaultMatch": false,
+       "display": true,
+       "displayName": "status",
+       "id": "status",
+       "readOnly": false,
+       "removed": false,
+       "required": false,
+       "type": "string"
+      },
+      {
+       "defaultMatch": false,
+       "display": true,
+       "displayName": "enviado_em",
+       "id": "enviado_em",
+       "readOnly": false,
+       "removed": false,
+       "required": false,
+       "type": "string"
+      },
+      {
+       "defaultMatch": false,
+       "display": true,
+       "displayName": "modo",
+       "id": "modo",
+       "readOnly": false,
+       "removed": false,
+       "required": false,
+       "type": "string"
+      },
+      {
+       "defaultMatch": false,
+       "display": true,
+       "displayName": "mensagem_id",
+       "id": "mensagem_id",
+       "readOnly": false,
+       "removed": false,
+       "required": false,
+       "type": "string"
+      },
+      {
+       "defaultMatch": false,
+       "display": true,
+       "displayName": "detalhe",
+       "id": "detalhe",
+       "readOnly": false,
+       "removed": false,
+       "required": false,
+       "type": "string"
+      },
+      {
+       "defaultMatch": false,
+       "display": true,
+       "displayName": "audio",
+       "id": "audio",
+       "readOnly": false,
+       "removed": false,
+       "required": false,
+       "type": "string"
+      },
+      {
+       "defaultMatch": false,
+       "display": true,
+       "displayName": "plano",
+       "id": "plano",
+       "readOnly": false,
+       "removed": false,
+       "required": false,
+       "type": "string"
+      }
+     ],
+     "value": {
+      "audio": "={{ $json.audio_status }}",
+      "data": "={{ $json.hoje }}",
+      "detalhe": "={{ $json.detalhe }}",
+      "dia": "={{ $json.dia }}",
+      "enviado_em": "={{ $now.setZone(\"America/Sao_Paulo\").toFormat(\"yyyy-MM-dd HH:mm:ss\") }}",
+      "grupo": "={{ $json.chave }}",
+      "grupo_nome": "={{ $json.grupo_nome }}",
+      "leitura": "={{ $json.leitura }}",
+      "mensagem_id": "={{ $json.mensagem_id }}",
+      "modo": "={{ $json.modo }}",
+      "plano": "={{ $json.plano_nome }}",
+      "status": "={{ $json.envio_ok ? ($json.modo === \"previa\" ? \"previa\" : \"enviado\") : \"erro\" }}"
+     }
+    },
+    "options": {}
+   },
+   "id": "2c84417a-d232-45b3-916c-0bb1b7d6679f",
+   "name": "✍️ Registrar no histórico",
+   "type": "n8n-nodes-base.dataTable",
+   "typeVersion": 1.1,
+   "position": [
+    11232,
+    448
+   ],
+   "retryOnFail": true,
+   "maxTries": 3,
+   "waitBetweenTries": 5000,
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "options": {}
+   },
+   "id": "079196b4-e6a3-4f29-bed0-c6a249af84e4",
+   "name": "🔁 Um grupo por vez",
+   "type": "n8n-nodes-base.splitInBatches",
+   "typeVersion": 3,
+   "position": [
+    5184,
+    224
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "messages-api",
+    "instanceName": "={{ $json.instancia }}",
+    "remoteJid": "={{ $json.destino }}",
+    "messageText": "={{ $json.legenda }}",
+    "options_message": {
+     "delay": "={{ $json.delay_ms }}",
+     "mentions": {
+      "mentionsSettings": {
+       "mentionsEveryOne": "={{ $json.marcar_todos }}"
+      }
+     },
+     "linkPreview": false
+    }
+   },
+   "id": "eff8e4e6-2988-4d54-89d1-fc9aa52a35ce",
+   "name": "💬 Enviar só texto (plano B)",
+   "type": "n8n-nodes-evolution-api.evolutionApi",
+   "typeVersion": 1,
+   "position": [
+    9440,
+    416
+   ],
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "evolutionApi": {
+     "name": "Evolution API"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "combinator": "and",
+     "conditions": [
+      {
+       "leftValue": "={{ !$json.precisa_roteiro }}",
+       "operator": {
+        "operation": "true",
+        "singleValue": true,
+        "type": "boolean"
+       },
+       "rightValue": ""
+      }
+     ],
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 1
+     }
+    },
+    "options": {}
+   },
+   "id": "e2936976-02fb-44e6-95d9-532a0fd5e689",
+   "name": "📝 Já tem roteiro?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    1856,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "https://openrouter.ai/api/v1/chat/completions",
+    "authentication": "predefinedCredentialType",
+    "nodeCredentialType": "openRouterApi",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ $json.ia_body }}",
+    "options": {
+     "timeout": 180000
+    }
+   },
+   "id": "e3d40a91-94c3-4388-a152-71f012d94cae",
+   "name": "🤖 Escrever roteiro (OpenRouter grátis)",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    2080,
+    224
+   ],
+   "retryOnFail": true,
+   "maxTries": 3,
+   "waitBetweenTries": 5000,
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "openRouterApi": {
+     "name": "OpenRouter"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "combinator": "and",
+     "conditions": [
+      {
+       "leftValue": "={{ $json.roteiro_origem === \"ia\" ? $json.roteiro_audio : \"\" }}",
+       "operator": {
+        "operation": "notEmpty",
+        "singleValue": true,
+        "type": "string"
+       },
+       "rightValue": ""
+      }
+     ],
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 1
+     }
+    },
+    "options": {}
+   },
+   "id": "f533ffc4-de47-4a9d-93b9-59dad73b3541",
+   "name": "💾 Tem roteiro novo?",
+   "type": "n8n-nodes-base.filter",
+   "typeVersion": 2.2,
+   "position": [
+    2528,
+    432
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "combinator": "and",
+     "conditions": [
+      {
+       "leftValue": "={{ $json.plano === \"alfabetica\" }}",
+       "operator": {
+        "operation": "true",
+        "singleValue": true,
+        "type": "boolean"
+       },
+       "rightValue": ""
+      }
+     ],
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 1
+     }
+    },
+    "options": {}
+   },
+   "id": "ae952ca8-b90f-4204-a28b-495b5c895dae",
+   "name": "💾 Qual plano?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    2752,
+    432
+   ]
+  },
+  {
+   "parameters": {
+    "operation": "update",
+    "dataTableId": {
+     "__rl": true,
+     "cachedResultName": "Leitura Bíblica · Plano 180 dias",
+     "mode": "id",
+     "value": "B1Gh33ouTwekAYmz"
+    },
+    "matchType": "allConditions",
+    "filters": {
+     "conditions": [
+      {
+       "keyName": "dia",
+       "keyValue": "={{ $json.dia }}"
+      }
+     ]
+    },
+    "columns": {
+     "mappingMode": "defineBelow",
+     "schema": [
+      {
+       "canBeUsedToMatch": true,
+       "defaultMatch": false,
+       "display": true,
+       "displayName": "roteiro_audio",
+       "id": "roteiro_audio",
+       "required": false,
+       "type": "string"
+      }
+     ],
+     "value": {
+      "roteiro_audio": "={{ $json.roteiro_audio }}"
+     }
+    },
+    "options": {}
+   },
+   "id": "a0175708-3fb1-4935-871c-652b5af58cfc",
+   "name": "💾 Salvar roteiro (cronológico)",
+   "type": "n8n-nodes-base.dataTable",
+   "typeVersion": 1.1,
+   "position": [
+    2976,
+    528
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "operation": "update",
+    "dataTableId": {
+     "__rl": true,
+     "cachedResultName": "Leitura Bíblica · Plano 180 dias (ordem alfabética)",
+     "mode": "id",
+     "value": "5XqHt6H9D5uLkTKq"
+    },
+    "matchType": "allConditions",
+    "filters": {
+     "conditions": [
+      {
+       "keyName": "dia",
+       "keyValue": "={{ $json.dia }}"
+      }
+     ]
+    },
+    "columns": {
+     "mappingMode": "defineBelow",
+     "schema": [
+      {
+       "canBeUsedToMatch": true,
+       "defaultMatch": false,
+       "display": true,
+       "displayName": "roteiro_audio",
+       "id": "roteiro_audio",
+       "required": false,
+       "type": "string"
+      }
+     ],
+     "value": {
+      "roteiro_audio": "={{ $json.roteiro_audio }}"
+     }
+    },
+    "options": {}
+   },
+   "id": "1fb7973a-02db-48a3-bc12-fb521647b107",
+   "name": "💾 Salvar roteiro (alfabético)",
+   "type": "n8n-nodes-base.dataTable",
+   "typeVersion": 1.1,
+   "position": [
+    2976,
+    336
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {},
+   "id": "8235c38b-72cb-48a1-9819-cda32ca8eddd",
+   "name": "🔗 Juntar dias",
+   "type": "n8n-nodes-base.merge",
+   "typeVersion": 3.2,
+   "position": [
+    2976,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "combinator": "and",
+     "conditions": [
+      {
+       "leftValue": "={{ !!$json.audio_ativo && !!$json.tts_body }}",
+       "operator": {
+        "operation": "true",
+        "singleValue": true,
+        "type": "boolean"
+       },
+       "rightValue": ""
+      }
+     ],
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 1
+     }
+    },
+    "options": {}
+   },
+   "id": "2fc9ea3b-18ba-49cb-8a71-a3876b2b9265",
+   "name": "🎧 Precisa de áudio?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    5632,
+    448
+   ]
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "={{ $('⏳ Espera aleatória (anti-bloqueio)').first().json.tts_url }}",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ $('⏳ Espera aleatória (anti-bloqueio)').first().json.tts_body }}",
+    "options": {
+     "response": {
+      "response": {
+       "responseFormat": "file"
+      }
+     },
+     "timeout": 60000
+    }
+   },
+   "id": "fa0a0b9f-5f30-4462-929b-164dc467aab5",
+   "name": "🎧 Gerar áudio (voz edge-tts)",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    6304,
+    320
+   ],
+   "retryOnFail": true,
+   "maxTries": 3,
+   "waitBetweenTries": 5000,
+   "executeOnce": true,
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "combinator": "and",
+     "conditions": [
+      {
+       "leftValue": "={{ $json.enviar_audio }}",
+       "operator": {
+        "operation": "true",
+        "singleValue": true,
+        "type": "boolean"
+       },
+       "rightValue": ""
+      }
+     ],
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 1
+     }
+    },
+    "options": {}
+   },
+   "id": "82b6d451-f802-4c67-ad27-1a550d28f53c",
+   "name": "🎙️ Tem áudio?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    10336,
+    448
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "messages-api",
+    "operation": "send-audio",
+    "instanceName": "={{ $json.instancia }}",
+    "remoteJid": "={{ $json.destino }}",
+    "media": "={{ $('🛡️ Porteiro (confere tudo antes)').first().json.audio_b64 }}",
+    "options_message": {
+     "delay": "={{ $json.modo === \"previa\" ? 2000 : 5000 + Math.floor(Math.random() * 5000) }}"
+    }
+   },
+   "id": "defb6f23-99b5-4113-883d-f1fdace589c6",
+   "name": "🎙️ Enviar áudio",
+   "type": "n8n-nodes-evolution-api.evolutionApi",
+   "typeVersion": 1,
+   "position": [
+    10560,
+    320
+   ],
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "evolutionApi": {
+     "name": "Evolution API"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "combinator": "and",
+     "conditions": [
+      {
+       "leftValue": "={{ !$json.so_roteiro }}",
+       "operator": {
+        "operation": "true",
+        "singleValue": true,
+        "type": "boolean"
+       },
+       "rightValue": ""
+      }
+     ],
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 1
+     }
+    },
+    "options": {}
+   },
+   "id": "f46ec6c4-5b4f-4a91-bf2a-183e17d0fb3c",
+   "name": "🎯 Só os envios de hoje",
+   "type": "n8n-nodes-base.filter",
+   "typeVersion": 2.2,
+   "position": [
+    3264,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// 🩺 Avisa o admin quando algo nas CONFIGURAÇÕES ou nas tabelas impede um grupo de receber a leitura.\n// Só fala no envio das 07h. Se estiver tudo certo, não devolve nada (e nada é enviado).\nconst TZ = 'America/Sao_Paulo';\nconst cfg = $('⚙️ CONFIGURAÇÕES (edite aqui)').first().json;\nconst txt = (v) => String(v ?? '').trim();\nif (txt(cfg.modo) !== 'agendado') return [];\nconst sim = (v) => v === true || ['true', 'sim', 's', 'yes', '1'].includes(txt(v).toLowerCase());\n// Leitura válida = \"Livro 1–3; Livro 4\", com livro que existe na Bíblia. Qualquer coisa fora disso não vai para o grupo.\nconst LIVROS = /^(?:Gênesis|Êxodo|Levítico|Números|Deuteronômio|Josué|Juízes|Rute|[12] (?:Samuel|Reis|Crônicas|Coríntios|Tessalonicenses|Timóteo|Pedro)|[123] João|Esdras|Neemias|Ester|Jó|Salmos?|Provérbios|Eclesiastes|Cânticos|Cantares|Isaías|Jeremias|Lamentações|Ezequiel|Daniel|Os[eé]ias|Joel|Amós|Obadias|Jonas|Miqu[eé]ias|Naum|Habacuque|Sofonias|Ageu|Zacarias|Malaquias|Mateus|Marcos|Lucas|João|Atos|Romanos|Gálatas|Efésios|Filipenses|Colossenses|Tito|Filemom|Hebreus|Tiago|Judas|Apocalipse)$/i;\nconst leituraValida = (v) => { const p = txt(v).split(/;\\s*/).filter(Boolean); return p.length > 0 && p.every(x => { const m = x.trim().match(/^(.*?[^\\d\\s])(?:\\s+(\\d{1,3}(?:\\s*[–-]\\s*\\d{1,3})?(?:\\s*,\\s*\\d{1,3}(?:\\s*[–-]\\s*\\d{1,3})?)*))?$/); return !!m && LIVROS.test(m[1]) && (!!m[2] || /^(?:Obadias|Filemom|[23] João|Judas)$/i.test(m[1])); }); };\nconst diasDaTabela = (no) => {\n  try { return new Set($(no).all().map(i => i.json).filter(r => r && r.dia != null && leituraValida(r.leitura)).map(r => Number(r.dia))); } catch (e) { return new Set(); }\n};\nconst PLANOS = {\n  cronologica: { tabela: 'Leitura Bíblica · Plano 180 dias', dias: diasDaTabela('📖 Ler plano cronológico') },\n  alfabetica: { tabela: 'Leitura Bíblica · Plano 180 dias (ordem alfabética)', dias: diasDaTabela('📖 Ler plano alfabético') },\n};\nconst lerData = (v) => {\n  const s = txt(v);\n  if (!s) return null;\n  let d = DateTime.fromISO(s, { zone: TZ });\n  if (!d.isValid) d = DateTime.fromFormat(s, 'dd/MM/yyyy', { zone: TZ });\n  if (!d.isValid) d = DateTime.fromFormat(s, 'd/M/yyyy', { zone: TZ });\n  return d.isValid ? d.startOf('day') : null;\n};\nconst hoje = DateTime.now().setZone(TZ).startOf('day');\nconst total = Math.max(1, Number(cfg.total_dias) || 180);\nconst problemas = [];\nfor (const n of [1, 2]) {\n  const ativo = cfg[`grupo${n}_ativo`];\n  if (ativo !== undefined && !sim(ativo)) continue;\n  const nome = txt(cfg[`grupo${n}_nome`]) || `Grupo ${n}`;\n  const p = /alfa/i.test(txt(cfg[`grupo${n}_plano`])) ? 'alfabetica' : (/cron/i.test(txt(cfg[`grupo${n}_plano`])) ? 'cronologica' : (n === 2 ? 'alfabetica' : 'cronologica'));\n  const inicio = lerData(cfg[`grupo${n}_inicio`]);\n  if (!inicio) { problemas.push(`*${nome}*: a data de início está inválida (use AAAA-MM-DD ou DD/MM/AAAA)`); continue; }\n  const dia = Math.round(hoje.diff(inicio, 'days').days) + 1;\n  if (dia > total) continue;\n  if (!txt(cfg[`grupo${n}_jid`])) problemas.push(`*${nome}*: falta o JID do grupo`);\n  if (!PLANOS[p].dias.size) { problemas.push(`*${nome}*: a tabela \"${PLANOS[p].tabela}\" está vazia ou não foi lida`); continue; }\n  const faltam = [];\n  for (let d = Math.max(1, dia); d <= total; d++) if (!PLANOS[p].dias.has(d)) faltam.push(d);\n  if (faltam.length) problemas.push(`*${nome}*: na tabela \"${PLANOS[p].tabela}\" está faltando (ou mal escrita) a leitura do(s) dia(s) ${faltam.slice(0, 10).join(', ')}${faltam.length > 10 ? '…' : ''}`);\n}\nif (!problemas.length) return [];\nconst adminBruto = txt(cfg.admin_whatsapp);\nlet dig = adminBruto.replace(/\\D/g, '');\nif (dig.length === 10 || dig.length === 11) dig = `55${dig}`;\nconst admin = /@g\\.us$/i.test(adminBruto) ? '' : adminBruto.includes('@') ? adminBruto : (dig ? `${dig}@s.whatsapp.net` : '');\nif (!admin || !txt(cfg.instancia_evolution)) return []; // sem admin ou sem instância não há como avisar\nconst texto = ['🩺 *Leitura Bíblica: confira as configurações*', '', ...problemas.map(p => `⚠️ ${p}`), '', 'Enquanto isso não for corrigido, o grupo não recebe a leitura.'].join('\\n');\nreturn [{ json: { admin, texto, problemas } }];\n"
+   },
+   "id": "36193ce7-ade1-4fc2-9ab6-b567fea6f1a6",
+   "name": "🩺 Conferir configuração",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1632,
+    -208
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "jsCode": "// 🧯 Monta o alerta quando alguma execução de produção falha.\nconst TZ = 'America/Sao_Paulo';\nconst j = $input.first().json;\nconst txt = (v) => String(v ?? '').trim();\nconst adminBruto = txt(j.admin_whatsapp);\nlet digitos = adminBruto.replace(/\\D/g, '');\nif (digitos.length === 10 || digitos.length === 11) digitos = `55${digitos}`;\nconst admin = /@g\\.us$/i.test(adminBruto) ? '' : adminBruto.includes('@') ? adminBruto : (digitos ? `${digitos}@s.whatsapp.net` : '');\nconst agora = DateTime.now().setZone(TZ);\nconst REPESCAGENS = ['09:30', '11:00', '14:00', '16:00']; // iguais às do gatilho 🔁 Repescagem\nconst proxima = REPESCAGENS.find(h => h > agora.toFormat('HH:mm')) || '';\nconst L = [\n  '🚨 *Alerta · Leitura Bíblica*',\n  `_${agora.toFormat(\"dd/MM/yyyy 'às' HH:mm\")}_`,\n  '',\n  `O fluxo parou na etapa *${txt(j.erro_no) || 'desconhecida'}*.`,\n  `> ${txt(j.erro_mensagem).slice(0, 400) || 'sem mensagem de erro'}`,\n  '',\n  proxima\n    ? `🔁 Nada de errado foi para os grupos. Quem ainda não recebeu será tentado de novo às ${proxima}.`\n    : '⚠️ As repescagens de hoje já passaram. Para enviar ainda hoje, use *acao_manual = enviar_agora* e execute o fluxo.',\n];\nif (txt(j.execucao_url)) L.push('', `🔗 Detalhes: ${txt(j.execucao_url)}`);\nreturn [{ json: { admin, enviar: !!admin && txt(j.instancia_evolution) !== '', texto: L.join('\\n') } }];\n"
+   },
+   "id": "6478904c-47dd-4e78-bd08-81318ca6ac18",
+   "name": "🧯 Montar alerta",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1008,
+    1280
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// 🧾 Mostra as instâncias da Evolution e escolhe qual usar para buscar os grupos.\nconst cfg = $('⚙️ CONFIGURAÇÕES (edite aqui)').first().json;\nconst r = $input.first().json || {};\nif (r.success === false) throw new Error('Não consegui falar com a Evolution API: ' + ((r.error && (r.error.details || r.error.message)) || ''));\nconst bruto = Array.isArray(r.data) ? r.data : (r.data ? [r.data] : []);\nconst instancias = bruto.map(x => {\n  const i = (x && x.instance) || x || {};\n  return {\n    nome: i.instanceName || i.name || '',\n    status: i.connectionStatus || i.status || i.state || '',\n    numero: String(i.ownerJid || i.owner || i.number || '').split('@')[0],\n    perfil: i.profileName || '',\n  };\n}).filter(x => x.nome);\nconst desejada = String($('📱 Número para os avisos').first().json.instancia ?? '').trim();\nconst escolhida = desejada || ((instancias.find(i => i.status === 'open') || instancias[0] || {}).nome || '');\nif (!escolhida) throw new Error('Nenhuma instância encontrada na Evolution API.');\nreturn [{ json: { instancia: escolhida, veio_da_configuracao: !!desejada, instancias } }];\n"
+   },
+   "id": "6a6faa6a-b312-4467-9aa4-5c311e3b0c35",
+   "name": "🧾 Escolher instância",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1136,
+    592
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// 📋 Lista dos seus grupos. Copie o \"jid\" do grupo certo para as CONFIGURAÇÕES (grupo1_jid / grupo2_jid).\nconst r = $input.first().json || {};\nif (r.success === false) throw new Error('Não consegui listar os grupos: ' + ((r.error && (r.error.message || r.error.details)) || ''));\nconst instancia = $('🧾 Escolher instância').first().json.instancia;\nconst lista = Array.isArray(r.data) ? r.data : (r.data && Array.isArray(r.data.groups) ? r.data.groups : []);\nconst grupos = lista.map(g => ({\n  grupo: g.subject || g.name || '(sem nome)',\n  jid: g.id || g.jid || '',\n  participantes: g.size || (Array.isArray(g.participants) ? g.participants.length : null),\n  instancia,\n})).filter(g => g.jid.endsWith('@g.us'));\ngrupos.sort((a, b) => a.grupo.localeCompare(b.grupo, 'pt-BR'));\nif (!grupos.length) return [{ json: { aviso: `A instância \"${instancia}\" não está em nenhum grupo (ou está desconectada).`, instancia } }];\nreturn grupos.map(g => ({ json: g }));\n"
+   },
+   "id": "28d90f6d-b8b2-4c36-8c50-4195de2c668c",
+   "name": "📋 Lista de grupos (copie o JID)",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1584,
+    592
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// 📦 Um item por grupo, já com a imagem em base64 para a Evolution e o roteiro do áudio.\n// Se a arte falhar (em qualquer etapa), o envio vira \"só texto\" (plano B) para a leitura não deixar de chegar.\nconst leituras = $('🎯 Só os envios de hoje').all();\nconst cfg = $('⚙️ CONFIGURAÇÕES (edite aqui)').first().json;\nconst txt = (v) => String(v ?? '').trim();\nconst num = (v, d) => { const n = Number(v); return Number.isFinite(n) && txt(v) !== '' ? n : d; };\nconst instancia = txt(cfg.instancia_evolution);\n// 🌤️ Nas repescagens da tarde, a legenda e o áudio dizem \"Boa tarde\" no lugar de \"Bom dia\".\nconst tarde = DateTime.now().setZone('America/Sao_Paulo').hour >= 12;\nconst saudar = (s) => (tarde ? s.replace('Bom dia', 'Boa tarde').replace('🌅', '☀️') : s);\nconst itens = $input.all();\n// Só usa as imagens se vier exatamente uma por leitura: assim nunca troca a arte de um grupo pela do outro.\nconst confere = itens.length === leituras.length;\nconst saida = [];\nfor (let i = 0; i < leituras.length; i++) {\n  const d = leituras[i].json || {};\n  const it = (confere && itens[i]) || { json: {} };\n  const bin = it.binary && it.binary.data;\n  let media = '';\n  if (bin) {\n    try {\n      media = (await this.helpers.getBinaryDataBuffer(i, 'data')).toString('base64');\n    } catch (e) {\n      if (bin.data && String(bin.data).length > 200 && !bin.id) media = String(bin.data);\n    }\n  }\n  let erroImagem = '';\n  if (!media) {\n    const e = itens[0] && itens[0].json && (it.json.error || it.json.message || itens[0].json.error);\n    erroImagem = e ? String(typeof e === 'string' ? e : (e.message || JSON.stringify(e))).slice(0, 200) : 'a Browserless não devolveu a imagem';\n  }\n  const roteiro = d.audio_ativo ? saudar(txt(d.roteiro_audio)) : '';\n  const ttsBody = roteiro ? JSON.stringify({\n    model: 'tts-1',\n    input: roteiro,\n    voice: txt(cfg.voz_audio) || 'pt-BR-FranciscaNeural',\n    response_format: 'mp3',\n    speed: num(cfg.velocidade_audio, 1),\n  }) : '';\n  for (const e of (d.envios || [])) {\n    const item = {\n      json: {\n        modo: d.modo, hoje: d.hoje, plano: d.plano, plano_nome: d.plano_nome, dia: d.dia, total: d.total, leitura: d.leitura, tema: d.tema,\n        instancia,\n        chave: e.chave, grupo_nome: e.nome, destino: e.destino, ordem: e.ordem,\n        espera_seg: e.espera_seg, delay_ms: e.delay_ms, marcar_todos: !!e.marcar_todos, so_audio: !!e.so_audio,\n        legenda: saudar(txt(e.legenda)), tem_imagem: !!media, media_b64: media, erro_imagem: erroImagem,\n        audio_ativo: !!d.audio_ativo,\n        roteiro_audio: roteiro,\n        roteiro_origem: txt(d.roteiro_origem),\n        roteiro_erro: txt(d.roteiro_erro),\n        tts_url: txt(cfg.tts_url) || 'http://edge-tts:5050/v1/audio/speech',\n        tts_body: ttsBody,\n      },\n    };\n    if (bin) item.binary = { arte: bin };\n    saida.push(item);\n  }\n}\nsaida.sort((a, b) => a.json.ordem - b.json.ordem);\nreturn saida;\n"
+   },
+   "id": "cbd26989-c247-47d4-a359-fbb03fd5ef6b",
+   "name": "📦 Separar envios por grupo",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    4608,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// 📊 Resumo do dia para o seu WhatsApp (admin).\nconst TZ = 'America/Sao_Paulo';\nconst cfg = $('⚙️ CONFIGURAÇÕES (edite aqui)').first().json;\nconst prep = $('🧮 Preparar envios do dia').first().json;\nconst modo = prep.modo;\nif (modo === 'previa') return [];\nconst txt = (v) => String(v ?? '').trim();\nconst sim = (v) => v === true || ['true', 'sim', 's', 'yes', '1'].includes(txt(v).toLowerCase());\nconst adminDigitos = txt(cfg.admin_whatsapp);\nlet dig = adminDigitos.replace(/\\D/g, '');\nif (dig.length === 10 || dig.length === 11) dig = `55${dig}`;\nconst admin = /@g\\.us$/i.test(adminDigitos) ? '' : adminDigitos.includes('@') ? adminDigitos : (dig ? `${dig}@s.whatsapp.net` : '');\n\nconst linhas = $input.all().map(i => i.json).filter(r => r && r.grupo);\nconst hoje = DateTime.now().setZone(TZ);\nconst SEMANA = ['segunda-feira', 'terça-feira', 'quarta-feira', 'quinta-feira', 'sexta-feira', 'sábado', 'domingo'];\nconst REPESCAGENS = ['09:30', '11:00', '14:00', '16:00']; // iguais às do gatilho 🔁 Repescagem\nconst proxima = modo === 'enviar_agora' ? '' : (REPESCAGENS.find(h => h > hoje.toFormat('HH:mm')) || '');\nconst nomesModo = { agendado: 'envio das 07h', repescagem: 'repescagem', enviar_agora: 'envio manual' };\n\nconst L = [];\nL.push('📊 *Relatório · Leitura Bíblica*');\nL.push(`_${hoje.toFormat('dd/MM/yyyy')} (${SEMANA[hoje.weekday - 1]}) • ${nomesModo[modo] || modo}_`, '');\nlet erros = 0;\nlet avisosAudio = 0;\nfor (const r of linhas) {\n  const hora = txt(r.enviado_em).slice(11, 16);\n  const audio = txt(r.audio);\n  if (r.status === 'enviado') {\n    L.push(`✅ *${r.grupo_nome}* — Dia ${r.dia} às ${hora}${r.plano ? ` · _${r.plano}_` : ''}`);\n    L.push(`> ${r.leitura}`);\n    if (r.detalhe) L.push(`_${r.detalhe}_`);\n    if (audio === 'enviado') L.push('🎧 _áudio enviado_');\n    else if (audio && audio !== 'desligado') { avisosAudio++; L.push(`🔇 _áudio: ${audio}_`); }\n  } else {\n    erros++;\n    L.push(`❌ *${r.grupo_nome}* — Dia ${r.dia} *não foi enviado*`);\n    if (r.detalhe) L.push(`_${r.detalhe}_`);\n  }\n  L.push('');\n}\n// Grupo que não aparece no histórico: a gravação falhou\nconst esperados = $('🎯 Tem destino?').all().length;\nif (linhas.length < esperados) { erros++; L.push('⚠️ Um envio não foi gravado no histórico. A repescagem confere no próprio grupo antes de mandar algo, então não repete.', ''); }\nfor (const p of (prep.pulados || [])) {\n  if (modo === 'repescagem' && /já recebeu/.test(p.motivo)) continue;\n  L.push(`⏭️ *${p.grupo}* — ${p.motivo}`);\n}\nif (erros) {\n  L.push('');\n  L.push(proxima\n    ? `🔁 Vou tentar de novo automaticamente às *${proxima}*.`\n    : '⚠️ Confira se a instância da Evolution está *conectada* e tente de novo.');\n}\nif (avisosAudio) {\n  L.push('');\n  L.push(proxima\n    ? `🔇 O áudio não foi junto. Tento de novo às *${proxima}* e mando só o áudio.`\n    : '🔇 O áudio não foi junto. Confira se o serviço de voz (*edge-tts*) está no ar.');\n}\nconst enviar = !!admin && (sim(cfg.relatorio_diario) || erros > 0 || avisosAudio > 0);\nreturn [{ json: { enviar, admin, erros, avisos_audio: avisosAudio, texto: L.join('\\n').replace(/\\n{3,}/g, '\\n\\n').trim() } }];\n"
+   },
+   "id": "107d7a9f-7cce-4ff5-906a-c0caeecfd5d6",
+   "name": "📊 Montar relatório",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    5344,
+    -288
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// 🧹 Pega o texto que a IA escreveu, limpa para ser lido em voz alta e monta o roteiro final do áudio.\n// Se a IA falhar ou escrever algo estranho, o áudio usa um texto fixo e seguro, montado com a leitura do dia.\nconst txt = (v) => String(v ?? '').trim();\nconst ORD_M = { 1: 'Primeiro', 2: 'Segundo', 3: 'Terceiro' };\nconst ORD_F = { 1: 'Primeira', 2: 'Segunda', 3: 'Terceira' };\nconst livrosPorExtenso = (t) => t.replace(\n  /(^|[.;:!?]\\s+|\\b(?:[Ee]m|[Dd]e|[Dd]o|[Dd]a|[Ll]er|[Ll]emos|[Ll]ivro|[Cc]arta)\\s+)([123])\\s+(Samuel|Reis|Crônicas|Coríntios|Tessalonicenses|Timóteo|Pedro|João)\\b(?!\\s+Batista)/g,\n  (m, antes, n, livro) => `${antes}${/^(Samuel|Reis|Crônicas)$/.test(livro) ? ORD_M[n] : ORD_F[n]} ${livro}`,\n);\nconst limpar = (s) => {\n  let t = String(s ?? '');\n  t = t.replace(/<think>[\\s\\S]*?<\\/think>/gi, ' ');\n  t = t.replace(/^\\s*(claro|aqui está|aqui vai|segue|certo|ok)\\b[^\\n]*:\\s*$/gim, ' ');\n  t = t.replace(/^\\s*#+\\s.*$/gm, ' ');\n  t = t.replace(/[*_#`>~|•]/g, ' ');\n  t = t.replace(/[\\u{1F000}-\\u{1FAFF}\\u{2600}-\\u{27BF}\\u{FE0F}\\u{200D}]/gu, ' ');\n  t = t.replace(/(\\d)\\s*[–—-]\\s*(\\d)/g, '$1 a $2');\n  t = t.replace(/\\s*[–—]\\s*/g, ', ');\n  t = t.replace(/\\s*\\n+\\s*/g, ' ').replace(/\\s{2,}/g, ' ').trim();\n  t = t.replace(/\\s+([.,;:!?])/g, '$1');\n  t = t.replace(/^(bom dia|olá|oi)[^.!?]*[.!?]\\s*/i, '');\n  t = t.replace(/\\s*(boa leitura|até amanhã)[^.!?]*[.!?]?\\s*$/i, '').trim();\n  return livrosPorExtenso(t);\n};\n\nconst itens = $input.all();\nconst saida = [];\nfor (let i = 0; i < itens.length; i++) {\n  let base = {};\n  try { base = $('🧮 Preparar envios do dia').itemMatching(i).json; } catch (e) {\n    base = ($('📝 Já tem roteiro?').all(1)[i] || {}).json || {};\n  }\n  const r = itens[i].json || {};\n  let bruto = r.choices && r.choices[0] && r.choices[0].message ? r.choices[0].message.content : '';\n  if (Array.isArray(bruto)) bruto = bruto.map(p => (p && (p.text || p.content)) || '').join(' ');\n  const texto = limpar(bruto);\n  const palavras = texto.split(/\\s+/).filter(Boolean).length;\n  let erro = '';\n  if (r.error) {\n    const e = r.error;\n    erro = 'IA indisponível: ' + String(typeof e === 'string' ? e : (e.message || e.description || JSON.stringify(e))).slice(0, 160);\n  } else if (palavras < 40) {\n    const fim = r.choices && r.choices[0] && r.choices[0].finish_reason;\n    erro = palavras === 0 && fim === 'length'\n      ? `o modelo ${txt(r.model) || 'grátis'} gastou o limite \"pensando\" e não escreveu o texto`\n      : `a IA devolveu um texto curto demais${r.model ? ` (${txt(r.model)})` : ''}`;\n  } else if (palavras > 450) {\n    erro = 'a IA devolveu um texto longo demais';\n  } else if (r.choices[0].finish_reason === 'length' || !/[.!?…\"”]$/.test(texto)) {\n    erro = 'a IA devolveu um texto cortado';\n  } else if (/desculpe|sinto muito|não posso|não consigo|não tenho (acesso|como)|modelo de linguagem|inteligência artificial|como (uma )?ia\\b|sorry|i can(no|')t|language model|assistant|openrouter|undefined|\\berror?\\b|[{}<>\\[\\]\\\\]|https?:/i.test(texto)\n    || /[\\u0370-\\u1CFF\\u2E80-\\uD7FF\\uF900-\\uFAFF]/.test(texto)\n    || (texto.match(/\\s(the|and|with|that|this|los|las|pero|muy)\\s/gi) || []).length > 2\n    || (texto.match(/\\s(que|de|do|da|e|o|a|os|as|em|para|com)\\s/gi) || []).length < 12) {\n    erro = 'a IA devolveu um texto estranho';\n  }\n  // 🅱️ Plano B da IA: texto fixo, sem inventar nada (não é salvo na tabela, para a IA tentar de novo depois)\n  const fixo = base.so_roteiro ? '' : `Bom dia! Hoje é o dia ${base.dia} da nossa leitura: ${txt(base.leitura_falada)}.${txt(base.tema) ? ` O tema de hoje é: ${txt(base.tema).replace(/[.!?]+$/, '')}.` : ''} Separe um tempo tranquilo, leia com calma e acompanhe cada capítulo. Boa leitura!`;\n  const roteiro = erro ? fixo : `Bom dia! Este é o dia ${base.dia} da nossa leitura. Hoje vamos ler ${txt(base.leitura_falada)}. ${texto} Boa leitura!`;\n  saida.push({\n    json: {\n      ...base,\n      ia_body: '',\n      roteiro_audio: roteiro,\n      roteiro_origem: erro ? (fixo ? 'fixo' : '') : 'ia',\n      roteiro_modelo: txt(r.model),\n      roteiro_erro: erro,\n    },\n  });\n}\nreturn saida;\n"
+   },
+   "id": "886bed28-ad89-4986-a494-c215da4a9fec",
+   "name": "🧹 Limpar roteiro",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    2304,
+    224
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// 🎧 Junta o grupo da vez com o áudio gerado (se houver) e acerta a legenda.\nconst ctx = $('⏳ Espera aleatória (anti-bloqueio)').first().json;\nconst it = $input.first();\nconst roteiro = String(ctx.roteiro_audio || '').trim();\nlet audio_b64 = '';\nlet audio_erro = '';\nif (!ctx.audio_ativo) audio_erro = 'áudio desligado nas configurações';\nelse if (!roteiro) audio_erro = ctx.roteiro_erro || 'sem roteiro para este dia';\nelse if (it && it.json && it.json.audio_final) audio_b64 = String(it.json.audio_final); // voz já com o som de fundo\nelse if (it && it.binary && it.binary.data) {\n  try {\n    const buf = await this.helpers.getBinaryDataBuffer(0, 'data');\n    if (buf.length > 2000) audio_b64 = buf.toString('base64');\n    else audio_erro = 'o serviço de voz devolveu um arquivo vazio';\n  } catch (e) {\n    audio_erro = 'não consegui ler o áudio: ' + String(e.message || e).slice(0, 120);\n  }\n} else {\n  const e = it && it.json && (it.json.error || it.json.message);\n  const msg = e ? (typeof e === 'string' ? e : (e.message || e.description || JSON.stringify(e))) : 'sem resposta';\n  audio_erro = 'serviço de voz indisponível: ' + String(msg).slice(0, 160);\n}\nconst tem_audio = !!audio_b64;\nconst aviso = '🎧 _Ouça no áudio abaixo um resumo da leitura de hoje._';\nconst legenda = String(ctx.legenda || '')\n  .replace('\\n\\n%%AUDIO%%', tem_audio ? `\\n\\n${aviso}` : '')\n  .replace('%%AUDIO%%', tem_audio ? aviso : '');\nreturn [{ json: { ...ctx, legenda, tem_audio, audio_b64, audio_erro,\n  som_nome: String((it && it.json && it.json.som_nome) || ''), som_erro: String((it && it.json && it.json.som_erro) || '') } }];\n"
+   },
+   "id": "a2ac07b3-9786-4b83-8754-38d5760c4120",
+   "name": "🎧 Preparar envio",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    7424,
+    448
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// 📌 Guarda o resultado da mensagem e decide se o áudio deve ir em seguida.\nconst { media_b64, audio_b64, legenda, ...ctx } = $('🛡️ Porteiro (confere tudo antes)').first().json;\nconst r = $input.first().json || {};\nconst { instancia, falhas, varios } = $('🚦 Decidir').first().json; // número escolhido pelo 📱 Rodízio\nconst ok = r.success === true;\nconst erroTxt = ok ? '' : String((r.error && (r.error.details || r.error.message)) || JSON.stringify(r.error ?? '')).slice(0, 300);\nlet detalhe;\nif (!ok) detalhe = `Falha: ${erroTxt}`;\nelse if (ctx.so_audio) detalhe = ctx.tem_audio ? 'só o áudio que tinha faltado' : 'a leitura já tinha ido; o áudio continua indisponível';\nelse if (r.ja_estava) detalhe = 'já estava no grupo (não enviei de novo)';\nelse if (r.via === 'texto') detalhe = `só texto (${ctx.tem_imagem ? 'o WhatsApp recusou a imagem' : `imagem falhou: ${ctx.erro_imagem}`})`;\nelse detalhe = 'imagem + legenda';\nif ((ctx.avisos || []).length) detalhe += ` · ${ctx.avisos.join(' · ')}`;\nif (ok && ctx.tem_audio && ctx.som_nome) detalhe += ` · som: ${ctx.som_nome}`;\nelse if (ok && ctx.tem_audio && ctx.som_erro) detalhe += ` · só a voz, sem som de fundo (${ctx.som_erro})`;\nif (ok && varios && r.enviado_por) detalhe += ` · enviado por: ${r.enviado_por}`;\nconst pode = r.audio_pode !== false;\nlet audio_status;\nif (!ctx.audio_ativo) audio_status = 'desligado';\nelse if (r.audio_no_grupo) audio_status = 'enviado';\nelse if (!ctx.tem_audio) audio_status = `não gerado: ${ctx.audio_erro}`;\nelse if (!ok) audio_status = 'não enviado (a mensagem principal falhou)';\nelse if (!pode) audio_status = r.audio_ultimo || 'não enviado';\nelse audio_status = 'pendente';\nreturn [{ json: {\n  ...ctx,\n  instancia, falhas,\n  envio_ok: ok,\n  mensagem_id: r.mensagem_id || (r.data && r.data.key && r.data.key.id) || '',\n  detalhe: detalhe.slice(0, 400),\n  audio_status: String(audio_status).slice(0, 300),\n  audio_tentativas: r.audio_tentativas || 0,\n  enviar_audio: ok && !!ctx.tem_audio && !r.audio_no_grupo && pode,\n} }];\n"
+   },
+   "id": "15479acc-6bad-4e18-b5fd-7ce91b491b50",
+   "name": "📌 Resultado do envio",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    10112,
+    448
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// 🎙️ Registra se o áudio chegou. Se falhar, o fluxo confere o grupo e tenta de novo (até 3 vezes).\nconst base = $('📌 Resultado do envio').first().json;\n// A Evolution só confirma com success = true. Quando falha, o motivo vem fora do json (em \"error\").\nconst it = $input.first() || {};\nconst r = it.json || {};\nconst ok = r.success === true;\nconst motivoDoErro = () => { const e = it.error || r.error || {}; const d = e.error || e; return String((typeof d === 'string' ? d : (d.details || d.description || d.message)) || 'sem resposta da Evolution').slice(0, 300); };\nconst erro = ok ? '' : motivoDoErro();\nconst audio_tentativas = (base.audio_tentativas || 0) + 1;\nreturn [{ json: { ...base, falhas: ok ? (base.falhas || {}) : { ...(base.falhas || {}), [base.instancia]: ((base.falhas || {})[base.instancia] || 0) + 1 }, motivo: 'audio', audio_tentativas, audio_status: ok ? 'enviado' : `falhou: ${erro}`, audio_resolvido: ok } }];\n"
+   },
+   "id": "2733dbb8-4458-485f-9657-491ec10a6bbd",
+   "name": "🎙️ Resultado do áudio",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    10784,
+    320
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// 🧮 Monta o envio de hoje: cada grupo segue o SEU plano (cronológico ou alfabético),\n// descobre o dia pela data de início, evita duplicados, sorteia horários, escreve a legenda\n// e prepara o pedido do roteiro do áudio.\nconst TZ = 'America/Sao_Paulo';\nconst cfg = $('⚙️ CONFIGURAÇÕES (edite aqui)').first().json;\n\nconst txt = (v) => String(v ?? '').trim();\nconst sim = (v) => v === true || ['true', 'sim', 's', 'yes', '1'].includes(txt(v).toLowerCase());\nconst num = (v, d) => { const n = Number(v); return Number.isFinite(n) && txt(v) !== '' ? n : d; };\nconst rand = (a, b) => Math.floor(a + Math.random() * (b - a + 1));\nconst pick = (arr) => arr[Math.floor(Math.random() * arr.length)];\nconst embaralhar = (arr) => { const a = [...arr]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };\n\n// 📚 Os dois planos. Cada um vem da sua tabela (nós 📖 no começo do fluxo).\nconst PLANOS = {\n  cronologica: { nome: 'Ordem cronológica', no: '📖 Ler plano cronológico', tabela: 'Leitura Bíblica · Plano 180 dias' },\n  alfabetica: { nome: 'Ordem alfabética', no: '📖 Ler plano alfabético', tabela: 'Leitura Bíblica · Plano 180 dias (ordem alfabética)' },\n};\nconst qualPlano = (v, padrao) => {\n  const s = txt(v).toLowerCase();\n  if (/alfa/.test(s)) return 'alfabetica';\n  if (/cron/.test(s)) return 'cronologica';\n  return padrao;\n};\nconst lerTabela = (no) => { try { return $(no).all().map(i => i.json).filter(r => r && r.dia != null); } catch (e) { return []; } };\nconst porPlano = {};\nfor (const [chave, p] of Object.entries(PLANOS)) porPlano[chave] = new Map(lerTabela(p.no).map(r => [Number(r.dia), r]));\n\nlet logHoje = [];\ntry { logHoje = $('🗂️ Ler envios de hoje').all().map(i => i.json).filter(r => r && r.grupo); } catch (e) { logHoje = []; }\n\nconst agora = DateTime.now().setZone(TZ);\nconst hoje = agora.startOf('day');\nconst hojeISO = hoje.toFormat('yyyy-MM-dd');\n\nlet modo = txt(cfg.modo) || 'agendado';\nif (modo === 'manual') modo = /enviar/i.test(txt(cfg.acao_manual)) ? 'enviar_agora' : 'previa';\nconst real = modo !== 'previa';\n\nconst total = Math.max(1, num(cfg.total_dias, 180));\n// 🎧 Quem recebeu a leitura mas ficou sem o áudio: a repescagem manda só o áudio que faltou.\nconst audioOk = new Set(logHoje.filter(r => txt(r.status) === 'enviado' && /^(enviado|desligado|)$/.test(txt(r.audio))).map(r => txt(r.grupo)));\nconst querAudio = cfg.audio_ativo === undefined ? true : sim(cfg.audio_ativo);\nconst enviadosHoje = new Set(logHoje.filter(r => txt(r.status) === 'enviado').map(r => txt(r.grupo)));\n\n// Leitura válida = \"Livro 1–3; Livro 4\", com livro que existe na Bíblia. Qualquer coisa fora disso não vai para o grupo.\nconst LIVROS = /^(?:Gênesis|Êxodo|Levítico|Números|Deuteronômio|Josué|Juízes|Rute|[12] (?:Samuel|Reis|Crônicas|Coríntios|Tessalonicenses|Timóteo|Pedro)|[123] João|Esdras|Neemias|Ester|Jó|Salmos?|Provérbios|Eclesiastes|Cânticos|Cantares|Isaías|Jeremias|Lamentações|Ezequiel|Daniel|Os[eé]ias|Joel|Amós|Obadias|Jonas|Miqu[eé]ias|Naum|Habacuque|Sofonias|Ageu|Zacarias|Malaquias|Mateus|Marcos|Lucas|João|Atos|Romanos|Gálatas|Efésios|Filipenses|Colossenses|Tito|Filemom|Hebreus|Tiago|Judas|Apocalipse)$/i;\nconst leituraValida = (v) => { const p = txt(v).split(/;\\s*/).filter(Boolean); return p.length > 0 && p.every(x => { const m = x.trim().match(/^(.*?[^\\d\\s])(?:\\s+(\\d{1,3}(?:\\s*[–-]\\s*\\d{1,3})?(?:\\s*,\\s*\\d{1,3}(?:\\s*[–-]\\s*\\d{1,3})?)*))?$/); return !!m && LIVROS.test(m[1]) && (!!m[2] || /^(?:Obadias|Filemom|[23] João|Judas)$/i.test(m[1])); }); };\nconst lerData = (v) => {\n  const s = txt(v);\n  if (!s) return null;\n  let d = DateTime.fromISO(s, { zone: TZ });\n  if (!d.isValid) d = DateTime.fromFormat(s, 'dd/MM/yyyy', { zone: TZ });\n  if (!d.isValid) d = DateTime.fromFormat(s, 'd/M/yyyy', { zone: TZ });\n  return d.isValid ? d.startOf('day') : null;\n};\nconst jidGrupo = (v) => { const s = txt(v).replace(/\\s+/g, ''); if (!s) return ''; return s.includes('@') ? s : `${s}@g.us`; };\nconst jidPessoa = (v) => { const s = txt(v); if (!s) return ''; if (s.includes('@')) return /@g\\.us$/i.test(s) ? '' : s; let d = s.replace(/\\D/g, ''); if (d.length === 10 || d.length === 11) d = `55${d}`; return d ? `${d}@s.whatsapp.net` : ''; };\n\nconst grupos = [1, 2].map(n => {\n  const inicio = lerData(cfg[`grupo${n}_inicio`]);\n  const dia = inicio ? Math.round(hoje.diff(inicio, 'days').days) + 1 : null;\n  return {\n    chave: `grupo${n}`,\n    nome: txt(cfg[`grupo${n}_nome`]) || `Grupo ${n}`,\n    jid: jidGrupo(cfg[`grupo${n}_jid`]),\n    ativo: cfg[`grupo${n}_ativo`] === undefined ? true : sim(cfg[`grupo${n}_ativo`]),\n    plano: qualPlano(cfg[`grupo${n}_plano`], n === 2 ? 'alfabetica' : 'cronologica'),\n    inicio,\n    dia,\n  };\n});\n\nconst pulados = [];\nlet envios = [];\nif (real) {\n  for (const g of grupos) {\n    const tabela = porPlano[g.plano];\n    let motivo = '';\n    if (!g.ativo) motivo = 'desativado nas configurações';\n    else if (!g.jid) motivo = 'JID do grupo não preenchido nas configurações';\n    else if (!g.inicio) motivo = 'data de início inválida (use AAAA-MM-DD ou DD/MM/AAAA)';\n    else if (g.dia < 1) motivo = `começa em ${g.inicio.toFormat('dd/MM/yyyy')} (faltam ${1 - g.dia} dia(s))`;\n    else if (g.dia > total) motivo = `plano concluído em ${g.inicio.plus({ days: total - 1 }).toFormat('dd/MM/yyyy')} 🎉`;\n    else if (enviadosHoje.has(g.chave) && (modo === 'agendado' || !querAudio || audioOk.has(g.chave))) motivo = 'já recebeu a leitura de hoje';\n    else if (!tabela.size) motivo = `a tabela \"${PLANOS[g.plano].tabela}\" está vazia ou não foi lida`;\n    else if (!tabela.has(g.dia)) motivo = `o dia ${g.dia} não existe na tabela \"${PLANOS[g.plano].tabela}\"`;\n    else if (!leituraValida(tabela.get(g.dia).leitura)) motivo = `a leitura do dia ${g.dia} está vazia ou mal escrita na tabela \"${PLANOS[g.plano].tabela}\"`;\n    if (motivo) pulados.push({ chave: g.chave, grupo: g.nome, motivo });\n    else envios.push({ chave: g.chave, nome: g.nome, destino: g.jid, dia: g.dia, inicio: g.inicio, plano: g.plano, so_audio: enviadosHoje.has(g.chave) });\n  }\n} else {\n  // 👀 Prévia: uma arte de cada plano em uso, só no WhatsApp do admin.\n  const admin = jidPessoa(cfg.admin_whatsapp);\n  const diaFixo = num(cfg.dia_previa, 0);\n  const ativos = grupos.filter(g => g.ativo);\n  const planos = [...new Set((ativos.length ? ativos : grupos).map(g => g.plano))];\n  for (const plano of planos) {\n    const g = grupos.find(x => x.plano === plano && x.ativo) || grupos.find(x => x.plano === plano) || {};\n    let dia = diaFixo >= 1 ? Math.min(Math.round(diaFixo), total) : (g.dia >= 1 && g.dia <= total ? g.dia : 1);\n    if (!porPlano[plano].size) throw new Error(`A tabela \"${PLANOS[plano].tabela}\" está vazia ou não foi encontrada.`);\n    envios.push({ chave: 'previa', nome: `Prévia · ${PLANOS[plano].nome}`, destino: admin, dia, inicio: g.inicio || null, plano });\n  }\n}\n\nif (!envios.length && modo === 'enviar_agora') {\n  throw new Error('Nada para enviar agora → ' + pulados.map(p => `${p.grupo}: ${p.motivo}`).join(' | '));\n}\n\nif (envios.some(e => e.destino) && !txt(cfg.instancia_evolution)) {\n  throw new Error('Preencha \"instancia_evolution\" nas ⚙️ CONFIGURAÇÕES (nome da instância do WhatsApp na Evolution API).');\n}\n\n// ⏱️ Horários \"humanos\": a ordem dos grupos muda todo dia e os minutos variam.\nconst janela = Math.max(1, num(cfg.janela_minutos, 25));\nconst gapMin = Math.max(1, num(cfg.intervalo_min_grupos, 4));\nconst gapMax = Math.max(gapMin, num(cfg.intervalo_max_grupos, 12));\nconst ordem = real ? embaralhar(envios) : envios;\nordem.forEach((e, idx) => {\n  if (modo === 'agendado') e.espera_seg = idx === 0 ? rand(45, janela * 60) : rand(gapMin * 60, gapMax * 60);\n  else if (modo === 'repescagem') e.espera_seg = idx === 0 ? rand(15, 90) : rand(60, 180);\n  else if (modo === 'enviar_agora') e.espera_seg = idx === 0 ? rand(3, 12) : rand(45, 120);\n  else e.espera_seg = idx === 0 ? 1 : 5;\n  e.delay_ms = real ? rand(4000, 9000) : 1500;\n  e.ordem = idx + 1;\n});\n\n// ✍️ Legenda curta do WhatsApp (a arte já mostra tema, progresso e assinatura)\nconst SEMANA = ['segunda-feira', 'terça-feira', 'quarta-feira', 'quinta-feira', 'sexta-feira', 'sábado', 'domingo'];\nconst saudacao = (d) => {\n  const comuns = ['☀️ *Bom dia, família!*', '🌅 *Bom dia, amados!*', '🌻 *Bom dia, queridos!*', '🕊️ *Paz do Senhor! Bom dia!*', '🌿 *Bom dia, igreja amada!*', '☕ *Bom dia! Hora da Palavra!*'];\n  const extra = ({\n    1: ['🌅 *Bom dia! Começando a semana na Palavra!*'],\n    5: ['☀️ *Bom dia! Sextou com a Palavra!*'],\n    6: ['🌼 *Bom dia e bom sábado, família!*'],\n    7: ['☀️ *Bom dia e feliz domingo, família!*', '🌿 *Bom dia! Hoje é dia do Senhor!*'],\n  })[d.weekday] || [];\n  return pick(extra.length ? [...extra, ...extra, ...comuns] : comuns);\n};\n// O grupo só reage à mensagem: nenhum convite pede para escrever.\nconst CTAS = [\n  '🙏 Já leu? É só *reagir* a esta mensagem!',\n  '❤️ Leu? *Reaja* a esta mensagem!',\n  '👍 Terminou a leitura? *Reaja* a esta mensagem!',\n  '🙌 Já leu? *Reaja* a esta mensagem e incentive quem ainda vai ler!',\n  '📖 Leia com calma e, quando terminar, *reaja* a esta mensagem!',\n];\n// Livros que começam hoje (capítulo 1, ou livro de um capítulo só, como Obadias ou Judas)\nconst livrosQueComecam = (leitura) => txt(leitura).split(/;\\s*/).filter(Boolean).map(p => {\n  const m = p.trim().match(/^(.*?[^\\d\\s])\\s+(\\d[\\d\\s,–-]*)$/);\n  if (!m) return p.trim();\n  return /^1(\\D|$)/.test(m[2].trim()) ? m[1].trim() : '';\n}).filter(Boolean);\nconst juntarE = (arr) => (arr.length <= 1 ? (arr[0] || '') : `${arr.slice(0, -1).join(', ')} e ${arr[arr.length - 1]}`);\nconst EVANGELHO = /(?:^|;\\s*)(?:Mateus|Marcos|Lucas|João) \\d/; // o Novo Testamento pode começar no mesmo dia em que Malaquias termina\nconst marco = (plano, dia, r) => {\n  const ant = porPlano[plano].get(dia - 1);\n  if (dia === 1) return '🎉 *Hoje começamos!* Que esta jornada transforme os nossos dias.';\n  if (dia === total) return '🏆 *Último dia!* Glória a Deus por chegarmos até aqui! 🎊';\n  if (dia === total - 1) return '⏳ *Penúltimo dia!* Falta só um passo.';\n  if (dia === Math.round(total / 2)) return '🏁 *Metade do caminho!* Sigam firmes!';\n  if (plano === 'cronologica' && ant && EVANGELHO.test(txt(r.leitura)) && !EVANGELHO.test(txt(ant.leitura)) && /Malaquias/.test(`${txt(ant.leitura)} ${txt(r.leitura)}`)) return '✝️ *Hoje começamos o Novo Testamento!*';\n  if (dia % 30 === 0) return `🌱 *${dia} dias de constância!* Glória a Deus!`;\n  if (dia % 7 === 0) return `📅 *${dia / 7}ª semana concluída!*`;\n  return '';\n};\nconst dataDoDia = (e) => (e.inicio ? e.inicio.plus({ days: e.dia - 1 }) : hoje);\n// Uma informação por linha. \"Dia X/180\" precisa ficar assim, junto: o 🛡️ Porteiro e o 🚦 Decidir procuram esse texto.\n// %%AUDIO%% vira o aviso do áudio (ou some) depois que o áudio é gerado, já no envio.\nconst legenda = (e, r) => {\n  const d = dataDoDia(e);\n  const partes = txt(r.leitura).split(/;\\s*/).filter(Boolean);\n  const L = [];\n  const semana = SEMANA[d.weekday - 1];\n  L.push(saudacao(d), '');\n  L.push(`📍 *Dia ${e.dia}/${total}*`);\n  L.push(`🗓️ ${semana[0].toUpperCase()}${semana.slice(1)}, ${d.toFormat('dd/MM')}`);\n  L.push(`⏱️ Cerca de ${num(r.minutos, 15)} min de leitura`);\n  L.push('');\n  partes.forEach(p => L.push(`> 📖 *${p}*`));\n  const extras = [];\n  const m = marco(e.plano, e.dia, r);\n  if (m) extras.push(m);\n  if (e.plano === 'alfabetica' && e.dia > 1) {\n    const novos = livrosQueComecam(r.leitura);\n    if (novos.length) extras.push(`📘 Hoje começamos ${novos.length > 1 ? 'os livros' : 'o livro'} ${juntarE(novos.map(n => `*${n}*`))}.`);\n  }\n  extras.forEach(x => L.push('', x));\n  L.push('', '%%AUDIO%%');\n  L.push('', pick(CTAS));\n  return L.join('\\n');\n};\n\n// 🎧 Áudio: roteiro simples do que os capítulos contam (Bíblia evangélica, 66 livros)\nconst audioAtivo = cfg.audio_ativo === undefined ? true : sim(cfg.audio_ativo);\nconst modeloIA = txt(cfg.modelo_ia) || 'openrouter/free';\nconst MASC = /^(Samuel|Reis|Crônicas)$/;\nconst ordinal = (n, fem) => (fem ? ['', 'Primeira', 'Segunda', 'Terceira'] : ['', 'Primeiro', 'Segundo', 'Terceiro'])[n] || String(n);\nconst nomeFalado = (livro) => { const m = livro.match(/^([123])\\s+(.+)$/); return m ? `${ordinal(Number(m[1]), !MASC.test(m[2]))} ${m[2]}` : livro; };\nconst leituraFalada = (leitura) => juntarE(txt(leitura).split(/;\\s*/).filter(Boolean).map(p => {\n  const m = p.trim().match(/^(.*?[^\\d\\s])\\s+(\\d[\\d\\s,–-]*)$/);\n  if (!m) return nomeFalado(p.trim());\n  const livro = m[1].trim();\n  const refs = m[2].split(/\\s*,\\s*/).filter(Boolean).map(x => x.trim().replace(/\\s*[–-]\\s*/, ' a '));\n  const varios = refs.length > 1 || / a /.test(refs[0]);\n  if (livro === 'Salmos') return varios ? `os Salmos ${juntarE(refs)}` : `o Salmo ${refs[0]}`;\n  return `${nomeFalado(livro)}, ${varios ? 'capítulos' : 'capítulo'} ${juntarE(refs)}`;\n}));\nconst SISTEMA = [\n  'Você escreve o texto de um áudio curto para um grupo de leitura bíblica de uma igreja evangélica no Brasil.',\n  'Siga a Bíblia evangélica (protestante): 66 livros, com os nomes dos livros e a numeração dos Salmos das traduções Almeida e NVI. Nunca mencione livros apócrifos ou deuterocanônicos.',\n  'Sua única tarefa é contar, de forma simples e fiel ao texto bíblico, o que os capítulos indicados relatam.',\n  'Não faça interpretação teológica, não ensine doutrina, não dê aplicação para a vida, não faça oração e não dê opinião.',\n  'Não invente nada. Se não tiver certeza de um detalhe, fale de forma geral.',\n  'Escreva os nomes próprios como na tradução Almeida (ex.: Calebe, Arão, Josué, Neemias) e não dê às pessoas títulos ou cargos que o texto não dá.',\n  'Antes de responder, revise: cada fato precisa estar nesses capítulos, sem frases repetidas e sem misturar capítulos de fora da leitura.',\n].join('\\n');\nconst pedidoIA = (dia, leitura) => [\n  `Leitura do dia ${dia} do plano: ${leitura}`,\n  '',\n  'Escreva o resumo para o áudio seguindo estas regras:',\n  '1. Conte o que acontece ou o que é dito nesses capítulos, na mesma ordem da leitura.',\n  '2. Entre 150 e 220 palavras.',\n  '3. Linguagem simples, frases curtas, tom acolhedor, português do Brasil.',\n  '4. Quando houver vários salmos, resuma os temas principais em conjunto, sem comentar um por um.',\n  '5. Não cite números de versículos nem trechos longos.',\n  '6. Escreva os livros numerados por extenso (ex.: Primeiro Samuel, Segundo Reis, Primeira Coríntios).',\n  '7. Texto corrido para ser lido em voz alta: sem títulos, listas, emojis, asteriscos ou qualquer formatação.',\n  '8. Não faça introdução nem despedida: comece direto no resumo. A saudação e o \"boa leitura\" já são colocados depois.',\n  'Responda somente com o texto do resumo.',\n].join('\\n');\nconst pedidoCorpo = (dia, leitura) => {\n  const modelos = [...new Set([modeloIA, 'openrouter/free'])];\n  const corpo = {\n    temperature: 0.3,\n    // Sem \"pensar\": alguns modelos grátis gastam todo o limite raciocinando e não devolvem texto.\n    max_tokens: 6000,\n    reasoning: { effort: 'none', exclude: true },\n    messages: [{ role: 'system', content: SISTEMA }, { role: 'user', content: pedidoIA(dia, leitura) }],\n  };\n  if (modelos.length > 1) corpo.models = modelos; else corpo.model = modelos[0];\n  return JSON.stringify(corpo);\n};\n\n// 📦 Uma arte (e um roteiro) por plano + dia: se os 2 grupos estiverem no mesmo plano e dia, faz uma vez só\nconst lotes = new Map();\nfor (const e of ordem) {\n  const k = `${e.plano}|${e.dia}`;\n  if (!lotes.has(k)) lotes.set(k, []);\n  lotes.get(k).push(e);\n}\nconst marcarTodos = sim(cfg.marcar_todos);\nconst saida = [];\nfor (const lista of lotes.values()) {\n  const { plano, dia } = lista[0];\n  const r = porPlano[plano].get(dia) || {};\n  const d0 = dataDoDia(lista[0]);\n  const roteiroSalvo = audioAtivo ? txt(r.roteiro_audio) : '';\n  const precisaRoteiro = audioAtivo && !roteiroSalvo && !!txt(r.leitura);\n  saida.push({\n    json: {\n      modo,\n      hoje: hojeISO,\n      plano,\n      plano_nome: PLANOS[plano].nome,\n      dia,\n      total,\n      leitura: txt(r.leitura),\n      tema: txt(r.tema),\n      minutos: num(r.minutos, 15),\n      capitulos: num(r.capitulos, 0),\n      dataBR: d0.toFormat('dd/MM/yyyy'),\n      assinatura: txt(cfg.assinatura) || 'Nome da Pastora',\n      audio_ativo: audioAtivo,\n      leitura_falada: leituraFalada(r.leitura),\n      roteiro_audio: roteiroSalvo,\n      roteiro_origem: roteiroSalvo ? 'tabela' : '',\n      roteiro_erro: audioAtivo ? '' : 'áudio desligado nas configurações',\n      precisa_roteiro: precisaRoteiro,\n      ia_body: precisaRoteiro ? pedidoCorpo(dia, txt(r.leitura)) : '',\n      envios: lista.map(e => ({\n        chave: e.chave, nome: e.nome, destino: e.destino, ordem: e.ordem,\n        espera_seg: e.espera_seg, delay_ms: e.delay_ms, marcar_todos: real && marcarTodos, so_audio: !!e.so_audio,\n        legenda: legenda(e, r),\n      })),\n      pulados,\n    },\n  });\n}\n\n// 🗓️ Roteiros antecipados: nos envios de verdade, já escreve o áudio dos próximos dias que ainda não têm,\n// no plano de cada grupo. Assim cada dia tem até 3 chances de ganhar o roteiro (a IA grátis às vezes falha).\nconst DIAS_ANTECIPADOS = 2;\nif (real && audioAtivo) {\n  const jaTem = new Set(saida.map(s => `${s.json.plano}|${s.json.dia}`));\n  const futuros = new Map();\n  for (const g of grupos) {\n    if (!g.ativo || !g.inicio || g.dia == null) continue;\n    for (let k = 1; k <= DIAS_ANTECIPADOS; k++) {\n      const dia = g.dia + k;\n      const chave = `${g.plano}|${dia}`;\n      if (dia >= 1 && dia <= total && !jaTem.has(chave)) futuros.set(chave, { plano: g.plano, dia });\n    }\n  }\n  for (const { plano, dia } of [...futuros.values()].sort((a, b) => a.dia - b.dia)) {\n    const r = porPlano[plano].get(dia);\n    if (!r || txt(r.roteiro_audio) || !txt(r.leitura)) continue;\n    saida.push({\n      json: {\n        modo, hoje: hojeISO, plano, plano_nome: PLANOS[plano].nome, dia, total,\n        leitura: txt(r.leitura), tema: txt(r.tema),\n        audio_ativo: true,\n        leitura_falada: leituraFalada(r.leitura),\n        roteiro_audio: '', roteiro_origem: '', roteiro_erro: '',\n        precisa_roteiro: true,\n        ia_body: pedidoCorpo(dia, txt(r.leitura)),\n        so_roteiro: true,\n        envios: [],\n        pulados,\n      },\n    });\n  }\n}\nreturn saida;"
+   },
+   "id": "b4153272-4cfc-400a-a835-fd9e9fb2f04e",
+   "name": "🧮 Preparar envios do dia",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1632,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "function montarArte(d) {\n  const esc = (s) => String(s ?? '').normalize('NFC').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');\n  const W = 1080, H = 1350;\n  const f1 = (n) => Number(n).toFixed(1);\n\n  // ---------- dados ----------\n  const dia = Number(d.dia) || 1;\n  const total = Number(d.total) || 180;\n  const pct = Math.max(0, Math.min(100, Math.round((dia / total) * 100)));\n  const semanas = ['domingo', 'segunda-feira', 'terça-feira', 'quarta-feira', 'quinta-feira', 'sexta-feira', 'sábado'];\n  let semana = '';\n  const m = String(d.dataBR || '').match(/^(\\d{2})\\/(\\d{2})\\/(\\d{4})$/);\n  if (m) semana = semanas[new Date(Date.UTC(+m[3], +m[2] - 1, +m[1], 12)).getUTCDay()];\n  const assinatura = esc(d.assinatura || 'Nome da Pastora');\n  const planoNome = esc(d.plano_nome || '');\n\n  // ---------- leitura: um livro por linha ----------\n  // O tamanho final é ajustado pela própria página (script no fim do HTML), medindo o texto de verdade.\n  const partes = String(d.leitura || '').normalize('NFC').split(/;\\s*/).filter(Boolean);\n  const maiorParte = Math.max(1, ...partes.map(p => p.length));\n  const fs = Math.max(40, Math.min(62, Math.floor(820 / (maiorParte * 0.56)), Math.floor(230 / (partes.length * 1.18))));\n  const leituraHtml = partes\n    .map(l => `<div class=\"l\"><span>${esc(l).replace(/–/g, '\\u2060–\\u2060')}</span></div>`)\n    .join('');\n\n  // ---------- desenhos ----------\n  const folha = (x, y, ang, s, cor, op = 1) =>\n    `<path d=\"M0 0 C ${f1(7 * s)} ${f1(-8 * s)}, ${f1(22 * s)} ${f1(-9 * s)}, ${f1(30 * s)} 0 C ${f1(22 * s)} ${f1(9 * s)}, ${f1(7 * s)} ${f1(8 * s)}, 0 0 Z\" fill=\"${cor}\" opacity=\"${op}\" transform=\"translate(${f1(x)} ${f1(y)}) rotate(${f1(ang)})\"/>`;\n\n  // ramo de oliveira ao longo de uma curva cúbica\n  const ramo = (p, o = {}) => {\n    const { s = 1, n = 9, cores = ['#7F9A66', '#9AB081', '#6B8755', '#A9BC8F'], frutos = true, haste = '#6F8659' } = o;\n    const bz = (t) => { const u = 1 - t; return [u * u * u * p[0][0] + 3 * u * u * t * p[1][0] + 3 * u * t * t * p[2][0] + t * t * t * p[3][0], u * u * u * p[0][1] + 3 * u * u * t * p[1][1] + 3 * u * t * t * p[2][1] + t * t * t * p[3][1]]; };\n    let g = `<path d=\"M${p[0]} C ${p[1]} ${p[2]} ${p[3]}\" fill=\"none\" stroke=\"${haste}\" stroke-width=\"${f1(2 * s)}\" stroke-linecap=\"round\"/>`;\n    for (let i = 1; i <= n; i++) {\n      const t = i / (n + 1);\n      const [x, y] = bz(t), [xa, ya] = bz(Math.min(1, t + 0.01));\n      const tg = Math.atan2(ya - y, xa - x) * 180 / Math.PI;\n      const k = s * (1.35 - 0.55 * t) * (0.85 + 0.3 * Math.abs(Math.sin(i * 7.31)));\n      const lado = i % 2 ? 1 : -1;\n      g += folha(x, y, tg + lado * 38, k, cores[i % cores.length], 0.95);\n      g += folha(x, y, tg - lado * 62, k * 0.75, cores[(i + 1) % cores.length], 0.6);\n      if (frutos && i % 4 === 2) g += `<ellipse cx=\"${f1(x + lado * 9 * s)}\" cy=\"${f1(y + 7 * s)}\" rx=\"${f1(4.2 * s)}\" ry=\"${f1(5.4 * s)}\" fill=\"#5C5A7A\" opacity=\".75\"/>`;\n    }\n    const [xf, yf] = p[3];\n    g += folha(xf, yf, Math.atan2(p[3][1] - p[2][1], p[3][0] - p[2][0]) * 180 / Math.PI, s * 0.8, cores[0]);\n    return g;\n  };\n\n  // pomba em voo\n  const pomba = (x, y, s, flip) => `<g transform=\"translate(${x} ${y}) scale(${flip ? -s : s} ${s})\" opacity=\".95\">\n    <path d=\"M0 0 C 14 -6, 26 -4, 34 4 C 42 -2, 50 -2, 58 2 C 50 6, 44 10, 38 12 C 30 18, 14 18, 4 12 C -4 12, -10 8, -14 2 C -8 2, -4 1, 0 0 Z\" fill=\"#FFFDF8\"/>\n    <path d=\"M12 2 C 6 -22, 18 -46, 44 -58 C 40 -38, 36 -18, 30 4 Z\" fill=\"#FFFFFF\"/>\n    <path d=\"M22 2 C 26 -18, 44 -34, 66 -38 C 56 -22, 46 -8, 36 6 Z\" fill=\"#F4EEE2\"/>\n    <circle cx=\"-6\" cy=\"3\" r=\"1.6\" fill=\"#5A4A3A\"/>\n    <path d=\"M-14 2 l-6 2 6 1z\" fill=\"#E0A35E\"/>\n  </g>`;\n\n  const passaro = (x, y, s) => `<path d=\"M${x} ${y} q ${6 * s} ${-6 * s} ${12 * s} 0 q ${6 * s} ${-6 * s} ${12 * s} 0\" fill=\"none\" stroke=\"#7B6A5C\" stroke-width=\"${2 * s}\" stroke-linecap=\"round\" opacity=\".55\"/>`;\n\n  // oliveira\n  const arvore = (x, y, s) => {\n    let g = `<g transform=\"translate(${x} ${y}) scale(${s})\">`;\n    g += `<path d=\"M-6 0 C -4 -30, -14 -50, -6 -80 C -2 -96, 8 -104, 4 -120 M 0 -70 C 14 -84, 30 -86, 44 -100 M -6 -60 C -22 -70, -36 -74, -48 -90\" stroke=\"#6E5A45\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/>`;\n    g += `<path d=\"M-10 2 C -8 -20, 6 -20, 8 2 Z\" fill=\"#6E5A45\"/>`;\n    const nuv = [[-40, -110, 34], [0, -138, 40], [40, -114, 34], [-60, -88, 24], [62, -92, 24], [-18, -100, 30], [22, -96, 30]];\n    nuv.forEach(([cx, cy, r], i) => { g += `<circle cx=\"${cx}\" cy=\"${cy}\" r=\"${r}\" fill=\"${['#7E9868', '#8FA877', '#6F8A5A'][i % 3]}\" opacity=\".9\"/>`; });\n    nuv.forEach(([cx, cy, r]) => { g += `<circle cx=\"${cx - r * 0.3}\" cy=\"${cy - r * 0.35}\" r=\"${r * 0.45}\" fill=\"#A9BE90\" opacity=\".55\"/>`; });\n    return g + '</g>';\n  };\n\n  // raios de sol\n  const SX = 540, SY = 472;\n  let raios = '';\n  for (let i = 0; i < 22; i++) {\n    const a = (-180 + i * (180 / 21)) * Math.PI / 180;\n    const a1 = a - 0.028, a2 = a + 0.028;\n    raios += `<path d=\"M${SX} ${SY} L ${f1(SX + Math.cos(a1) * 520)} ${f1(SY + Math.sin(a1) * 520)} L ${f1(SX + Math.cos(a2) * 520)} ${f1(SY + Math.sin(a2) * 520)} Z\" fill=\"#FFF6DA\" opacity=\"${i % 2 ? .18 : .3}\"/>`;\n  }\n\n  // flores no primeiro plano\n  let flores = '';\n  for (let i = 0; i < 26; i++) {\n    const x = 160 + ((i * 263) % 760), y = 612 + ((i * 37) % 34);\n    const c = ['#F4E7CF', '#E9A98F', '#F7D98C', '#FFFFFF'][i % 4];\n    flores += `<circle cx=\"${x}\" cy=\"${y}\" r=\"${3 + (i % 3)}\" fill=\"${c}\" opacity=\".9\"/>`;\n  }\n\n  // arco (janela)\n  const AX = 160, AW = 760, AT = 96, AB = 660, R = AW / 2;\n  const arco = `M${AX} ${AB} L ${AX} ${AT + R} A ${R} ${R} 0 0 1 ${AX + AW} ${AT + R} L ${AX + AW} ${AB} Z`;\n  const arcoFora = (o) => `M${AX - o} ${AB + o} L ${AX - o} ${AT + R} A ${R + o} ${R + o} 0 0 1 ${AX + AW + o} ${AT + R} L ${AX + AW + o} ${AB + o} Z`;\n\n  const cena = `\n  <svg class=\"cena\" viewBox=\"0 0 ${W} ${H}\" width=\"${W}\" height=\"${H}\">\n    <defs>\n      <filter id=\"aq\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\">\n        <feTurbulence type=\"fractalNoise\" baseFrequency=\".018\" numOctaves=\"3\" seed=\"7\" result=\"t\"/>\n        <feDisplacementMap in=\"SourceGraphic\" in2=\"t\" scale=\"16\" xChannelSelector=\"R\" yChannelSelector=\"G\" result=\"d\"/>\n        <feGaussianBlur in=\"d\" stdDeviation=\".6\"/>\n      </filter>\n      <filter id=\"aqTex\" x=\"0\" y=\"0\" width=\"100%\" height=\"100%\">\n        <feTurbulence type=\"fractalNoise\" baseFrequency=\".9\" numOctaves=\"2\" seed=\"3\" result=\"n\"/>\n        <feColorMatrix in=\"n\" type=\"matrix\" values=\"0 0 0 0 .45  0 0 0 0 .38  0 0 0 0 .3  0 0 0 .5 0\"/>\n      </filter>\n      <filter id=\"manchas\" x=\"0\" y=\"0\" width=\"100%\" height=\"100%\">\n        <feTurbulence type=\"fractalNoise\" baseFrequency=\".006 .012\" numOctaves=\"4\" seed=\"11\" result=\"n\"/>\n        <feColorMatrix in=\"n\" type=\"matrix\" values=\"0 0 0 0 1  0 0 0 0 .97  0 0 0 0 .9  0 0 0 -1.6 1.1\"/>\n      </filter>\n      <filter id=\"suave\"><feGaussianBlur stdDeviation=\"14\"/></filter>\n      <linearGradient id=\"ceu\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n        <stop offset=\"0\" stop-color=\"#C9D6E3\"/><stop offset=\".38\" stop-color=\"#E9DCD6\"/><stop offset=\".66\" stop-color=\"#F8D9B6\"/><stop offset=\".86\" stop-color=\"#FCE7BF\"/>\n      </linearGradient>\n      <radialGradient id=\"brilho\" cx=\"${SX}\" cy=\"${SY}\" r=\"330\" gradientUnits=\"userSpaceOnUse\">\n        <stop offset=\"0\" stop-color=\"#FFF8E1\"/><stop offset=\".25\" stop-color=\"#FFEFC4\" stop-opacity=\".9\"/><stop offset=\"1\" stop-color=\"#FCE7BF\" stop-opacity=\"0\"/>\n      </radialGradient>\n      <linearGradient id=\"ouro\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n        <stop offset=\"0\" stop-color=\"#B8893F\"/><stop offset=\".45\" stop-color=\"#E6C27A\"/><stop offset=\".7\" stop-color=\"#C99A4E\"/><stop offset=\"1\" stop-color=\"#A97B35\"/>\n      </linearGradient>\n      <linearGradient id=\"caminho\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#F6E7C9\" stop-opacity=\".2\"/><stop offset=\"1\" stop-color=\"#F3E3C2\"/></linearGradient>\n      <clipPath id=\"janela\"><path d=\"${arco}\"/></clipPath>\n    </defs>\n\n    <!-- sombra suave da janela -->\n    <path d=\"${arcoFora(4)}\" fill=\"#C8B48C\" opacity=\".25\" filter=\"url(#suave)\" transform=\"translate(0 10)\"/>\n\n    <g clip-path=\"url(#janela)\">\n      <rect x=\"0\" y=\"0\" width=\"${W}\" height=\"${H}\" fill=\"url(#ceu)\"/>\n      ${raios}\n      <circle cx=\"${SX}\" cy=\"${SY}\" r=\"330\" fill=\"url(#brilho)\"/>\n      <circle cx=\"${SX}\" cy=\"${SY}\" r=\"58\" fill=\"#FFF4D2\"/>\n      <circle cx=\"${SX}\" cy=\"${SY}\" r=\"46\" fill=\"#FFF9E8\"/>\n      <g filter=\"url(#aq)\" opacity=\".85\">\n        <ellipse cx=\"300\" cy=\"270\" rx=\"120\" ry=\"20\" fill=\"#FFFFFF\" opacity=\".55\"/>\n        <ellipse cx=\"350\" cy=\"255\" rx=\"70\" ry=\"18\" fill=\"#FFFFFF\" opacity=\".5\"/>\n        <ellipse cx=\"790\" cy=\"320\" rx=\"130\" ry=\"18\" fill=\"#FFFFFF\" opacity=\".5\"/>\n        <ellipse cx=\"740\" cy=\"306\" rx=\"60\" ry=\"16\" fill=\"#FFFFFF\" opacity=\".45\"/>\n      </g>\n      ${passaro(330, 360, 1.3)}${passaro(372, 336, 1)}${passaro(700, 380, 1.1)}\n\n      <g filter=\"url(#aq)\">\n        <path d=\"M100 520 C 150 496, 170 472, 200 468 C 226 466, 240 484, 262 480 C 292 474, 312 442, 334 440 C 360 438, 388 470, 414 472 C 440 474, 456 458, 476 458 C 500 458, 520 484, 544 484 C 572 484, 596 448, 622 446 C 648 444, 672 468, 700 468 C 728 468, 752 432, 782 430 C 812 428, 840 470, 872 474 C 904 476, 930 458, 960 458 L 960 700 L 100 700 Z\" fill=\"#B7BFCD\" opacity=\".75\"/>\n        <path d=\"M100 540 C 220 500, 320 520, 420 508 C 520 496, 600 520, 700 500 C 800 482, 880 510, 960 498 L 960 700 L 100 700 Z\" fill=\"#A9B79B\" opacity=\".85\"/>\n        <path d=\"M100 568 C 200 540, 300 548, 400 560 C 470 568, 520 552, 600 548 C 700 544, 820 560, 960 536 L 960 700 L 100 700 Z\" fill=\"#8FA878\"/>\n        <path d=\"M100 610 C 220 584, 330 590, 420 604 C 500 616, 560 606, 640 596 C 760 582, 860 600, 960 588 L 960 700 L 100 700 Z\" fill=\"#6F8D5B\"/>\n      </g>\n      <path d=\"M470 700 C 500 650, 560 640, 548 600 C 540 578, 520 566, 536 552 C 540 550, 544 550, 546 552 C 556 566, 572 580, 576 604 C 584 646, 600 670, 650 700 Z\" fill=\"url(#caminho)\" filter=\"url(#aq)\" opacity=\".95\"/>\n      ${arvore(250, 600, 1.05)}\n      ${arvore(838, 590, 0.72)}\n      ${flores}\n      <rect x=\"0\" y=\"0\" width=\"${W}\" height=\"${H}\" filter=\"url(#manchas)\" opacity=\".55\"/>\n      <rect x=\"0\" y=\"0\" width=\"${W}\" height=\"${H}\" filter=\"url(#aqTex)\" opacity=\".16\"/>\n      ${pomba(690, 230, 1.15, true)}\n    </g>\n\n    <!-- molduras douradas do arco -->\n    <path d=\"${arco}\" fill=\"none\" stroke=\"url(#ouro)\" stroke-width=\"4\"/>\n    <path d=\"${arcoFora(14)}\" fill=\"none\" stroke=\"url(#ouro)\" stroke-width=\"1.6\" opacity=\".8\"/>\n    <g transform=\"translate(540 ${AT - 14})\"><path d=\"M0 -14 L 10 0 L 0 14 L -10 0 Z\" fill=\"url(#ouro)\"/><circle r=\"3\" fill=\"#FBF5E8\"/></g>\n\n    <!-- ramos de oliveira -->\n    <g transform=\"translate(118 640)\">${ramo([[0, 0], [40, -60], [40, -150], [90, -250]], { s: 1.25, n: 11 })}</g>\n    <g transform=\"translate(962 640) scale(-1 1)\">${ramo([[0, 0], [40, -60], [40, -150], [90, -250]], { s: 1.25, n: 11 })}</g>\n    <g transform=\"translate(118 640)\">${ramo([[0, 0], [70, 10], [140, 8], [210, 40]], { s: 0.95, n: 7 })}</g>\n    <g transform=\"translate(962 640) scale(-1 1)\">${ramo([[0, 0], [70, 10], [140, 8], [210, 40]], { s: 0.95, n: 7 })}</g>\n\n    <!-- moldura geral -->\n    <rect x=\"30\" y=\"30\" width=\"${W - 60}\" height=\"${H - 60}\" rx=\"22\" fill=\"none\" stroke=\"url(#ouro)\" stroke-width=\"2.4\"/>\n    <rect x=\"42\" y=\"42\" width=\"${W - 84}\" height=\"${H - 84}\" rx=\"14\" fill=\"none\" stroke=\"url(#ouro)\" stroke-width=\"1\" opacity=\".7\"/>\n    ${[[42, 42, 0], [W - 42, 42, 90], [W - 42, H - 42, 180], [42, H - 42, 270]].map(([x, y, a]) => `<g transform=\"translate(${x} ${y}) rotate(${a})\"><path d=\"M0 34 C 0 14, 14 0, 34 0\" fill=\"none\" stroke=\"url(#ouro)\" stroke-width=\"2\"/><circle cx=\"17\" cy=\"17\" r=\"4\" fill=\"url(#ouro)\"/></g>`).join('')}\n\n    <!-- cantos de baixo -->\n    <g transform=\"translate(46 ${H - 46}) rotate(-90)\">${ramo([[0, 0], [60, 10], [120, 0], [190, 30]], { s: 0.9, n: 7 })}</g>\n    <g transform=\"translate(${W - 46} ${H - 46}) scale(-1 1) rotate(-90)\">${ramo([[0, 0], [60, 10], [120, 0], [190, 30]], { s: 0.9, n: 7 })}</g>\n  </svg>`;\n\n  const divisor = `<svg width=\"300\" height=\"24\" viewBox=\"0 0 300 24\"><defs><linearGradient id=\"og\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#C9A45C\" stop-opacity=\"0\"/><stop offset=\".5\" stop-color=\"#C9A45C\"/><stop offset=\"1\" stop-color=\"#C9A45C\" stop-opacity=\"0\"/></linearGradient></defs><rect x=\"0\" y=\"11\" width=\"300\" height=\"1.6\" fill=\"url(#og)\"/><path d=\"M150 3 L 158 12 L 150 21 L 142 12 Z\" fill=\"#C9A45C\"/><circle cx=\"126\" cy=\"12\" r=\"2.4\" fill=\"#C9A45C\"/><circle cx=\"174\" cy=\"12\" r=\"2.4\" fill=\"#C9A45C\"/></svg>`;\n  const coracao = `<svg class=\"cor\" viewBox=\"0 0 32 30\"><path d=\"M16 28 C 6 20, 1 14, 1 8.5 C 1 4, 4.5 1, 8.5 1 C 11.6 1, 14.3 2.8, 16 5.6 C 17.7 2.8, 20.4 1, 23.5 1 C 27.5 1, 31 4, 31 8.5 C 31 14, 26 20, 16 28 Z\" fill=\"#B5574A\"/></svg>`;\n\n  const topoData = [`DIA ${dia} DE ${total}`, semana ? semana.toUpperCase() : '', d.dataBR || ''].filter(Boolean).join('<i>•</i>');\n\n  return `<!DOCTYPE html><html lang=\"pt-BR\"><head><meta charset=\"utf-8\">\n<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n<link href=\"https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=Playfair+Display:wght@600;700&family=Montserrat:wght@500;600&family=Great+Vibes&display=block\" rel=\"stylesheet\">\n<style>\n*{margin:0;padding:0;box-sizing:border-box}\nhtml,body{width:${W}px;height:${H}px;overflow:hidden}\nbody{position:relative;background:#F8F1E3;color:#2F4A2B;-webkit-font-smoothing:antialiased;font-family:'Cormorant Garamond',Georgia,serif;font-variant-numeric:lining-nums;font-feature-settings:'lnum' 1}\n.papel{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 62%,#FFFBF2 0%,#FAF3E5 55%,#F1E5CD 100%)}\n.cena{position:absolute;left:0;top:0}\n.texto{position:absolute;left:120px;right:120px;top:700px;bottom:84px;display:flex;flex-direction:column;align-items:center;text-align:center}\n.topo{font-family:'Montserrat',sans-serif;font-weight:600;font-size:22px;letter-spacing:.2em;color:#9C7A45}\n.topo i{font-style:normal;margin:0 .7em;color:#C9A45C}\n.titulo{margin-top:18px;font-style:italic;font-weight:600;font-size:52px;line-height:1;color:#7A5A36}\n.plano{margin-top:10px;display:inline-flex;align-items:center;gap:12px;font-family:'Montserrat',sans-serif;font-weight:500;font-size:17px;letter-spacing:.24em;text-transform:uppercase;color:#9C7A45}\n.plano:before,.plano:after{content:'';width:34px;height:1.4px;background:#C9A45C;opacity:.8}\n.leitura{flex:1;display:flex;flex-direction:column;justify-content:center;margin:6px 0 8px}\n.leitura{min-height:0;overflow:hidden;align-self:stretch;width:100%}\n.leitura .txt{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:${fs}px;line-height:1.18;color:#2F4A2B;letter-spacing:-.005em}\n.leitura .l{white-space:nowrap}\n.leitura .txt.quebra .l{white-space:normal}\n.tema{font-style:italic;font-weight:500;font-size:42px;color:#7A5A36;margin-top:12px}\n.progresso{display:flex;align-items:center;gap:18px;margin-top:26px;font-family:'Montserrat',sans-serif;font-weight:600;font-size:18px;letter-spacing:.14em;color:#9C7A45}\n.barra{width:420px;height:8px;border-radius:8px;background:#EADBBE;overflow:hidden}\n.barra b{display:block;height:100%;width:${Math.max(pct, 2)}%;border-radius:8px;background:linear-gradient(90deg,#B8893F,#E6C27A)}\n.assin{margin-top:10px;font-family:'Great Vibes',cursive;font-size:78px;line-height:1.15;color:#2F4A2B}\n.assin .cor{width:.32em;height:.32em;display:inline-block;vertical-align:.32em;margin-left:.08em}\n</style></head><body>\n<div class=\"papel\"></div>\n${cena}\n<div class=\"texto\">\n  <div class=\"topo\">${topoData}</div>\n  <div class=\"titulo\">Leitura do dia</div>\n  ${planoNome ? `<div class=\"plano\">${planoNome}</div>` : ''}\n  <div class=\"leitura\"><div class=\"txt\">${leituraHtml}</div></div>\n  ${divisor}\n  ${d.tema ? `<div class=\"tema\">“${esc(d.tema)}”</div>` : ''}\n  <div class=\"progresso\"><span>${pct}%</span><div class=\"barra\"><b></b></div><span>${dia}/${total}</span></div>\n  <div class=\"assin\">${assinatura}${coracao}</div>\n</div>\n<script>\n(function () {\n  function ajustar() {\n    var caixa = document.querySelector('.leitura'), t = caixa.querySelector('.txt');\n    var linhas = t.querySelectorAll('.l span');\n    var maxW = caixa.clientWidth - 10, maxH = caixa.clientHeight;\n    var f = 62;\n    function cabe() {\n      for (var i = 0; i < linhas.length; i++) if (linhas[i].getBoundingClientRect().width > maxW) return false;\n      return t.scrollHeight <= maxH;\n    }\n    t.style.fontSize = f + 'px';\n    while (f > 40 && !cabe()) { f -= 1; t.style.fontSize = f + 'px'; }\n    if (!cabe()) {\n      t.classList.add('quebra');\n      f = 52; t.style.fontSize = f + 'px';\n      while (f > 30 && t.scrollHeight > maxH) { f -= 1; t.style.fontSize = f + 'px'; }\n    }\n    document.body.setAttribute('data-ok', '1');\n  }\n  var carregou = new Promise(function (ok) { if (document.readyState === 'complete') ok(); else window.addEventListener('load', ok); });\n  var fonte = document.fonts ? document.fonts.load('600 62px \"Playfair Display\"', 'Gênesis 1–2') : Promise.resolve();\n  Promise.all([carregou, fonte.catch(function () {})])\n    .then(function () { return document.fonts ? document.fonts.ready : null; })\n    .then(ajustar, ajustar);\n})();\n</script>\n</body></html>`;\n}\n\n// 🖼️ Monta a arte fixa do dia (paisagem em aquarela + leitura) em HTML para a Browserless fotografar.\nconst saida = [];\nfor (const it of $input.all()) {\n  const base = it.json || {};\n  const html = montarArte({\n    dia: base.dia, total: base.total, dataBR: base.dataBR, leitura: base.leitura,\n    tema: base.tema, assinatura: base.assinatura, plano_nome: base.plano_nome,\n  });\n  const corpo = {\n    html,\n    options: { type: 'jpeg', quality: 90, fullPage: false },\n    viewport: { width: 1080, height: 1350, deviceScaleFactor: 1 },\n    gotoOptions: { waitUntil: ['networkidle0'], timeout: 45000 },\n    waitForTimeout: 800,\n    bestAttempt: true,\n  };\n  saida.push({ json: { ...base, html_kb: Math.round(html.length / 1024), browserless_body: JSON.stringify(corpo) } });\n}\nreturn saida;\n"
+   },
+   "id": "d55f8a76-5ca9-4ed5-a45c-eba0614be087",
+   "name": "🖼️ Montar arte (HTML)",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    3488,
+    0
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "content": "## 🧪 Fluxo de teste (pode apagar depois de 31/12)\n\nFaz **tudo igual** ao fluxo oficial **📖 Leitura Bíblica Diária**: mesma arte, legenda, áudio, horários e avisos. Só muda o que precisa mudar para ser um teste:\n- Começou em **22/12/2026** e para sozinho depois de **31/12** (nó 🧪 *Só até 31/12*). O oficial começa em 01/01.\n- Usa um **histórico só do teste**, então não atrapalha o oficial.\n\nℹ️ As mensagens **não avisam mais** que é teste, e o relatório só chega se algo falhar, como no oficial.\n\n⚠️ Ao limpar, apague só as tabelas com **🧪 TESTE** no nome. Todas as outras são do fluxo oficial.",
+    "height": 320,
+    "width": 940,
+    "color": 3
+   },
+   "id": "d7572368-efa9-4111-89b1-020e1ed5076d",
+   "name": "Sobre este teste",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -1040,
+    -960
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "messages-api",
+    "instanceName": "={{ $('📱 Número para os avisos').first().json.instancia }}",
+    "remoteJid": "={{ $json.admin }}",
+    "messageText": "={{ $json.texto }}",
+    "options_message": {
+     "delay": 1200,
+     "linkPreview": false
+    }
+   },
+   "id": "c14e02ae-921c-4c6d-ac74-9b0ea2ab8fd6",
+   "name": "📲 Avisar configuração errada",
+   "type": "n8n-nodes-evolution-api.evolutionApi",
+   "typeVersion": 1,
+   "position": [
+    1856,
+    -208
+   ],
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "evolutionApi": {
+     "name": "Evolution API"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "jsCode": "// 🎨 Escolhe qual desenho combina com a leitura do dia. Não usa IA: é uma regra fixa.\n// 1º) dias especiais (leitura exata); 2º) o livro/trecho com mais capítulos no dia.\n// O nome devolvido é a coluna \"chave\" da tabela \"Leitura Bíblica · Desenhos dos livros\".\n\n// Trechos que têm desenho próprio: [do capítulo, até o capítulo, desenho, peso]. \"=X\" usa o desenho X.\nconst TRECHOS = {\n  'Gênesis':[[6,11,'arca'],[28,28,'escada',6],[12,36,'tenda'],[37,50,'egito']],\n  'Êxodo':[[1,6,'sarca'],[12,12,'pascoa',5],[19,40,'sinai']],\n  'Números':[[13,14,'cacho',3],[17,17,'vara',5],[21,21,'serpente',7],[27,36,'cacho']],\n  'Levítico':[[24,27,'festas']],\n  'Juízes':[[13,16,'sansao']],\n  'Jó':[[24,33,'estrelas']],\n  '1 Reis':[[17,22,'carmelo']],\n  '2 Reis':[[24,25,'=Lamentações',2]],\n  'Isaías':[[13,39,'rebento'],[40,64,'aguia']],\n  'Jeremias':[[1,17,'amendoeira'],[30,33,'amendoeira'],[34,45,'=Lamentações'],[52,52,'=Lamentações']],\n  'Ezequiel':[[1,11,'rodas'],[12,32,'cedro'],[34,34,'=Pastor',6],[33,39,'vale']],\n  'Daniel':[[3,3,'fornalha',3],[6,6,'',4],[7,12,'visao']],\n  'Mateus':[[1,2,'=Natal',4],[26,27,'=Paixao',4],[28,28,'=Ressurreicao',6]],\n  'Marcos':[[14,15,'=Paixao',4],[16,16,'=Ressurreicao',6]],\n  'Lucas':[[1,2,'=Natal',4],[22,23,'=Paixao',4],[24,24,'=Ressurreicao',6]],\n  'João':[[13,17,'videira'],[18,19,'=Paixao',4],[20,21,'=Ressurreicao',6]],\n  'Atos':[[13,28,'navio']],\n  'Apocalipse':[[1,3,'candeeiros',2],[4,20,'trono'],[21,22,'',4]],\n};\n\n// Dias especiais: leitura exata → desenho que combina com o tema do dia.\nconst DIAS = {\n  // Divisão de 6 e 7 capítulos por dia (planner da Pastora)\n  // Ordem alfabética da Pastora (dias 11 a 180)\n  'Colossenses 2–4; 1 Coríntios 1–4': 'Colossenses',\n  '1 Crônicas 25–29; 2 Crônicas 1–2': '1 Reis',\n  '2 Crônicas 31–36; Daniel 1': 'Lamentações',\n  'Deuteronômio 32–34; Eclesiastes 1–4': 'Deuteronômio#nebo',\n  'Êxodo 23–29': 'Levítico',\n  'Êxodo 37–40; Ezequiel 1–3': 'Números',\n  'Gênesis 22–28': 'Gênesis#escada',\n  'Isaías 47–53': 'Isaías',\n  'Jeremias 44–50': 'Naum',\n  'João 6–12': 'Paes',\n  '2 João 1; 3 João 1; Joel 1–3; Jonas 1–2': 'Jonas',\n  'Josué 6–12': 'Josué#sol',\n  'Josué 20–24; Judas 1; Juízes 1': 'Judas',\n  'Juízes 16–21; Lamentações 1': 'Juízes#sansao',\n  'Levítico 18–24': 'Levítico#festas',\n  'Malaquias 2–4; Marcos 1–4': 'Malaquias',\n  'Marcos 12–16; Mateus 1–2': 'Ressurreicao',\n  'Mateus 17–23': 'Entrada',\n  'Mateus 24–28; Miqueias 1–2': 'Ressurreicao',\n  'Naum 2–3; Neemias 1–4': 'Naum',\n  'Números 34–36; Obadias 1; Oseias 1–2': 'Obadias',\n  '2 Pedro 2–3; Provérbios 1–4': '2 Pedro',\n  'Provérbios 23–28': 'Provérbios#macas',\n  'Provérbios 29–31; Salmos 1–3': 'Salmos#ribeiros',\n  'Salmos 16–21': 'Salmos#noite',\n  'Salmos 22–27': 'Pastor',\n  'Salmos 28–33': 'Salmos',\n  '1 Reis 10–15': '2 Samuel',\n  '2 Reis 12–17': 'Lamentações',\n  '2 Reis 18–23': '2 Crônicas',\n  '1 Samuel 3–8': '1 Samuel#lampada',\n  '1 Samuel 15–20': '1 Samuel#uncao',\n  '1 Samuel 27–31; 2 Samuel 1': '2 Samuel',\n  '2 Samuel 2–7': '1 Crônicas',\n  '2 Samuel 20–24; Sofonias 1': 'Salmos#montes',\n  'Sofonias 2–3; 1 Tessalonicenses 1–4': 'Sofonias',\n  '2 Timóteo 4; Tito 1–3; Zacarias 1–2': '2 Timóteo',\n  'Zacarias 9–14': 'Entrada',\n  // Planos anteriores e cronológico\n  'Josué 10–16': 'Josué#sol',\n  'Josué 8–14': 'Josué#sol',\n  '1 Samuel 1–7': '1 Samuel#lampada',\n  '1 Samuel 2–8': '1 Samuel#lampada',\n  '1 Samuel 14–19': '1 Samuel#uncao',\n  '1 Samuel 15–21': '1 Samuel#uncao',\n  '1 Reis 13–19': '1 Reis#carmelo',\n  'Salmos 19–24': 'Pastor',\n  'Salmos 20–26': 'Pastor',\n  'Salmos 38–44': 'Salmos#ribeiros',\n  'Salmos 40–45': 'Salmos#ribeiros',\n  'Daniel 2–8': 'Daniel#fornalha',\n  'Atos 6–12': 'Atos#damasco',\n  'Atos 3–9': 'Atos#damasco',\n  'Deuteronômio 31–34; Josué 1–2': 'Deuteronômio#nebo',\n  'Deuteronômio 28–34': 'Deuteronômio#nebo',\n  'Mateus 17–22': 'Entrada',\n  'Provérbios 24–30': 'Provérbios#macas',\n  // Divisão antiga (por tempo de leitura)\n  'Joel 1–3; Daniel 1–3': 'Joel+Daniel#fornalha',\n  '2 João; 3 João; Apocalipse 1–6': '3 João+Apocalipse#candeeiros',\n  '2 João; 3 João; Joel 1–3; Jonas 1–4': '2 João+Joel',\n  'Números 35–36; Obadias; Oseias 1–7': 'Obadias',\n  '2 Reis 24–25; 2 Crônicas 36; Habacuque 1–3': 'Habacuque',\n  'Habacuque 1–3; Hebreus 1–7': 'Habacuque',\n  'Ageu 1–2; Amós 1–7': 'Ageu',\n  'Ageu 1–2; Zacarias 1–8': 'Ageu',\n  'Sofonias 3; 1 Tessalonicenses 1–5; 2 Tessalonicenses 1–3; Tiago 1': '2 Tessalonicenses',\n  'Hebreus 10–13; 2 Timóteo 1–4': '2 Timóteo',\n  '2 Timóteo 1–4; Tito 1–3; Zacarias 1–5': 'Tito',\n  'Filemom; Filipenses 1–4; Gálatas 1–3': 'Filemom',\n  'Filipenses 1–4; 1 Timóteo 1–6': 'Filipenses',\n  '1 Pedro 4–5; 2 Pedro 1–3; Provérbios 1–4': '2 Pedro',\n  'Josué 23–24; Judas; Juízes 1–2': 'Judas',\n  'Deuteronômio 17–23': 'Rute',\n  'Deuteronômio 21–27': 'Rute',\n  'Levítico 18–23': 'Rute',\n  'Deuteronômio 29–34': 'Deuteronômio#nebo',\n  'Deuteronômio 32–34; Eclesiastes 1–3': 'Deuteronômio#nebo',\n  'Josué 7–10': 'Josué#sol',\n  '1 Samuel 1–6': '1 Samuel#lampada',\n  'Salmos 148–150; 1 Samuel 1–5': '1 Samuel#lampada',\n  '1 Samuel 7–12': '1 Samuel#ebenezer',\n  '1 Samuel 6–11': '1 Samuel#ebenezer',\n  '1 Samuel 13–16': '1 Samuel#uncao',\n  '1 Samuel 12–16': '1 Samuel#uncao',\n  '2 Samuel 2–6': '1 Crônicas',\n  '2 Samuel 21–24; Sofonias 1–2': 'Salmos#montes',\n  '1 Crônicas 17–23': '2 Samuel',\n  '2 Coríntios 11–13; 1 Crônicas 1–4': '2 Coríntios',\n  '2 Crônicas 1–6': '1 Reis',\n  '2 Crônicas 21–26': '2 Samuel',\n  '2 Crônicas 32–36': 'Esdras',\n  '2 Crônicas 13–17; 1 Reis 17–18': '1 Reis#carmelo',\n  '2 Crônicas 10–12; 1 Reis 15–16': '2 Samuel',\n  '1 Reis 9; 2 Crônicas 8; Provérbios 25–29': 'Provérbios#macas',\n  'Provérbios 14–21': 'Provérbios#macas',\n  'Provérbios 30–31; 1 Reis 1–2': '3 João',\n  'Provérbios 30–31; 1 Reis 12–14': '3 João',\n  'Isaías 34–40': 'Isaías#aguia',\n  'Isaías 49–57': 'Isaías',\n  'Isaías 47–54': 'Isaías',\n  'Jeremias 32–36': 'Jeremias#amendoeira',\n  'Zacarias 6–14': 'Entrada',\n  'Salmos 1–2, 15, 22–24, 47, 68, 89, 96, 100–101, 105, 132': 'Pastor',\n  'Salmos 20–34': 'Pastor',\n  'Salmos 119; 1 Reis 3–4': 'Provérbios',\n  'Marcos 1; Lucas 3–4; João 1–2': 'Batismo',\n  'Malaquias 1–4; Marcos 1–3': 'Batismo',\n  'Marcos 6; Mateus 14; Lucas 9; João 6': 'Paes',\n  'Marcos 9; João 7–10': 'Pastor',\n  'João 6–9': 'Paes',\n  'Mateus 21–25': 'Entrada',\n  'João 15–19': 'João#videira',\n  'Marcos 14–16; Mateus 1–3': 'Ressurreicao',\n  'Mateus 26–28; Miqueias 1–3': 'Ressurreicao',\n  'Salmos 35–47': 'Salmos#ribeiros',\n  'Daniel 1–4': 'Daniel#fornalha',\n  'João 20–21; Atos 1–4': 'Atos',\n  'Atos 5–9': 'Atos#damasco',\n  'Atos 7–10': 'Atos#damasco',\n  'Atos 26–28; Colossenses 1–4': 'Atos#navio',\n  'Êxodo 25–29': 'Levítico',\n  'Êxodo 26–30': 'Levítico',\n  'Êxodo 36–40': 'Números',\n  'Salmos 102–104; 2 Samuel 5; 1 Crônicas 11–12': '2 Samuel',\n  '2 Reis 10–13; 2 Crônicas 24': 'Ageu',\n  '2 Reis 12–16': '2 Samuel',\n  '2 Reis 17–20': '2 Crônicas',\n  '2 Reis 22–23; 2 Crônicas 34–35': 'Esdras',\n  '2 Reis 21–25': 'Esdras',\n  'Isaías 33–39': 'Isaías#aguia',\n  'Jeremias 49–51': 'Naum',\n  'Jeremias 50–52': 'Naum',\n  'João 12; Mateus 26; Marcos 14': '1 Coríntios',\n  'Lucas 5–8': 'Marcos',\n};\n\nconst SALMOS = ['', 'montes', 'ribeiros', 'noite'];\nconst SALMOS_MARCANTES = [[23, ''], [1, 'ribeiros'], [121, 'montes'], [8, 'noite']];\n\nconst normal = (t) => String(t || '').replace(/[-—]/g, '–').replace(/\\s*,\\s*/g, ', ').replace(/\\s+/g, ' ').trim();\n\n// Nomes diferentes para o mesmo livro: a leitura mostra \"Cantares\", o desenho está guardado como \"Cânticos\".\nconst APELIDOS = { 'Cantares': 'Cânticos', 'Cantares de Salomão': 'Cânticos' };\n\nconst lerLeitura = (t) => {\n  const out = [];\n  for (const p of normal(t).split(/;\\s*/)) {\n    const m = p.trim().match(/^((?:[123] )?[^\\d]+?)(?:\\s+([\\d–, ]+))?$/);\n    if (!m) continue;\n    const caps = [];\n    if (!m[2]) caps.push(1);\n    else for (const f of m[2].split(',')) {\n      const [a, b] = f.trim().split('–').map(Number);\n      if (a) for (let c = a; c <= (b || a); c++) caps.push(c);\n    }\n    out.push({ livro: APELIDOS[m[1].trim()] || m[1].trim(), caps });\n  }\n  return out;\n};\n\nconst escolher = (leitura) => {\n  const especial = DIAS[normal(leitura)];\n  if (especial) return especial;\n  const pontos = new Map();\n  const somar = (k, v) => pontos.set(k, (pontos.get(k) || 0) + v);\n  for (const { livro, caps } of lerLeitura(leitura)) {\n    if (livro === 'Salmos') {\n      const mk = SALMOS_MARCANTES.find(([c]) => caps.includes(c));\n      const v = mk ? mk[1] : SALMOS[Math.floor(caps[0] / 9) % 4];\n      somar(v ? `Salmos#${v}` : 'Salmos', caps.length * 0.6);\n      continue;\n    }\n    for (const c of caps) {\n      const f = (TRECHOS[livro] || []).find(([a, b]) => c >= a && c <= b);\n      const k = !f || !f[2] ? livro : f[2][0] === '=' ? f[2].slice(1) : `${livro}#${f[2]}`;\n      somar(k, (f && f[3]) || 1);\n    }\n  }\n  let melhor = '', maior = 0;\n  for (const [k, v] of pontos) if (v > maior) { melhor = k; maior = v; }\n  return melhor;\n};\n\nreturn $input.all().map((it) => {\n  let desenho = '';\n  try { desenho = escolher(it.json.leitura); } catch (e) { desenho = ''; }\n  return { json: { ...it.json, desenho }, pairedItem: it.pairedItem };\n});"
+   },
+   "id": "0307c38a-ddbe-4e8e-b8a7-e62ef9f6dfde",
+   "name": "🎨 Escolher o desenho do livro",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    3712,
+    0
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "operation": "get",
+    "dataTableId": {
+     "__rl": true,
+     "cachedResultName": "Leitura Bíblica · Desenhos dos livros",
+     "mode": "id",
+     "value": "luAyTpMsY2C9jW5L"
+    },
+    "matchType": "allConditions",
+    "filters": {
+     "conditions": [
+      {
+       "keyName": "chave",
+       "keyValue": "={{ $json.desenho }}"
+      }
+     ]
+    },
+    "limit": 1
+   },
+   "id": "ddd6ed36-b06b-4545-a563-a7ace699b380",
+   "name": "🗃️ Buscar o desenho",
+   "type": "n8n-nodes-base.dataTable",
+   "typeVersion": 1.1,
+   "position": [
+    3936,
+    0
+   ],
+   "alwaysOutputData": true,
+   "retryOnFail": true,
+   "maxTries": 2,
+   "waitBetweenTries": 3000,
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "jsCode": "// 🖌️ Coloca o desenho do livro dentro do arco da arte e pede a foto em alta (2160×2700).\n// Se o desenho não for encontrado na tabela, a arte segue com a paisagem padrão: a leitura nunca deixa de sair por isso.\nconst INICIO = '<g clip-path=\"url(#janela)\">';\nconst FIM = '<!-- molduras douradas do arco -->';\n\nconst desenhos = new Map();\nfor (const it of $input.all()) {\n  const r = it.json || {};\n  const img = String(r.imagem || '').trim();\n  if (r.chave && /^[A-Za-z0-9+/=]{1000,}$/.test(img)) desenhos.set(r.chave, img);\n}\n\nreturn $('🎨 Escolher o desenho do livro').all().map((it) => {\n  const base = it.json;\n  const corpo = JSON.parse(base.browserless_body);\n  const img = desenhos.get(base.desenho);\n  const a = corpo.html.indexOf(INICIO);\n  const b = corpo.html.indexOf(FIM);\n  const ok = !!img && a > 0 && b > a;\n  if (ok) {\n    corpo.html = corpo.html.slice(0, a + INICIO.length)\n      + `<image href=\"data:image/webp;base64,${img}\" x=\"160\" y=\"96\" width=\"760\" height=\"564\" preserveAspectRatio=\"none\"/></g>`\n      + corpo.html.slice(b);\n  }\n  corpo.viewport.deviceScaleFactor = 2;\n  corpo.options.quality = 88;\n  return { json: { dia: base.dia, plano: base.plano, desenho: base.desenho, desenho_ok: ok, browserless_body: JSON.stringify(corpo) } };\n});\n"
+   },
+   "id": "e3f82fda-76af-42f5-8df5-56a87d894530",
+   "name": "🖌️ Colocar o desenho na arte",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    4160,
+    0
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "jsCode": "// 🛡️ Último filtro antes do WhatsApp. O que não estiver perfeito NÃO vai para o grupo:\n// legenda estranha é refeita, imagem ruim vira só texto e áudio ruim não é enviado.\nconst ctx = $input.first().json;\nconst cfg = $('⚙️ CONFIGURAÇÕES (edite aqui)').first().json;\nconst txt = (v) => String(v ?? '').trim();\nconst avisos = [];\n\n// ✍️ Legenda\nconst partes = txt(ctx.leitura).split(/;\\s*/).filter(Boolean);\nconst ESTRANHO = /undefined|\\bnull\\b|\\bNaN\\b|\\[object|%%|\\{\\{|\\}\\}|\\$json|Invalid|<\\/?[a-z][^>]*>|\\berr(o|or|ors)\\b|exception|\\bfail|falh(a|ou)|ECONN|ETIMEDOUT|timeout|unauthorized|forbidden|https?:\\/\\//i;\nlet legenda = txt(ctx.legenda);\nconst legendaBoa = legenda.length >= 40 && legenda.length <= 1500 && !ESTRANHO.test(legenda)\n  && legenda.includes(`Dia ${ctx.dia}/${ctx.total}`) && partes.length > 0 && partes.every(p => legenda.includes(p));\nif (!legendaBoa) {\n  const ola = DateTime.now().setZone('America/Sao_Paulo').hour < 12 ? 'Bom dia' : 'Boa tarde';\n  legenda = [`☀️ *${ola}!*`, '', `📍 *Dia ${ctx.dia}/${ctx.total}*`, '', ...partes.map(p => `> 📖 *${p}*`), '', '🙏 Boa leitura!'].join('\\n');\n  avisos.push('a legenda veio estranha e foi refeita');\n}\n\n// 🖼️ Imagem: precisa ser um JPG inteiro, no tamanho certo e com conteúdo\nconst motivoImagem = (b64) => {\n  if (!b64) return txt(ctx.erro_imagem) || 'a imagem não ficou pronta';\n  const b = Buffer.from(b64, 'base64');\n  if (b.length < 150000) return `a imagem veio pequena demais (${Math.round(b.length / 1024)} KB)`;\n  if (!(b[0] === 0xFF && b[1] === 0xD8 && b[2] === 0xFF)) return 'o arquivo não é uma imagem JPG';\n  if (b.subarray(-64).lastIndexOf(Buffer.from([0xFF, 0xD9])) < 0) return 'a imagem veio cortada';\n  let i = 2;\n  while (i < b.length - 9) {\n    if (b[i] !== 0xFF) { i++; continue; }\n    const m = b[i + 1];\n    if (m >= 0xC0 && m <= 0xCF && ![0xC4, 0xC8, 0xCC].includes(m)) {\n      const h = b.readUInt16BE(i + 5), w = b.readUInt16BE(i + 7);\n      return w >= 1000 && Math.abs(w / h - 0.8) < 0.02 ? '' : `a imagem veio no tamanho errado (${w}x${h})`;\n    }\n    if (m === 0xFF) { i++; continue; }\n    i += 2 + b.readUInt16BE(i + 2);\n  }\n  return 'não consegui ler a imagem';\n};\nlet erro_imagem = '';\ntry { erro_imagem = motivoImagem(txt(ctx.media_b64)); } catch (e) { erro_imagem = 'não consegui conferir a imagem'; }\nconst tem_imagem = !erro_imagem;\n\n// 🎧 Áudio: precisa ser um MP3 e ter duração compatível com o texto (senão veio cortado)\nconst motivoAudio = (b64) => {\n  const b = Buffer.from(b64, 'base64');\n  const mp3 = b.toString('latin1', 0, 3) === 'ID3' || (b[0] === 0xFF && (b[1] & 0xE0) === 0xE0);\n  if (!mp3) return 'o serviço de voz não devolveu um áudio';\n  const vel = Math.max(0.5, Number(cfg.velocidade_audio) || 1);\n  if (b.length < txt(ctx.roteiro_audio).length * 200 / vel) return 'o áudio veio cortado';\n  return '';\n};\nlet audio_erro = txt(ctx.audio_erro);\nlet tem_audio = !!ctx.tem_audio && !!ctx.audio_b64;\nif (tem_audio) {\n  try { audio_erro = motivoAudio(txt(ctx.audio_b64)); } catch (e) { audio_erro = 'não consegui conferir o áudio'; }\n  tem_audio = !audio_erro;\n}\nif (!tem_audio) legenda = legenda.replace(/\\n\\n🎧 [^\\n]*/, ''); // sem áudio, a legenda não promete áudio\n\nreturn [{ json: {\n  ...ctx, legenda, tem_imagem, media_b64: tem_imagem ? ctx.media_b64 : '', erro_imagem,\n  tem_audio, audio_b64: tem_audio ? ctx.audio_b64 : '', audio_erro, avisos,\n  carimbo: `${ctx.chave}-${ctx.plano}-${Date.now()}`, comecou: Date.now(),\n} }];"
+   },
+   "id": "ac5baff8-b938-433b-9e39-954ea3f8c1b5",
+   "name": "🛡️ Porteiro (confere tudo antes)",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    7648,
+    448
+   ]
+  },
+  {
+   "parameters": {
+    "operation": "fetch-instances"
+   },
+   "id": "b0c7856d-008c-4c42-a58c-ddace44570af",
+   "name": "📡 WhatsApp conectado?",
+   "type": "n8n-nodes-evolution-api.evolutionApi",
+   "typeVersion": 1,
+   "position": [
+    7872,
+    448
+   ],
+   "alwaysOutputData": true,
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "evolutionApi": {
+     "name": "Evolution API"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "resource": "chat-api",
+    "operation": "find-messages",
+    "instanceName": "={{ $('📱 Rodízio: escolher o número').first().json.instancia }}",
+    "remoteJid": "={{ $('🛡️ Porteiro (confere tudo antes)').first().json.destino }}",
+    "offset": 200
+   },
+   "id": "616f1694-c339-4da7-b9cf-96bf31443a65",
+   "name": "🔎 Já chegou no grupo?",
+   "type": "n8n-nodes-evolution-api.evolutionApi",
+   "typeVersion": 1,
+   "position": [
+    8320,
+    448
+   ],
+   "alwaysOutputData": true,
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "evolutionApi": {
+     "name": "Evolution API"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "jsCode": "// 🚦 Decide o próximo passo deste grupo, sem nunca mandar nada repetido:\n// enviar · esperar 1 minuto (WhatsApp reconectando) · encerrar (já chegou, ou desisto por agora e aviso o admin).\n// Por qual número enviar quem escolhe é o nó 📱 Rodízio.\nconst LIMITE_MIN = 10;      // quanto tempo espera algum número voltar\nconst MAX_AUDIOS = 3;       // tentativas do áudio\nconst PAGINA = 200;         // mensagens lidas do grupo (igual aos nós 🔎)\nconst TZ = 'America/Sao_Paulo';\nconst ctx = $('🛡️ Porteiro (confere tudo antes)').first().json;\nconst rod = $('📱 Rodízio: escolher o número').first().json;\nconst txt = (v) => String(v ?? '').trim();\nconst real = ctx.modo !== 'previa';\n// Última passagem de um nó, só se for deste mesmo grupo nesta mesma execução\nconst ultima = (no) => { try { const j = $(no).first().json; return j && j.carimbo === ctx.carimbo ? j : null; } catch (e) { return null; } };\nconst envio = ultima('📮 Conferir envio');\nconst audio = ultima('🎙️ Resultado do áudio');\nconst espera = ultima('⏳ Esperar 1 min e tentar de novo');\nconst minutos = (Date.now() - ctx.comecou) / 60000;\n\n// 📡 Tem algum número conectado?\nconst estado = rod.estado;\nconst conectado = rod.conectado;\n\n// 🔎 A leitura de hoje já está no grupo? Olha pelo número escolhido e pelo outro (o que tentou por último, ou o principal).\nconst inicioHoje = DateTime.now().setZone(TZ).startOf('day').toSeconds();\n// Só vale como \"conferido\" se a lista alcança o começo do dia (num grupo muito movimentado poderia não alcançar)\nconst ver = (no) => {\n  const m = $(no).first().json || {};\n  const regs = m.data && m.data.messages && m.data.messages.records;\n  return Array.isArray(regs) && (regs.length < PAGINA || regs.some(r => r && Number(r.messageTimestamp) < inicioHoje)) ? regs : null;\n};\nconst peloEscolhido = ver('🔎 Já chegou no grupo?');\nconst peloOutro = ver('🔎 Conferir pelo outro número');\n// Se quem tentou por último foi o outro número, a conferência dele é obrigatória\nconst leu = !!peloEscolhido && (!!peloOutro || rod.usado !== rod.outro);\nconst deHoje = (leu ? [...peloEscolhido, ...(peloOutro || [])] : []).filter(r => r && r.key && Number(r.messageTimestamp) >= inicioHoje);\nconst textoDe = (r) => { let g = r.message || {}; g = (g.ephemeralMessage && g.ephemeralMessage.message) || g; return txt((g.imageMessage && g.imageMessage.caption) || g.conversation || (g.extendedTextMessage && g.extendedTextMessage.text)); };\nconst primeira = txt(ctx.leitura).split(/;\\s*/)[0];\n// Vale a mensagem de qualquer número: quem mandou pode ter sido outro do rodízio\nconst leituras = deHoje.filter(r => textoDe(r).includes(`Dia ${ctx.dia}/${ctx.total}`) && textoDe(r).includes(primeira));\nconst leitura = leituras.find(r => r.key.fromMe) || leituras[0];\nconst noGrupo = real && !!leitura;\nconst quando = Math.min(...leituras.map(r => Number(r.messageTimestamp)));\nconst autores = leituras.map(r => r.key.participant).filter(Boolean);\nconst audioNoGrupo = noGrupo && deHoje.some(r => r.messageType === 'audioMessage' && /^3EB0/.test(txt(r.key.id)) && Number(r.messageTimestamp) >= quando\n  && (r.key.fromMe || autores.includes(r.key.participant)));\n\nconst entregue = !!ctx.so_audio || noGrupo || !!(envio && envio.ok);\nconst envios = envio ? envio.envios : 0;\nconst audios = audio ? audio.audio_tentativas : 0;\nconst base = { carimbo: ctx.carimbo, whatsapp: estado, instancia: rod.instancia, falhas: rod.falhas, varios: rod.varios };\nconst esperar = (motivo) => [{ json: { ...base, acao: 'esperar', motivo } }];\nconst desistir = (motivo) => [{ json: { ...base, acao: 'encerrar', success: false, error: { message: motivo, details: motivo } } }];\nconst jaChegou = () => [{ json: { ...base, acao: 'encerrar', success: true, ja_estava: !(envio && envio.ok), via: envio && envio.ok ? envio.via : '',\n  enviado_por: envio && envio.ok ? envio.instancia : '',\n  audio_no_grupo: audioNoGrupo, audio_pode: !audioNoGrupo && audios < MAX_AUDIOS, audio_tentativas: audios, audio_ultimo: audio ? audio.audio_status : '',\n  data: { key: { id: (envio && envio.ok && envio.mensagem_id) || (leitura && leitura.key.id) || '' } } } }];\n\n// Tudo resolvido (ou sem áudio para mandar): encerra sem precisar do WhatsApp\nif (entregue && (audioNoGrupo || !ctx.tem_audio || audios >= MAX_AUDIOS)) return jaChegou();\nif (!conectado) {\n  if (minutos < LIMITE_MIN) return esperar('desconectado');\n  return entregue ? [{ json: { ...jaChegou()[0].json, audio_pode: false, audio_ultimo: `não enviado (WhatsApp ${estado})` } }] : desistir(`WhatsApp fora do ar (${estado}) por mais de ${LIMITE_MIN} minutos`);\n}\n// Acabou de voltar: espera mais uma volta para a conexão firmar\nif (espera && espera.motivo === 'desconectado') return esperar('firmando');\nif (entregue) {\n  // Se o áudio já foi tentado antes e não dá para conferir o grupo, não arrisca repetir\n  if ((audios > 0 || ctx.so_audio) && !leu && real) return [{ json: { ...jaChegou()[0].json, audio_pode: false, audio_ultimo: (audio && audio.audio_status) || 'não enviado (não consegui conferir se já tinha chegado)' } }];\n  return jaChegou();\n}\n// Já houve tentativa antes: só manda de novo se conseguir conferir que não chegou\nif (!leu && real && (envios > 0 || ctx.modo === 'repescagem')) {\n  return minutos < LIMITE_MIN ? esperar('conferindo') : desistir('não consegui conferir se a mensagem já tinha chegado, então não repeti');\n}\nif (rod.esgotou) return desistir(`${(envio && envio.erro) || 'o WhatsApp recusou a mensagem'}${rod.varios ? ` (tentei por: ${Object.keys(rod.falhas).join(', ')})` : ''}`);\nreturn [{ json: { ...ctx, ...base, acao: 'enviar', tentativa: envios + 1, usar_imagem: !!ctx.tem_imagem && !rod.ultima_chance } }];\n"
+   },
+   "id": "32d899f3-77d7-4268-ae36-79ce1215f4e9",
+   "name": "🚦 Decidir",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    8768,
+    448
+   ]
+  },
+  {
+   "parameters": {
+    "rules": {
+     "values": [
+      {
+       "conditions": {
+        "combinator": "and",
+        "conditions": [
+         {
+          "leftValue": "={{ $json.acao }}",
+          "operator": {
+           "operation": "equals",
+           "type": "string"
+          },
+          "rightValue": "enviar"
+         }
+        ],
+        "options": {
+         "caseSensitive": true,
+         "leftValue": "",
+         "typeValidation": "strict",
+         "version": 2
+        }
+       },
+       "renameOutput": true,
+       "outputKey": "Enviar"
+      },
+      {
+       "conditions": {
+        "combinator": "and",
+        "conditions": [
+         {
+          "leftValue": "={{ $json.acao }}",
+          "operator": {
+           "operation": "equals",
+           "type": "string"
+          },
+          "rightValue": "esperar"
+         }
+        ],
+        "options": {
+         "caseSensitive": true,
+         "leftValue": "",
+         "typeValidation": "strict",
+         "version": 2
+        }
+       },
+       "renameOutput": true,
+       "outputKey": "Esperar"
+      }
+     ]
+    },
+    "options": {
+     "fallbackOutput": "extra",
+     "renameFallbackOutput": "Encerrar"
+    }
+   },
+   "id": "c563f09b-479e-47a8-9aae-ee1ee38167b2",
+   "name": "🔀 O que fazer agora?",
+   "type": "n8n-nodes-base.switch",
+   "typeVersion": 3.2,
+   "position": [
+    8992,
+    448
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// 📮 Vê se o WhatsApp aceitou a mensagem. Se não aceitou, o fluxo espera, confere o grupo e tenta de novo.\nconst d = $('🚦 Decidir').first().json;\n// A Evolution só confirma com success = true. Quando falha, o motivo vem fora do json (em \"error\").\nconst it = $input.first() || {};\nconst r = it.json || {};\nconst ok = r.success === true;\nconst motivoDoErro = () => { const e = it.error || r.error || {}; const d = e.error || e; return String((typeof d === 'string' ? d : (d.details || d.description || d.message)) || 'sem resposta da Evolution').slice(0, 300); };\nconst erro = ok ? '' : motivoDoErro();\nreturn [{ json: {\n  success: ok, ok, erro, motivo: 'falhou', carimbo: d.carimbo, envios: d.tentativa, instancia: d.instancia, enviado_por: d.instancia,\n  falhas: ok ? (d.falhas || {}) : { ...(d.falhas || {}), [d.instancia]: ((d.falhas || {})[d.instancia] || 0) + 1 }, // número que recusou vai para o fim da fila do 📱 Rodízio\n  via: d.usar_imagem ? 'imagem' : 'texto',\n  mensagem_id: (r.data && r.data.key && r.data.key.id) || '',\n  error: ok ? undefined : { message: erro, details: erro },\n} }];\n"
+   },
+   "id": "e4559b11-5275-47df-8480-c88e0e7d1d6f",
+   "name": "📮 Conferir envio",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    9664,
+    320
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "combinator": "and",
+     "conditions": [
+      {
+       "leftValue": "={{ $json.ok }}",
+       "operator": {
+        "operation": "true",
+        "singleValue": true,
+        "type": "boolean"
+       },
+       "rightValue": ""
+      }
+     ],
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 1
+     }
+    },
+    "options": {}
+   },
+   "id": "f2a75c68-f12e-43cc-8096-b33bac87a01d",
+   "name": "✅ Chegou?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    9888,
+    320
+   ]
+  },
+  {
+   "parameters": {
+    "amount": 60
+   },
+   "id": "efdcc887-cd14-419b-b5e3-e5ad94c44569",
+   "name": "⏳ Esperar 1 min e tentar de novo",
+   "type": "n8n-nodes-base.wait",
+   "typeVersion": 1.1,
+   "position": [
+    9216,
+    736
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "combinator": "and",
+     "conditions": [
+      {
+       "leftValue": "={{ $json.audio_resolvido || $json.audio_tentativas >= 3 }}",
+       "operator": {
+        "operation": "true",
+        "singleValue": true,
+        "type": "boolean"
+       },
+       "rightValue": ""
+      }
+     ],
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 1
+     }
+    },
+    "options": {}
+   },
+   "id": "72954b0a-4a45-4b1c-ab2a-62fe907049f3",
+   "name": "✅ Áudio resolvido?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    11008,
+    320
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// 🌿 Escolhe o som de fundo que combina com a leitura do dia (regra fixa, sem IA).\n// Para mudar: em ⚙️ CONFIGURAÇÕES, som_de_fundo = auto | desligado | nome de um som (ex.: mar).\n// Sons disponíveis = coluna \"chave\" da tabela \"Leitura Bíblica · Sons de fundo\".\nconst ctx = $('⏳ Espera aleatória (anti-bloqueio)').first().json;\nconst cfg = $('⚙️ CONFIGURAÇÕES (edite aqui)').first().json;\nconst txt = (v) => String(v ?? '').trim();\n\n// Quando nada combina de forma especial, reveza os sons mais calmos.\nconst CALMOS = ['passarinhos_calmos', 'riacho', 'passarinhos_manha', 'vento'];\n// Desenho do dia → sons que combinam (se houver mais de um, reveza conforme o dia).\nconst SONS = {\n  'Gênesis': ['passarinhos_manha'], 'Gênesis#arca': ['chuva'], 'Gênesis#tenda': ['fogueira', 'passarinhos_calmos', 'noite'], 'Gênesis#escada': ['noite'], 'Gênesis#egito': ['riacho', 'vento'],\n  'Êxodo': ['mar'], 'Êxodo#sarca': ['fogueira', 'vento'], 'Êxodo#pascoa': ['noite'], 'Êxodo#sinai': ['tempestade'],\n  'Levítico': ['fogueira', 'vento', 'passarinhos_calmos'], 'Levítico#festas': ['passarinhos_manha'],\n  'Números': ['fogueira', 'noite', 'vento'], 'Números#cacho': ['riacho', 'passarinhos_calmos'], 'Números#vara': ['vento'], 'Números#serpente': ['vento'],\n  'Deuteronômio': ['vento', 'fogueira', 'passarinhos_calmos'], 'Deuteronômio#nebo': ['passarinhos_calmos'], 'Josué': ['riacho', 'vento'], 'Josué#sol': ['passarinhos_calmos'],\n  'Juízes': ['fogueira', 'riacho'], 'Juízes#sansao': ['vento'], 'Rute': ['passarinhos_manha'],\n  '1 Samuel': ['passarinhos_calmos', 'vento', 'riacho'], '1 Samuel#lampada': ['noite'], '1 Samuel#ebenezer': ['tempestade'], '1 Samuel#uncao': ['passarinhos_calmos'],\n  '1 Reis#carmelo': ['chuva'], 'Ester': ['noite'], 'Jó': ['vento', 'passarinhos_calmos'], 'Jó#estrelas': ['noite'],\n  'Salmos': ['passarinhos_manha', 'riacho'], 'Salmos#montes': ['vento', 'passarinhos_calmos'], 'Salmos#ribeiros': ['riacho'], 'Salmos#noite': ['noite'],\n  'Eclesiastes': ['vento'], 'Cânticos': ['passarinhos_manha'],\n  'Isaías': ['passarinhos_calmos', 'vento', 'riacho'], 'Isaías#aguia': ['vento', 'passarinhos_manha'], 'Isaías#rebento': ['riacho', 'passarinhos_calmos', 'vento'],\n  'Jeremias': ['vento', 'fogueira', 'passarinhos_calmos'], 'Jeremias#amendoeira': ['passarinhos_calmos', 'riacho'], 'Lamentações': ['chuva', 'vento'],\n  'Ezequiel': ['riacho'], 'Ezequiel#rodas': ['tempestade'], 'Ezequiel#cedro': ['vento', 'passarinhos_calmos', 'riacho'], 'Ezequiel#vale': ['vento'],\n  'Daniel': ['noite'], 'Daniel#fornalha': ['fogueira'], 'Joel+Daniel#fornalha': ['fogueira'], 'Daniel#visao': ['mar', 'noite'],\n  'Joel': ['chuva'], '2 João+Joel': ['chuva'], 'Jonas': ['barco'], 'Naum': ['tempestade'], 'Malaquias': ['passarinhos_manha'],\n  'Mateus': ['passarinhos_calmos', 'mar', 'riacho'], 'Marcos': ['mar', 'passarinhos_calmos'], 'Natal': ['noite'], 'Batismo': ['riacho'], 'Paes': ['mar'], 'Pastor': ['riacho'],\n  'Entrada': ['passarinhos_manha'], 'Paixao': ['vento'], 'Ressurreicao': ['passarinhos_manha'], 'João#videira': ['passarinhos_calmos'],\n  'Atos': ['vento', 'riacho', 'passarinhos_calmos'], 'Atos#navio': ['barco', 'mar'], '2 Pedro': ['noite'],\n  'Apocalipse': ['riacho'], 'Apocalipse#candeeiros': ['mar'], '3 João+Apocalipse#candeeiros': ['mar'], 'Apocalipse#trono': ['tempestade', 'mar'],\n};\n\nconst pedido = txt(cfg.som_de_fundo).toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').replace(/[\\s-]+/g, '_') || 'auto';\nlet som = '';\nif (/^(desligado|nao|false|nenhum|sem_som)$/.test(pedido)) som = '';\nelse if (pedido !== 'auto') som = pedido;\nelse {\n  const dia = Number(ctx.dia) || 1;\n  let desenho = '';\n  try {\n    const it = $('🎨 Escolher o desenho do livro').all().find(i => i.json.plano === ctx.plano && Number(i.json.dia) === dia);\n    desenho = txt(it && it.json.desenho);\n  } catch (e) { desenho = ''; }\n  const lista = SONS[desenho] || CALMOS;\n  som = lista[dia % lista.length];\n  // Quando Deus fala com Jó do meio da tempestade (Jó 38)\n  if (/Jó 3\\d–42/.test(txt(ctx.leitura))) som = 'tempestade';\n}\nreturn [{ json: { som } }];\n"
+   },
+   "id": "b7db803d-a329-4b8b-9f94-94fccbb33fec",
+   "name": "🌿 Escolher o som de fundo",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    5856,
+    320
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "operation": "get",
+    "dataTableId": {
+     "__rl": true,
+     "cachedResultName": "Leitura Bíblica · Sons de fundo",
+     "mode": "id",
+     "value": "WC6z3se9lzPdhCyI"
+    },
+    "filters": {
+     "conditions": [
+      {
+       "keyName": "chave",
+       "keyValue": "={{ $json.som || \"nenhum\" }}"
+      },
+      {
+       "keyName": "chave",
+       "keyValue": "_mp3"
+      }
+     ]
+    },
+    "limit": 5
+   },
+   "id": "20fa66b4-1158-4929-b574-454e109b46ca",
+   "name": "🌿 Buscar o som",
+   "type": "n8n-nodes-base.dataTable",
+   "typeVersion": 1.1,
+   "position": [
+    6080,
+    320
+   ],
+   "retryOnFail": true,
+   "maxTries": 2,
+   "waitBetweenTries": 3000,
+   "alwaysOutputData": true,
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "jsCode": "// 🎚️ Junta a voz e o som de fundo num pedido para o Browserless misturar.\n// Se a voz falhou ou não há som para hoje, segue sem mistura (só a voz, como sempre foi).\nconst it = $input.first() || {};\nconst txt = (v) => String(v ?? '').trim();\nif (!it.binary || !it.binary.data) return [{ json: { misturar: false, ...(it.json || {}) } }]; // a voz falhou: o próximo nó trata\n\nlet voz_b64 = '';\ntry { voz_b64 = (await this.helpers.getBinaryDataBuffer(0, 'data')).toString('base64'); } catch (e) { voz_b64 = ''; }\nconst seguir = (som_erro, som_nome = '') => [{ json: { misturar: false, voz_b64, som_nome, som_erro } }];\nif (!voz_b64) return [{ json: { misturar: false, error: 'não consegui ler o áudio da voz' } }];\n\nlet pedido = '';\ntry { pedido = txt($('🌿 Escolher o som de fundo').first().json.som); } catch (e) { pedido = ''; }\nif (!pedido) return seguir('');\nlet linhas = [];\ntry { linhas = $('🌿 Buscar o som').all().map(i => i.json || {}); } catch (e) { linhas = []; }\nconst som = linhas.find(r => r.chave === pedido) || {};\nconst mp3 = linhas.find(r => r.chave === '_mp3') || {};\nif (txt(som.audio).length < 20000) return seguir(`o som \"${pedido}\" não está na tabela`);\nif (txt(mp3.audio).length < 50000) return seguir('falta a linha \"_mp3\" na tabela de sons');\n\nconst cfg = $('⚙️ CONFIGURAÇÕES (edite aqui)').first().json;\nconst v = Number(cfg.volume_do_som);\nconst volume = Number.isFinite(v) && txt(cfg.volume_do_som) !== '' ? Math.min(200, Math.max(0, v)) : 100; // 100 = normal, 50 = metade\nif (!volume) return seguir('');\nconst dados = { voz: voz_b64, som: txt(som.audio), inicio: Number(som.inicio) || 0, volume_db: (Number(som.volume_db) || 0) + 20 * Math.log10(volume / 100) };\nconst MISTURADOR = \"// Página que roda dentro do Browserless: junta voz + som de fundo e devolve um MP3 em texto.\\n(async function () {\\n  var fim = function (r) { document.documentElement.innerHTML = '<body><pre id=\\\"resultado\\\">' + JSON.stringify(r) + '<\\/pre><\\/body>'; };\\n  try {\\n    var SR = 24000, ANTES = 2.6, DEPOIS = 3.5, CRUZA = 1.5;\\n    var P = window.PEDIDO;\\n    var bytes = function (s) { return Uint8Array.from(atob(s), function (c) { return c.charCodeAt(0); }).buffer; };\\n    var db = function (x) { return Math.pow(10, x / 20); };\\n    var rms = function (a, i, f) { var s = 0, n = 0; for (var k = Math.max(0, i | 0); k < Math.min(a.length, f | 0); k++) { s += a[k] * a[k]; n++; } return Math.sqrt(s / Math.max(1, n)); };\\n    var tmp = new OfflineAudioContext(1, 1, SR);\\n    var voz = await tmp.decodeAudioData(bytes(P.voz));\\n    var som = await tmp.decodeAudioData(bytes(P.som));\\n    var total = ANTES + voz.duration + DEPOIS;\\n    var c = new OfflineAudioContext(1, Math.ceil(total * SR), SR);\\n    var sv = c.createBufferSource(); sv.buffer = voz; sv.connect(c.destination); sv.start(ANTES);\\n    // Volume do fundo: aparece sozinho, abaixa quando a voz entra, volta um pouco no fim e some\\n    var baixo = db(P.volume_db), cheio = db(P.volume_db + 3);\\n    var g = c.createGain(); g.connect(c.destination);\\n    g.gain.setValueAtTime(0.0001, 0); g.gain.linearRampToValueAtTime(cheio, 0.6);\\n    g.gain.setValueAtTime(cheio, ANTES - 0.5); g.gain.linearRampToValueAtTime(baixo, ANTES + 0.3);\\n    var f = ANTES + voz.duration - 0.8;\\n    g.gain.setValueAtTime(baixo, f); g.gain.linearRampToValueAtTime(cheio, f + 0.9);\\n    g.gain.setValueAtTime(cheio, total - 2.5); g.gain.linearRampToValueAtTime(0.0001, total);\\n    // Se o áudio for mais longo que o som, emenda uma repetição na outra sem dar \\\"tranco\\\"\\n    var t = 0, de = Math.min(P.inicio || 0, som.duration / 2), voltas = 0;\\n    while (t < total && voltas < 60) {\\n      var dur = som.duration - 0.1 - de, s = c.createBufferSource(), e = c.createGain();\\n      s.buffer = som; s.connect(e); e.connect(g);\\n      e.gain.setValueAtTime(t ? 0 : 1, t); if (t) e.gain.linearRampToValueAtTime(1, t + CRUZA);\\n      e.gain.setValueAtTime(1, t + dur - CRUZA); e.gain.linearRampToValueAtTime(0, t + dur);\\n      s.start(t, de, dur); t += dur - CRUZA; de = 0.1; voltas++;\\n    }\\n    var x = (await c.startRendering()).getChannelData(0);\\n    var pico = 0; for (var i = 0; i < x.length; i++) { var a = Math.abs(x[i]); if (a > pico) pico = a; }\\n    var k = pico > 0.95 ? 0.95 / pico : 1;\\n    var pcm = new Int16Array(x.length); for (i = 0; i < x.length; i++) pcm[i] = x[i] * k * 32767;\\n    var enc = new lamejs.Mp3Encoder(1, SR, 64), partes = [], tam = 0;\\n    for (i = 0; i < pcm.length; i += 1152) { var b = enc.encodeBuffer(pcm.subarray(i, i + 1152)); if (b.length) { partes.push(b); tam += b.length; } }\\n    b = enc.flush(); if (b.length) { partes.push(b); tam += b.length; }\\n    var u = new Uint8Array(tam), o = 0; partes.forEach(function (p) { u.set(new Uint8Array(p.buffer, p.byteOffset, p.length), o); o += p.length; });\\n    var txt = ''; for (i = 0; i < u.length; i += 32768) txt += String.fromCharCode.apply(null, u.subarray(i, i + 32768));\\n    var V = voz.getChannelData(0);\\n    fim({ ok: true, mp3: btoa(txt), duracao: +total.toFixed(2), duracao_voz: +voz.duration.toFixed(2), pico: +pico.toFixed(3),\\n      voz_rms: +rms(V, 0, V.length).toFixed(5), mix_rms: +rms(x, ANTES * SR, (ANTES + voz.duration) * SR).toFixed(5), abertura_rms: +rms(x, 0.5 * SR, 2 * SR).toFixed(5) });\\n  } catch (e) { fim({ ok: false, erro: String(e && e.message || e).slice(0, 200) }); }\\n})();\\n\";\nconst html = '<!DOCTYPE html><html><head><meta charset=\"utf-8\"></head><body><script>' + Buffer.from(txt(mp3.audio), 'base64').toString('utf8') + '</script>'\n  + '<script>window.PEDIDO=' + JSON.stringify(dados) + ';</script><script>' + MISTURADOR + '</script></body></html>';\nconst corpo = { html, gotoOptions: { waitUntil: ['load'], timeout: 40000 }, waitForSelector: { selector: '#resultado', timeout: 40000 }, bestAttempt: true };\nreturn [{ json: { misturar: true, voz_b64, som_nome: txt(som.nome) || pedido, som_erro: '', browserless_body: JSON.stringify(corpo) } }];\n"
+   },
+   "id": "03f5fecc-0a01-4153-8c20-9dc86402e7d2",
+   "name": "🎚️ Preparar mistura",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    6528,
+    320
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "combinator": "and",
+     "conditions": [
+      {
+       "leftValue": "={{ $json.misturar }}",
+       "operator": {
+        "operation": "true",
+        "singleValue": true,
+        "type": "boolean"
+       },
+       "rightValue": ""
+      }
+     ],
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 1
+     }
+    },
+    "options": {}
+   },
+   "id": "b82d7e69-5c59-47aa-b233-4f5d491d6f03",
+   "name": "🎚️ Tem som para misturar?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    6752,
+    320
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "Browser Rest Apis",
+    "operation": "Content",
+    "timeout": 60000,
+    "blockAds": false,
+    "useCustomBody": true,
+    "customBody": "={{ $json.browserless_body }}",
+    "requestOptions": {}
+   },
+   "id": "bdb3e7e1-5b3a-4ce6-98e4-49aae429d3cc",
+   "name": "🎚️ Misturar voz e som (Browserless)",
+   "type": "n8n-nodes-browserless.browserless",
+   "typeVersion": 2,
+   "position": [
+    6976,
+    224
+   ],
+   "retryOnFail": true,
+   "maxTries": 2,
+   "waitBetweenTries": 3000,
+   "alwaysOutputData": true,
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "browserlessApi": {
+     "name": "Browserless"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "jsCode": "// 🎚️ Só usa a mistura se ela estiver perfeita. Na menor dúvida, vai a voz sem fundo: o grupo nunca recebe um áudio estranho.\nconst p = $('🎚️ Preparar mistura').first().json;\nif (!p.voz_b64) return [{ json: p }]; // a voz falhou antes: segue com o erro para o próximo nó\nlet audio_final = p.voz_b64, som_nome = '', som_erro = p.som_erro || '';\nif (p.misturar) {\n  try {\n    const r0 = $input.first().json || {};\n    const bruto = typeof r0 === 'string' ? r0 : (typeof r0.data === 'string' ? r0.data : JSON.stringify(r0).replace(/\\\\\"/g, '\"'));\n    const m = bruto.match(/<pre id=\"resultado\">(\\{[\\s\\S]*?\\})<\\/pre>/);\n    if (!m) throw new Error(String((r0.error && (r0.error.message || r0.error)) || 'o Browserless não devolveu a mistura').slice(0, 150));\n    const r = JSON.parse(m[1]);\n    if (!r.ok) throw new Error(r.erro || 'a mistura falhou');\n    const mix = Buffer.from(String(r.mp3 || ''), 'base64'), voz = Buffer.from(p.voz_b64, 'base64');\n    if (!(mix[0] === 0xFF && (mix[1] & 0xE0) === 0xE0)) throw new Error('a mistura não é um MP3');\n    if (Math.abs(mix.length / 8000 - r.duracao) > 1.5) throw new Error('a mistura veio cortada');\n    if (Math.abs(r.duracao - r.duracao_voz - 6.1) > 0.3 || r.duracao_voz < voz.length / 24000 / 2) throw new Error('a duração não bate com a da voz');\n    if (!(r.voz_rms > 0.02) || r.mix_rms < r.voz_rms * 0.9 || r.mix_rms > r.voz_rms * 1.15) throw new Error('o som de fundo cobriu a voz');\n    audio_final = String(r.mp3); som_nome = p.som_nome;\n  } catch (e) { som_erro = String(e.message || e).slice(0, 150); }\n}\nreturn [{ json: { audio_final, som_nome, som_erro } }];\n"
+   },
+   "id": "76d843d1-672d-437c-84bf-58d8103fbc73",
+   "name": "🎚️ Conferir mistura",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    7200,
+    320
+   ]
+  },
+  {
+   "parameters": {
+    "content": "## 📖 Leitura Bíblica Diária · 2 grupos · 180 dias\n\n**Dois planos, um para cada grupo** (7 ou 6 capítulos por dia, seguindo o planner da Pastora):\n- ⏳ **Grupo 1 · ordem cronológica**: tabela *Plano 180 dias*. Igual ao planner dela nos 180 dias.\n- 🔤 **Grupo 2 · ordem alfabética**: tabela *Plano 180 dias (ordem alfabética)*. Igual ao planner dela nos 180 dias, com os livros numerados ao lado do nome (1 Coríntios logo depois de Colossenses).\n\nOs dois planos cobrem os **1.189 capítulos**, sem repetir nenhum, e os **180 dias de cada um já têm o texto do áudio pronto**. Os campos `grupo1_plano` e `grupo2_plano`, em ⚙️ CONFIGURAÇÕES, escolhem a tabela de cada grupo. As tabelas com *ANTIGO* no nome guardam a divisão anterior.\n\n**O que acontece sozinho, todo dia:**\n1. ⏰ **07:00**: lê as duas tabelas e calcula o dia de cada grupo pela data de início.\n2. 🤖 Se o dia ainda não tem roteiro de áudio, uma IA **grátis** (OpenRouter) escreve um resumo, que fica salvo na tabela do plano.\n3. 🎨 Cria a arte do dia com a leitura, o tema, o **nome do plano**, o progresso e a assinatura.\n4. 📤 Em ordem sorteada e em minutos aleatórios, cada grupo recebe a **imagem com a legenda** e o **🎧 áudio**.\n5. ✍️ Registra tudo no *Histórico de envios* (colunas `plano` e `audio`), então **nunca envia duas vezes**.\n6. 🔁 **09:30, 11:00, 14:00 e 16:00**: a repescagem envia só o que falhou.\n7. 📊 O relatório e os 🚨 alertas chegam no `admin_whatsapp`. Às 07:00 o 🩺 também avisa se uma data, um JID ou uma tabela estiver errada.\n\n**Primeiros passos:**\n1. Com `acao_manual = listar_grupos`, clique em **Execute workflow** e copie os JIDs para `grupo1_jid` / `grupo2_jid`.\n2. Com `acao_manual = previa`, execute: chega **uma arte de cada plano**, só no seu WhatsApp.\n3. Publique o workflow. 🙌\n\nℹ️ Para mudar um dia, edite a tabela do plano (leitura, tema ou `roteiro_audio`). Se mudar a leitura, apague o `roteiro_audio` daquele dia: a IA escreve de novo.",
+    "height": 640,
+    "width": 940,
+    "color": 4
+   },
+   "id": "9166259a-8df4-4921-aa7a-1e08a603670b",
+   "name": "Sticky Note 21df0ec7",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -64,
+    -960
+   ]
+  },
+  {
+   "parameters": {
+    "content": "### ⚙️ O que cada campo faz\n- **instancia_evolution**: nome da instância na Evolution. Para o rodízio, escreva **vários separados por vírgula**: o 1º é o principal, os outros são reservas\n- **admin_whatsapp**: **seu número** com DDI e DDD, ex. `5511999999999` (recebe prévias, relatórios e alertas). ⚠️ Não use o JID de um grupo!\n- **grupoX_jid**: ID do grupo (termina em `@g.us`)\n- **grupoX_inicio**: data do Dia 1 (`2027-01-01` ou `01/01/2027`)\n- **grupoX_plano**: `cronologica` ou `alfabetica`, a tabela que o grupo segue\n- **grupoX_ativo**: `false` pausa o grupo\n- **total_dias**: duração do plano (180)\n- **janela_minutos**: o 1º envio sai entre 07:01 e 07:XX\n- **intervalo_min/max_grupos**: minutos entre um grupo e outro\n- **assinatura**: nome que assina a arte\n- **marcar_todos**: `true` menciona todos do grupo\n- **relatorio_diario**: `false` só avisa quando houver erro ou o áudio falhar\n- **acao_manual**: o que o botão manual faz (`listar_grupos` · `previa` · `enviar_agora`)\n- **dia_previa**: dia do plano usado na prévia (0 = dia atual)\n\n**🎧 Áudio**\n- **audio_ativo**: `false` desliga o áudio (a imagem e a legenda continuam)\n- **modelo_ia**: modelo do OpenRouter. `openrouter/free` usa só modelos grátis\n- **tts_url**: endereço do serviço de voz (edge-tts)\n- **voz_audio**: `pt-BR-FranciscaNeural` (feminina) ou `pt-BR-AntonioNeural` (masculina)\n- **velocidade_audio**: `1` é normal; `0.9` fala mais devagar\n- **som_de_fundo**: `auto` escolhe pela leitura do dia · `desligado` tira · ou um nome: `passarinhos_calmos` `passarinhos_manha` `mar` `riacho` `chuva` `vento` `fogueira` `noite` `barco` `tempestade`\n- **volume_do_som**: `30` é bem baixinho (o atual); `20` abaixa mais, `50` aumenta, `0` tira",
+    "height": 640,
+    "width": 960,
+    "color": 6
+   },
+   "id": "db946b92-ca0e-44d3-8367-28a5f02e85e6",
+   "name": "Sticky Note 876ccc7d",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    896,
+    -960
+   ]
+  },
+  {
+   "parameters": {
+    "content": "### 🎨 Arte do dia\nArte **sem IA**: moldura dourada, ramos de oliveira e, dentro do arco, o **desenho do livro da Bíblia lido no dia**. Mudam os textos: **dia, data, leitura, tema, nome do plano** (⏳ cronológica / 🔤 alfabética), **barra de progresso** e a **assinatura**.\n\n**Os desenhos** ficam na tabela *Leitura Bíblica · Desenhos dos livros* (112 desenhos, os 66 livros). ⚠️ Não apague essa tabela. O nó 🎨 *Escolher o desenho do livro* decide qual usar: primeiro os dias especiais, depois o livro com mais capítulos no dia. Se o desenho não for encontrado, entra a paisagem padrão.\n\nSe os dois grupos estiverem no mesmo plano e no mesmo dia, a arte é feita **uma vez só**. O HTML vira um **JPG 2160×2700** na Browserless (`http://browserless:3000`). Se a imagem falhar, a leitura vai **só em texto**, sem perder o dia.",
+    "height": 300,
+    "width": 1400,
+    "color": 5
+   },
+   "id": "da43dbc1-01db-465d-950a-17683ff4eb65",
+   "name": "Sticky Note 1b81af30",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    3200,
+    -848
+   ]
+  },
+  {
+   "parameters": {
+    "content": "### 🛡️ Envio com cuidado e plano B\n**Anti-bloqueio**\n- Ordem dos grupos **sorteada** todo dia; 1º envio entre 45 s e 25 min depois das 07:00; o 2º de 4 a 12 min depois\n- Mostra **\"digitando…\"** por 4 a 9 s antes da mensagem e **\"gravando áudio…\"** por 5 a 10 s antes do áudio\n- Saudação e chamada final variam\n\n**Se algo falhar, o grupo nunca vê erro:**\n- 🛡️ **Porteiro**: confere legenda, imagem e áudio. Legenda estranha é refeita, imagem ruim vira só texto, áudio ruim não vai\n- 📱 **Rodízio**: se o número principal estiver fora do ar, envia pelo próximo da lista. Se um número recusar a mensagem, tenta por outro\n- 📡 **Todos os números fora do ar**: espera em silêncio, de 1 em 1 minuto, por até 10 min\n- 🔎 **Antes de repetir**, olha no próprio grupo se a mensagem de hoje já chegou. Se não conseguir conferir, não repete\n- 📤 **WhatsApp recusou**: tenta até 3 vezes por número (a 3ª só em texto). O áudio também tem 3 chances\n- 🔁 **09:30, 11:00, 14:00 e 16:00**: repescagem de quem não recebeu, ou só do áudio que faltou (à tarde, a saudação vira \"Boa tarde\")\n- 📲 Erros vão **só para o admin**. Se `admin_whatsapp` for um grupo, nada é enviado\n\nOs limites ficam no começo dos nós 🚦 *Decidir* (10 min) e 📱 *Rodízio* (3 tentativas por número). Cada envio é gravado no histórico (`enviado`, `erro` ou `previa`).",
+    "height": 520,
+    "width": 1500,
+    "color": 3
+   },
+   "id": "cc6ff1e3-d43a-41c1-a292-47163a5b61fd",
+   "name": "Sticky Note 102e1c60",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    5184,
+    -848
+   ]
+  },
+  {
+   "parameters": {
+    "content": "### 🔎 Descobrir o JID dos grupos\nCom `acao_manual = listar_grupos`, clique em **Execute workflow**. O último nó mostra uma tabela com **grupo**, **jid** e **participantes**. Copie o `jid` para `grupo1_jid` / `grupo2_jid`.\n",
+    "height": 220,
+    "width": 560,
+    "color": 7
+   },
+   "id": "061f928a-581a-4ba3-a10a-7249da0a15ff",
+   "name": "Sticky Note 088dd066",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    1920,
+    -480
+   ]
+  },
+  {
+   "parameters": {
+    "content": "### 🎧 Áudio do dia (grátis)\n**1. Texto (IA grátis):** o nó 🤖 chama o OpenRouter com `openrouter/free`, que usa só modelos gratuitos (custo zero). O texto só conta o que os capítulos narram, sem doutrina nem aplicação, e segue a Bíblia evangélica (66 livros). Cada roteiro é escrito **uma única vez** e fica salvo na tabela do plano: o 💾 **Qual plano?** decide se vai para a tabela cronológica ou para a alfabética.\nNos envios de verdade, o fluxo já escreve o roteiro dos **2 próximos dias** de cada plano: dá tempo de revisar na tabela e, se a IA grátis falhar, ela tenta de novo no dia seguinte.\n👉 A chave fica em **Credentials → OpenRouter**.\n\n**2. Voz (grátis):** vozes neurais da Microsoft pela stack `edge-tts` (Portainer), na rede `network_public` com o apelido `edge-tts`, **sem Traefik** (só rede interna). A imagem `travisvn/openai-edge-tts` vem com a biblioteca antiga, então a stack usa:\n```\ncommand: [\"sh\", \"-c\", \"pip install -q -U 'edge-tts>=7.4.2' && exec python /app/server.py\"]\n```\n⚠️ Se a voz começar a falhar com **403**, a Microsoft mudou algo de novo: reinicie o serviço `edge-tts` no Portainer para ele baixar a versão mais nova.\n\n**3. Se algo falhar:** sem roteiro ou sem voz, a imagem e a legenda saem normalmente, só sem o áudio. O motivo aparece na coluna `audio` do histórico e no relatório.",
+    "height": 420,
+    "width": 1272,
+    "color": 4
+   },
+   "id": "3a2395c1-ae16-45ad-b1d7-f86d0f496005",
+   "name": "Sticky Note audio",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    1888,
+    -960
+   ]
+  },
+  {
+   "parameters": {
+    "rule": {
+     "interval": [
+      {
+       "field": "cronExpression",
+       "expression": "40 * * * *"
+      }
+     ]
+    }
+   },
+   "id": "bb67760d-1ea0-444c-ae33-cc17d9a5d271",
+   "name": "🔌 De hora em hora (confere o WhatsApp)",
+   "type": "n8n-nodes-base.scheduleTrigger",
+   "typeVersion": 1.2,
+   "position": [
+    -880,
+    1968
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "combinator": "and",
+     "conditions": [
+      {
+       "id": "fim-teste",
+       "leftValue": "={{ $now.setZone(\"America/Sao_Paulo\").toFormat(\"yyyy-MM-dd\") <= \"2026-12-31\" }}",
+       "operator": {
+        "operation": "true",
+        "singleValue": true,
+        "type": "boolean"
+       },
+       "rightValue": ""
+      }
+     ],
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     }
+    },
+    "options": {}
+   },
+   "id": "ed27c245-a737-4ccc-ae5a-db5d4bea5946",
+   "name": "🧪 Reconexão só até 31/12",
+   "type": "n8n-nodes-base.filter",
+   "typeVersion": 2.2,
+   "position": [
+    -656,
+    1968
+   ]
+  },
+  {
+   "parameters": {
+    "assignments": {
+     "assignments": [
+      {
+       "id": "instancia",
+       "name": "instancia",
+       "type": "string",
+       "value": "={{ $json.instancia }}"
+      }
+     ]
+    },
+    "options": {}
+   },
+   "id": "1696c2bc-2d30-4f75-9bee-2b73c2871a0d",
+   "name": "🔌 Instância a conferir",
+   "type": "n8n-nodes-base.set",
+   "typeVersion": 3.4,
+   "position": [
+    16,
+    2080
+   ]
+  },
+  {
+   "parameters": {
+    "operation": "instance-connect",
+    "instanceName": "={{ $('🔌 Instância a conferir').first().json.instancia }}"
+   },
+   "id": "720de4a6-739b-4648-85f7-e58a79dcdbf2",
+   "name": "📡 Conferir e reconectar",
+   "type": "n8n-nodes-evolution-api.evolutionApi",
+   "typeVersion": 1,
+   "position": [
+    240,
+    2080
+   ],
+   "alwaysOutputData": true,
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "evolutionApi": {
+     "name": "Evolution API"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "combinator": "and",
+     "conditions": [
+      {
+       "id": "ok1",
+       "leftValue": "={{ $json.data?.instance?.state }}",
+       "operator": {
+        "operation": "equals",
+        "type": "string"
+       },
+       "rightValue": "open"
+      }
+     ],
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     }
+    },
+    "options": {}
+   },
+   "id": "874433a9-c162-4b62-9d10-be92dc139d07",
+   "name": "✅ Está conectado?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    464,
+    2080
+   ]
+  },
+  {
+   "parameters": {
+    "amount": 2,
+    "unit": "minutes"
+   },
+   "id": "e9f15711-b5e5-4582-89fa-1c4b5b88487b",
+   "name": "⏳ Esperar 2 min",
+   "type": "n8n-nodes-base.wait",
+   "typeVersion": 1.1,
+   "position": [
+    688,
+    2080
+   ]
+  },
+  {
+   "parameters": {
+    "operation": "instance-connect",
+    "instanceName": "={{ $('🔌 Instância a conferir').first().json.instancia }}"
+   },
+   "id": "829a1a49-36c9-4dfa-bdfe-33668d9f1733",
+   "name": "📡 Voltou?",
+   "type": "n8n-nodes-evolution-api.evolutionApi",
+   "typeVersion": 1,
+   "position": [
+    912,
+    2080
+   ],
+   "alwaysOutputData": true,
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "evolutionApi": {
+     "name": "Evolution API"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "combinator": "and",
+     "conditions": [
+      {
+       "id": "ok2",
+       "leftValue": "={{ $json.data?.instance?.state }}",
+       "operator": {
+        "operation": "equals",
+        "type": "string"
+       },
+       "rightValue": "open"
+      }
+     ],
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     }
+    },
+    "options": {}
+   },
+   "id": "abff55c4-a364-496d-9d7e-86d756a09580",
+   "name": "✅ Reconectou?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    1136,
+    2080
+   ]
+  },
+  {
+   "parameters": {
+    "operation": "restart-instance",
+    "instanceName": "={{ $('🔌 Instância a conferir').first().json.instancia }}"
+   },
+   "id": "b405fc6a-50b9-489a-b280-b61460e92849",
+   "name": "🔄 Reiniciar a conexão",
+   "type": "n8n-nodes-evolution-api.evolutionApi",
+   "typeVersion": 1,
+   "position": [
+    1360,
+    2080
+   ],
+   "alwaysOutputData": true,
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "evolutionApi": {
+     "name": "Evolution API"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "amount": 1,
+    "unit": "minutes"
+   },
+   "id": "5a837a9d-4551-4325-9c51-c5321c0eabdf",
+   "name": "⏳ Esperar 1 min",
+   "type": "n8n-nodes-base.wait",
+   "typeVersion": 1.1,
+   "position": [
+    1584,
+    2080
+   ]
+  },
+  {
+   "parameters": {
+    "operation": "instance-connect",
+    "instanceName": "={{ $('🔌 Instância a conferir').first().json.instancia }}"
+   },
+   "id": "366c0bba-ed3c-42bc-af4e-636b3443054a",
+   "name": "📡 Voltou depois de reiniciar?",
+   "type": "n8n-nodes-evolution-api.evolutionApi",
+   "typeVersion": 1,
+   "position": [
+    1808,
+    2080
+   ],
+   "alwaysOutputData": true,
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "evolutionApi": {
+     "name": "Evolution API"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "combinator": "and",
+     "conditions": [
+      {
+       "id": "ok3",
+       "leftValue": "={{ $json.data?.instance?.state }}",
+       "operator": {
+        "operation": "equals",
+        "type": "string"
+       },
+       "rightValue": "open"
+      }
+     ],
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     }
+    },
+    "options": {}
+   },
+   "id": "95aa783b-f867-47bf-899e-8da23a5c59ad",
+   "name": "✅ Reconectou agora?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    2032,
+    2080
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// Monta um e-mail só, com todos os números que estão fora do ar, e decide se já é hora de mandar.\n// Só avisa nas checagens destas horas, para não encher a caixa de entrada:\nconst HORAS_DE_AVISO = [6, 8, 10, 13, 15, 20];\n\nconst numeros = $input.all().map(i => i.json).filter(n => n && n.instancia);\nconst caidos = numeros.filter(n => !n.conectado);\nif (!caidos.length) return []; // todos conectados: não avisa nada\nconst noAr = numeros.filter(n => n.conectado).map(n => n.instancia);\nconst varios = numeros.length > 1;\nconst agora = DateTime.now().setZone('America/Sao_Paulo').setLocale('pt-BR');\nconst teste = $execution.mode === 'test';\n\nconst explicar = (n) => {\n  if (n.sem_evolution) {\n    const naoExiste = n.detalhe.includes('does not exist');\n    return {\n      motivo: naoExiste ? `A instância \"${n.instancia}\" não existe na Evolution.` : `Não consegui falar com a Evolution: ${n.detalhe}`,\n      passos: [\n        '1. Veja se a Evolution está no ar.',\n        `2. Confira se a instância \"${n.instancia}\" existe lá, com o nome escrito igual ao das ⚙️ CONFIGURAÇÕES.`,\n        '3. Se ela estiver desconectada, leia o QR Code com o celular.',\n      ],\n    };\n  }\n  return {\n    motivo: n.pede_qr\n      ? 'O WhatsApp está pedindo QR Code: abra a Evolution e leia o código com o celular.'\n      : 'O WhatsApp caiu e não voltou sozinho, nem depois de reiniciar a conexão. É provável que precise ler o QR Code.',\n    passos: [\n      `1. Abra a Evolution e entre na instância \"${n.instancia}\".`,\n      '2. Peça para conectar, para aparecer o QR Code.',\n      '3. No celular desse número, abra o WhatsApp > Aparelhos conectados > Conectar um aparelho.',\n      '4. Aponte a câmera para o QR Code.',\n    ],\n  };\n};\nconst blocos = caidos.map(n => { const { motivo, passos } = explicar(n); return [...(varios ? [`📵 Número: ${n.instancia}`] : []), motivo, '', 'O que fazer:', ...passos].join('\\n'); });\n\nlet assunto;\nif (varios) assunto = `📵 Leitura bíblica: ${caidos.length} de ${numeros.length} números fora do ar`;\nelse if (caidos[0].sem_evolution) assunto = '📵 Problema na Evolution (leitura bíblica)';\nelse assunto = caidos[0].pede_qr ? '📵 WhatsApp da leitura bíblica: precisa ler o QR Code' : '📵 WhatsApp da leitura bíblica desconectado';\n\nconst texto = [\n  ...(teste ? ['Este é só um TESTE do aviso. Não precisa fazer nada.', ''] : []),\n  ...blocos.flatMap(b => [b, '']),\n  noAr.length\n    ? `A leitura continua saindo normalmente, pelo número \"${noAr[0]}\".`\n    : `Enquanto ${varios ? 'nenhum número estiver conectado' : 'o número estiver desconectado'}, a leitura não chega aos grupos. Se ${varios ? 'algum' : 'ele'} voltar antes das 16:00, a próxima repescagem (09:30, 11:00, 14:00 ou 16:00) manda o que faltou no dia.`,\n  '',\n  `Conferido em ${agora.toFormat(\"dd/MM/yyyy 'às' HH:mm\")}. Continuo tentando de hora em hora.`,\n].join('\\n');\n\nreturn [{ json: {\n  avisar: teste || HORAS_DE_AVISO.includes(agora.hour),\n  numeros_fora: caidos.map(n => n.instancia),\n  numeros_no_ar: noAr,\n  assunto: (teste ? '[TESTE] ' : '') + assunto,\n  texto,\n} }];\n"
+   },
+   "id": "c442cc2e-da4b-403a-9846-d70d6c2d7ec4",
+   "name": "📝 Montar aviso",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    16,
+    1872
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "combinator": "and",
+     "conditions": [
+      {
+       "id": "avisar",
+       "leftValue": "={{ $json.avisar }}",
+       "operator": {
+        "operation": "true",
+        "singleValue": true,
+        "type": "boolean"
+       },
+       "rightValue": ""
+      }
+     ],
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     }
+    },
+    "options": {}
+   },
+   "id": "8dd943b2-0da3-4365-9258-6e78ad1785c1",
+   "name": "⏰ Hora de avisar?",
+   "type": "n8n-nodes-base.filter",
+   "typeVersion": 2.2,
+   "position": [
+    240,
+    1872
+   ]
+  },
+  {
+   "parameters": {
+    "sendTo": "seu-email@exemplo.com",
+    "subject": "={{ $json.assunto }}",
+    "emailType": "text",
+    "message": "={{ $json.texto }}",
+    "options": {
+     "appendAttribution": false,
+     "senderName": "Leitura Bíblica (n8n)"
+    }
+   },
+   "id": "e33ff81d-234a-44a4-8502-67e7536904b6",
+   "name": "📧 Avisar por e-mail",
+   "type": "n8n-nodes-base.gmail",
+   "typeVersion": 2.2,
+   "position": [
+    464,
+    1872
+   ],
+   "retryOnFail": true,
+   "maxTries": 3,
+   "waitBetweenTries": 5000,
+   "credentials": {
+    "gmailOAuth2": {
+     "name": "Gmail"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "content": "## 🔌 Reconexão automática do WhatsApp\n\nDe hora em hora, no **minuto 40**, confere **cada número** da lista `instancia_evolution` (⚙️ CONFIGURAÇÕES), um por vez. Esta parte é separada dos envios e não manda nada no WhatsApp.\n\n1. **Conectado:** não faz nada.\n2. **Caiu:** pede para reconectar e espera 2 min.\n3. **Não voltou:** reinicia a conexão, espera 1 min e confere.\n4. **Ainda não voltou:** avisa por **e-mail** (um só, com todos os que caíram) e tenta de novo na hora seguinte. O e-mail só sai nas checagens das 6h, 8h, 10h, 13h, 15h e 20h (para mudar: `HORAS_DE_AVISO`, no nó 📝 *Montar aviso*).\n\n⚠️ Se o WhatsApp **encerrou a sessão**, só volta **lendo o QR Code** na Evolution, com o celular daquele número. Nenhuma automação faz isso.\n\n🧪 Aqui no teste, esta parte também para depois de 31/12.",
+    "height": 380,
+    "width": 1000,
+    "color": 5
+   },
+   "id": "193ac94f-1588-4923-874e-086d13161d8a",
+   "name": "Sobre a reconexão",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -688,
+    1312
+   ]
+  },
+  {
+   "parameters": {
+    "operation": "fetch-instances"
+   },
+   "id": "065515fd-8ec4-4959-8911-31605c754b2f",
+   "name": "📡 Ver os números",
+   "type": "n8n-nodes-evolution-api.evolutionApi",
+   "typeVersion": 1,
+   "position": [
+    -96,
+    240
+   ],
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "evolutionApi": {
+     "name": "Evolution API"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "jsCode": "// 📱 Olha os números da lista (⚙️ CONFIGURAÇÕES → instancia_evolution) e separa o primeiro que está no ar\n// para mandar os avisos do admin. O número de cada grupo é escolhido na hora do envio, no nó 📱 Rodízio.\nconst cfg = $('⚙️ CONFIGURAÇÕES (edite aqui)').first().json;\nconst r = $input.first().json || {};\nconst chave = (v) => String(v ?? '').trim().normalize('NFC').toLowerCase();\nconst nomes = [...new Set(String(cfg.instancia_evolution ?? '').split(/[,;\\n]+/).map(s => s.trim()).filter(Boolean))];\nconst lista = (Array.isArray(r.data) ? r.data : [r.data]).filter(Boolean).map(x => x.instance || x);\nconst numeros = nomes.map(n => {\n  const x = lista.find(i => chave(i.name || i.instanceName) === chave(n));\n  return { nome: x ? (x.name || x.instanceName) : n, estado: r.success !== true ? 'sem resposta' : x ? String(x.connectionStatus || x.status || x.state || '') : 'não encontrada' };\n});\nconst noAr = numeros.find(n => n.estado === 'open') || numeros[0];\nreturn [{ json: { ...cfg, instancia: noAr ? noAr.nome : '', numeros } }];\n"
+   },
+   "id": "15cbea3c-e9b9-4b4e-ab2b-59ef5e8fe4ad",
+   "name": "📱 Número para os avisos",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    128,
+    240
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// 📱 Rodízio: escolhe por qual número este grupo recebe a leitura.\n// A ordem é a da lista em ⚙️ CONFIGURAÇÕES → instancia_evolution: o primeiro é o principal, os outros são reservas.\n// Número fora do ar é pulado. Número que recusou a mensagem vai para o fim da fila.\nconst MAX_POR_NUMERO = 3; // tentativas por número (a última vai só em texto)\nconst cfg = $('⚙️ CONFIGURAÇÕES (edite aqui)').first().json;\nconst ctx = $('🛡️ Porteiro (confere tudo antes)').first().json;\nconst r = $input.first().json || {};\nconst chave = (v) => String(v ?? '').trim().normalize('NFC').toLowerCase();\n// Última passagem de um nó, só se for deste mesmo grupo nesta mesma execução\nconst ultima = (no) => { try { const j = $(no).first().json; return j && j.carimbo === ctx.carimbo ? j : null; } catch (e) { return null; } };\nconst envio = ultima('📮 Conferir envio');\nconst audio = ultima('🎙️ Resultado do áudio');\nconst falhas = (audio && audio.falhas) || (envio && envio.falhas) || {};\nconst usado = (audio && audio.instancia) || (envio && envio.instancia) || ''; // número da última tentativa\n\nconst nomes = [...new Set(String(cfg.instancia_evolution ?? '').split(/[,;\\n]+/).map(s => s.trim()).filter(Boolean))];\nconst lista = (Array.isArray(r.data) ? r.data : [r.data]).filter(Boolean).map(x => x.instance || x);\nconst numeros = nomes.map((n, ordem) => {\n  const x = lista.find(i => chave(i.name || i.instanceName) === chave(n));\n  const nome = x ? (x.name || x.instanceName) : n;\n  const estado = r.success !== true ? 'sem resposta' : x ? String(x.connectionStatus || x.status || x.state || '') : 'não encontrada';\n  return { nome, estado, ordem, falhas: falhas[nome] || 0 };\n});\nconst noAr = numeros.filter(n => n.estado === 'open').sort((a, b) => a.falhas - b.falhas || a.ordem - b.ordem);\nconst livre = noAr.find(n => n.falhas < MAX_POR_NUMERO);\nconst escolhido = livre || noAr[0] || numeros[0] || { nome: '', estado: 'não preenchida', falhas: 0 };\n// Também olha o grupo pelo número que tentou por último (ou pelo principal), para nunca repetir a leitura ao trocar de número.\nconst outro = usado && usado !== escolhido.nome ? usado\n  : (numeros.find(n => n.nome !== escolhido.nome && n.estado !== 'não encontrada') || escolhido).nome;\nreturn [{ json: {\n  carimbo: ctx.carimbo,\n  instancia: escolhido.nome,\n  conectado: noAr.length > 0,\n  esgotou: noAr.length > 0 && !livre,          // todos os que estão no ar já recusaram o máximo de vezes\n  ultima_chance: escolhido.falhas >= MAX_POR_NUMERO - 1,\n  estado: numeros.length > 1 ? (noAr.length ? 'open' : numeros.map(n => `${n.nome}: ${n.estado}`).join(', ')) : escolhido.estado,\n  outro, usado, falhas,\n  varios: numeros.length > 1,\n  numeros,\n} }];\n"
+   },
+   "id": "a4d06abf-57b8-4a01-8c22-29cb3d24616f",
+   "name": "📱 Rodízio: escolher o número",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    8096,
+    448
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "chat-api",
+    "operation": "find-messages",
+    "instanceName": "={{ $('📱 Rodízio: escolher o número').first().json.outro }}",
+    "remoteJid": "={{ $('🛡️ Porteiro (confere tudo antes)').first().json.destino }}",
+    "offset": 200
+   },
+   "id": "22d5f6d4-430b-474e-b6fe-34f775632e99",
+   "name": "🔎 Conferir pelo outro número",
+   "type": "n8n-nodes-evolution-api.evolutionApi",
+   "typeVersion": 1,
+   "position": [
+    8544,
+    448
+   ],
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "evolutionApi": {
+     "name": "Evolution API"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "jsCode": "// 🔌 Um item para cada número escrito em ⚙️ CONFIGURAÇÕES → instancia_evolution (separados por vírgula).\nconst campo = $('⚙️ CONFIGURAÇÕES (edite aqui)').params.assignments.assignments.find(a => a.name === 'instancia_evolution');\nconst nomes = [...new Set(String((campo && campo.value) ?? '').split(/[,;\\n]+/).map(s => s.trim()).filter(Boolean))];\nreturn nomes.map(instancia => ({ json: { instancia } }));\n"
+   },
+   "id": "18803eb4-9b4d-4782-a3c9-c96029697324",
+   "name": "🔌 Lista de números",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    -432,
+    1968
+   ]
+  },
+  {
+   "parameters": {
+    "options": {}
+   },
+   "id": "9ca4eaab-5d59-4c52-ad54-1f9c0b206be9",
+   "name": "🔁 Um número por vez",
+   "type": "n8n-nodes-base.splitInBatches",
+   "typeVersion": 3,
+   "position": [
+    -208,
+    1968
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// 📋 Guarda como ficou este número e passa para o próximo da lista.\nconst item = $input.first() || {};\nconst r = item.json || {};\n// Quando a Evolution dá erro, o nó devolve o json vazio e o erro separado.\nconst erro = r.error || (item.error && item.error.error) || item.error || {};\nconst conectado = !!(r.data && r.data.instance && r.data.instance.state === 'open');\nconst pede_qr = !!(r.data && (r.data.code || r.data.base64));\nreturn [{ json: {\n  instancia: $('🔌 Instância a conferir').first().json.instancia,\n  conectado, pede_qr,\n  sem_evolution: r.success !== true,\n  detalhe: r.success === true ? '' : String(erro.details || erro.message || 'sem resposta').slice(0, 300),\n} }];\n"
+   },
+   "id": "57a0321b-5208-49e7-92cc-bdb61dc51c45",
+   "name": "📋 Situação do número",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    2256,
+    2080
+   ]
+  },
+  {
+   "parameters": {
+    "content": "## 📱 Rodízio de números\n\nPara usar vários números, escreva os nomes das instâncias em ⚙️ **CONFIGURAÇÕES → `instancia_evolution`**, **separados por vírgula**, na ordem de preferência:\n\n`Principal, Segundo, Reserva`\n\n- Na hora do envio, o fluxo usa o **primeiro que estiver conectado**. Se o principal voltar, ele volta a ser usado.\n- Caiu no meio do envio, ou o WhatsApp recusou? Tenta pelo próximo, e **antes confere no grupo** se a leitura já chegou, para não repetir.\n- Pode colocar **quantos quiser**. Com um nome só, funciona sem rodízio.\n\n**Para cada número novo:**\n1. Crie a instância na Evolution e leia o QR Code com o celular dele.\n2. Coloque o número **nos dois grupos** (como admin, se só admins puderem escrever).\n3. Escreva o nome da instância na lista, **igual** ao da Evolution.",
+    "height": 416,
+    "width": 940,
+    "color": 6
+   },
+   "id": "4b3ad92c-2b2b-47c1-9211-8795e8c90b17",
+   "name": "Sobre o rodízio",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -1040,
+    -608
+   ]
+  }
+ ],
+ "connections": {
+  "⏰ Todo dia às 07:00": {
+   "main": [
+    [
+     {
+      "node": "🏷️ Modo · Agendado",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🏷️ Modo · Agendado": {
+   "main": [
+    [
+     {
+      "node": "⚙️ CONFIGURAÇÕES (edite aqui)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🏷️ Modo · Repescagem": {
+   "main": [
+    [
+     {
+      "node": "⚙️ CONFIGURAÇÕES (edite aqui)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "▶️ Rodar manualmente (listar grupos / prévia / enviar agora)": {
+   "main": [
+    [
+     {
+      "node": "🏷️ Modo · Manual",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🏷️ Modo · Manual": {
+   "main": [
+    [
+     {
+      "node": "⚙️ CONFIGURAÇÕES (edite aqui)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🚨 Se o fluxo falhar": {
+   "main": [
+    [
+     {
+      "node": "🏷️ Modo · Alerta de erro",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🏷️ Modo · Alerta de erro": {
+   "main": [
+    [
+     {
+      "node": "⚙️ CONFIGURAÇÕES (edite aqui)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔀 Qual rotina?": {
+   "main": [
+    [
+     {
+      "node": "🧪 Só até 31/12 (fim do teste)",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "📡 Buscar instâncias (Evolution)",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "🧯 Montar alerta",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🧪 Só até 31/12 (fim do teste)": {
+   "main": [
+    [
+     {
+      "node": "📖 Ler plano cronológico",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🧯 Montar alerta": {
+   "main": [
+    [
+     {
+      "node": "📮 Tem admin configurado?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "📮 Tem admin configurado?": {
+   "main": [
+    [
+     {
+      "node": "📲 Alerta para o admin",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "📡 Buscar instâncias (Evolution)": {
+   "main": [
+    [
+     {
+      "node": "🧾 Escolher instância",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🧾 Escolher instância": {
+   "main": [
+    [
+     {
+      "node": "👥 Buscar grupos",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "👥 Buscar grupos": {
+   "main": [
+    [
+     {
+      "node": "📋 Lista de grupos (copie o JID)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🗂️ Ler envios de hoje": {
+   "main": [
+    [
+     {
+      "node": "🩺 Conferir configuração",
+      "type": "main",
+      "index": 0
+     },
+     {
+      "node": "🧮 Preparar envios do dia",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "📸 Renderizar imagem (Browserless)": {
+   "main": [
+    [
+     {
+      "node": "📦 Separar envios por grupo",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "📦 Separar envios por grupo": {
+   "main": [
+    [
+     {
+      "node": "🎯 Tem destino?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🎯 Tem destino?": {
+   "main": [
+    [
+     {
+      "node": "🔁 Um grupo por vez",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "📊 Montar relatório": {
+   "main": [
+    [
+     {
+      "node": "📮 Enviar relatório?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "📮 Enviar relatório?": {
+   "main": [
+    [
+     {
+      "node": "📲 Relatório para o admin",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🧩 Imagem pronta?": {
+   "main": [
+    [
+     {
+      "node": "📤 Enviar imagem + legenda",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "💬 Enviar só texto (plano B)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "✍️ Registrar no histórico": {
+   "main": [
+    [
+     {
+      "node": "🔁 Um grupo por vez",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔁 Um grupo por vez": {
+   "main": [
+    [
+     {
+      "node": "📊 Montar relatório",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "⏳ Espera aleatória (anti-bloqueio)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🧮 Preparar envios do dia": {
+   "main": [
+    [
+     {
+      "node": "📝 Já tem roteiro?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "📝 Já tem roteiro?": {
+   "main": [
+    [
+     {
+      "node": "🔗 Juntar dias",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "🤖 Escrever roteiro (OpenRouter grátis)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🤖 Escrever roteiro (OpenRouter grátis)": {
+   "main": [
+    [
+     {
+      "node": "🧹 Limpar roteiro",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🧹 Limpar roteiro": {
+   "main": [
+    [
+     {
+      "node": "🔗 Juntar dias",
+      "type": "main",
+      "index": 1
+     },
+     {
+      "node": "💾 Tem roteiro novo?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "⏳ Espera aleatória (anti-bloqueio)": {
+   "main": [
+    [
+     {
+      "node": "🎧 Precisa de áudio?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🎧 Precisa de áudio?": {
+   "main": [
+    [
+     {
+      "node": "🌿 Escolher o som de fundo",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "🎧 Preparar envio",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "📌 Resultado do envio": {
+   "main": [
+    [
+     {
+      "node": "🎙️ Tem áudio?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🎙️ Tem áudio?": {
+   "main": [
+    [
+     {
+      "node": "🎙️ Enviar áudio",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "✍️ Registrar no histórico",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🎙️ Enviar áudio": {
+   "main": [
+    [
+     {
+      "node": "🎙️ Resultado do áudio",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔗 Juntar dias": {
+   "main": [
+    [
+     {
+      "node": "🎯 Só os envios de hoje",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🎯 Só os envios de hoje": {
+   "main": [
+    [
+     {
+      "node": "🖼️ Montar arte (HTML)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "📖 Ler plano cronológico": {
+   "main": [
+    [
+     {
+      "node": "📖 Ler plano alfabético",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "📖 Ler plano alfabético": {
+   "main": [
+    [
+     {
+      "node": "🗂️ Ler envios de hoje",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "💾 Tem roteiro novo?": {
+   "main": [
+    [
+     {
+      "node": "💾 Qual plano?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "💾 Qual plano?": {
+   "main": [
+    [
+     {
+      "node": "💾 Salvar roteiro (alfabético)",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "💾 Salvar roteiro (cronológico)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🩺 Conferir configuração": {
+   "main": [
+    [
+     {
+      "node": "📲 Avisar configuração errada",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🖼️ Montar arte (HTML)": {
+   "main": [
+    [
+     {
+      "node": "🎨 Escolher o desenho do livro",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🎨 Escolher o desenho do livro": {
+   "main": [
+    [
+     {
+      "node": "🗃️ Buscar o desenho",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🗃️ Buscar o desenho": {
+   "main": [
+    [
+     {
+      "node": "🖌️ Colocar o desenho na arte",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🖌️ Colocar o desenho na arte": {
+   "main": [
+    [
+     {
+      "node": "📸 Renderizar imagem (Browserless)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🎧 Preparar envio": {
+   "main": [
+    [
+     {
+      "node": "🛡️ Porteiro (confere tudo antes)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🛡️ Porteiro (confere tudo antes)": {
+   "main": [
+    [
+     {
+      "node": "📡 WhatsApp conectado?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🚦 Decidir": {
+   "main": [
+    [
+     {
+      "node": "🔀 O que fazer agora?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔀 O que fazer agora?": {
+   "main": [
+    [
+     {
+      "node": "🧩 Imagem pronta?",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "⏳ Esperar 1 min e tentar de novo",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "📌 Resultado do envio",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "📤 Enviar imagem + legenda": {
+   "main": [
+    [
+     {
+      "node": "📮 Conferir envio",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "💬 Enviar só texto (plano B)": {
+   "main": [
+    [
+     {
+      "node": "📮 Conferir envio",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "📮 Conferir envio": {
+   "main": [
+    [
+     {
+      "node": "✅ Chegou?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "✅ Chegou?": {
+   "main": [
+    [
+     {
+      "node": "📌 Resultado do envio",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "⏳ Esperar 1 min e tentar de novo",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "⏳ Esperar 1 min e tentar de novo": {
+   "main": [
+    [
+     {
+      "node": "📡 WhatsApp conectado?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🎙️ Resultado do áudio": {
+   "main": [
+    [
+     {
+      "node": "✅ Áudio resolvido?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "✅ Áudio resolvido?": {
+   "main": [
+    [
+     {
+      "node": "✍️ Registrar no histórico",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "⏳ Esperar 1 min e tentar de novo",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🌿 Escolher o som de fundo": {
+   "main": [
+    [
+     {
+      "node": "🌿 Buscar o som",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🌿 Buscar o som": {
+   "main": [
+    [
+     {
+      "node": "🎧 Gerar áudio (voz edge-tts)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🎧 Gerar áudio (voz edge-tts)": {
+   "main": [
+    [
+     {
+      "node": "🎚️ Preparar mistura",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🎚️ Preparar mistura": {
+   "main": [
+    [
+     {
+      "node": "🎚️ Tem som para misturar?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🎚️ Tem som para misturar?": {
+   "main": [
+    [
+     {
+      "node": "🎚️ Misturar voz e som (Browserless)",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "🎚️ Conferir mistura",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🎚️ Misturar voz e som (Browserless)": {
+   "main": [
+    [
+     {
+      "node": "🎚️ Conferir mistura",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🎚️ Conferir mistura": {
+   "main": [
+    [
+     {
+      "node": "🎧 Preparar envio",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔁 Repescagem às 09:30, 11:00, 14:00 e 16:00": {
+   "main": [
+    [
+     {
+      "node": "🏷️ Modo · Repescagem",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔌 De hora em hora (confere o WhatsApp)": {
+   "main": [
+    [
+     {
+      "node": "🧪 Reconexão só até 31/12",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔌 Instância a conferir": {
+   "main": [
+    [
+     {
+      "node": "📡 Conferir e reconectar",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "📡 Conferir e reconectar": {
+   "main": [
+    [
+     {
+      "node": "✅ Está conectado?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "✅ Está conectado?": {
+   "main": [
+    [
+     {
+      "node": "📋 Situação do número",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "⏳ Esperar 2 min",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "⏳ Esperar 2 min": {
+   "main": [
+    [
+     {
+      "node": "📡 Voltou?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "📡 Voltou?": {
+   "main": [
+    [
+     {
+      "node": "✅ Reconectou?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "✅ Reconectou?": {
+   "main": [
+    [
+     {
+      "node": "📋 Situação do número",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "🔄 Reiniciar a conexão",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔄 Reiniciar a conexão": {
+   "main": [
+    [
+     {
+      "node": "⏳ Esperar 1 min",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "⏳ Esperar 1 min": {
+   "main": [
+    [
+     {
+      "node": "📡 Voltou depois de reiniciar?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "📡 Voltou depois de reiniciar?": {
+   "main": [
+    [
+     {
+      "node": "✅ Reconectou agora?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "📝 Montar aviso": {
+   "main": [
+    [
+     {
+      "node": "⏰ Hora de avisar?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "⏰ Hora de avisar?": {
+   "main": [
+    [
+     {
+      "node": "📧 Avisar por e-mail",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "⚙️ CONFIGURAÇÕES (edite aqui)": {
+   "main": [
+    [
+     {
+      "node": "📡 Ver os números",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "📡 Ver os números": {
+   "main": [
+    [
+     {
+      "node": "📱 Número para os avisos",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "📱 Número para os avisos": {
+   "main": [
+    [
+     {
+      "node": "🔀 Qual rotina?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "📡 WhatsApp conectado?": {
+   "main": [
+    [
+     {
+      "node": "📱 Rodízio: escolher o número",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "📱 Rodízio: escolher o número": {
+   "main": [
+    [
+     {
+      "node": "🔎 Já chegou no grupo?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔎 Já chegou no grupo?": {
+   "main": [
+    [
+     {
+      "node": "🔎 Conferir pelo outro número",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔎 Conferir pelo outro número": {
+   "main": [
+    [
+     {
+      "node": "🚦 Decidir",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🧪 Reconexão só até 31/12": {
+   "main": [
+    [
+     {
+      "node": "🔌 Lista de números",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔌 Lista de números": {
+   "main": [
+    [
+     {
+      "node": "🔁 Um número por vez",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔁 Um número por vez": {
+   "main": [
+    [
+     {
+      "node": "📝 Montar aviso",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "🔌 Instância a conferir",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "✅ Reconectou agora?": {
+   "main": [
+    [
+     {
+      "node": "📋 Situação do número",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "📋 Situação do número",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "📋 Situação do número": {
+   "main": [
+    [
+     {
+      "node": "🔁 Um número por vez",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1",
+  "availableInMCP": true,
+  "timezone": "America/Sao_Paulo",
+  "saveManualExecutions": true,
+  "saveDataErrorExecution": "all",
+  "binaryMode": "separate"
+ },
+ "pinData": {},
+ "nodeGroups": [
+  {
+   "id": "ff10cdbf-7e72-46b4-b3a7-7d21b01f323e",
+   "name": "Roteiro do áudio (IA grátis)",
+   "nodeNames": [
+    "📝 Já tem roteiro?",
+    "🤖 Escrever roteiro (OpenRouter grátis)",
+    "🧹 Limpar roteiro",
+    "💾 Tem roteiro novo?",
+    "💾 Qual plano?",
+    "💾 Salvar roteiro (alfabético)",
+    "💾 Salvar roteiro (cronológico)",
+    "🔗 Juntar dias"
+   ],
+   "description": "Só chama a IA quando o dia não tem roteiro. O texto novo é salvo na tabela do plano certo (cronológico ou alfabético)."
+  },
+  {
+   "id": "fa71571d-daaf-4f9a-9fde-ebb325687c48",
+   "name": "Arte do dia",
+   "nodeNames": [
+    "🎯 Só os envios de hoje",
+    "🖼️ Montar arte (HTML)",
+    "🎨 Escolher o desenho do livro",
+    "🗃️ Buscar o desenho",
+    "🖌️ Colocar o desenho na arte",
+    "📸 Renderizar imagem (Browserless)",
+    "📦 Separar envios por grupo",
+    "🎯 Tem destino?"
+   ],
+   "description": "Arte em aquarela com o desenho do livro do dia, leitura, tema, plano, progresso e assinatura, em JPG 2160x2700."
+  },
+  {
+   "id": "2c7be403-f2e8-482f-89b9-2d1f3c7cc6e0",
+   "name": "Envio para cada grupo",
+   "nodeNames": [
+    "🔁 Um grupo por vez",
+    "⏳ Espera aleatória (anti-bloqueio)",
+    "🎧 Precisa de áudio?",
+    "🌿 Escolher o som de fundo",
+    "🌿 Buscar o som",
+    "🎧 Gerar áudio (voz edge-tts)",
+    "🎚️ Preparar mistura",
+    "🎚️ Tem som para misturar?",
+    "🎚️ Misturar voz e som (Browserless)",
+    "🎚️ Conferir mistura",
+    "🎧 Preparar envio",
+    "🛡️ Porteiro (confere tudo antes)",
+    "📡 WhatsApp conectado?",
+    "📱 Rodízio: escolher o número",
+    "🔎 Já chegou no grupo?",
+    "🔎 Conferir pelo outro número",
+    "🚦 Decidir",
+    "🔀 O que fazer agora?",
+    "⏳ Esperar 1 min e tentar de novo",
+    "🧩 Imagem pronta?",
+    "📤 Enviar imagem + legenda",
+    "💬 Enviar só texto (plano B)",
+    "📮 Conferir envio",
+    "✅ Chegou?",
+    "📌 Resultado do envio",
+    "🎙️ Tem áudio?",
+    "🎙️ Enviar áudio",
+    "🎙️ Resultado do áudio",
+    "✅ Áudio resolvido?",
+    "✍️ Registrar no histórico"
+   ],
+   "description": "Um grupo por vez: espera aleatória, áudio, imagem com legenda (ou só texto), envio do áudio e registro no histórico."
+  },
+  {
+   "id": "7ee12963-ba7f-4d46-a5e2-b7d40936f683",
+   "name": "Relatório diário",
+   "nodeNames": [
+    "📊 Montar relatório",
+    "📮 Enviar relatório?",
+    "📲 Relatório para o admin"
+   ],
+   "description": "Manda no seu WhatsApp o resumo do dia: o que foi enviado (com o plano), o que falhou e o que foi pulado."
+  },
+  {
+   "id": "4a66b9b7-cef2-45a1-bc7b-0ca822967c57",
+   "name": "Listar grupos do WhatsApp",
+   "nodeNames": [
+    "📡 Buscar instâncias (Evolution)",
+    "🧾 Escolher instância",
+    "👥 Buscar grupos",
+    "📋 Lista de grupos (copie o JID)"
+   ],
+   "description": "Rode manualmente com acao_manual = listar_grupos para ver o nome e o JID de cada grupo da instância."
+  },
+  {
+   "id": "b46746bc-44f4-4f43-8d68-ac50dcabfcf2",
+   "name": "Configuração e roteamento",
+   "nodeNames": [
+    "⚙️ CONFIGURAÇÕES (edite aqui)",
+    "📡 Ver os números",
+    "📱 Número para os avisos",
+    "🔀 Qual rotina?"
+   ],
+   "description": "Todas as opções ficam em ⚙️ CONFIGURAÇÕES. O roteador decide: leitura do dia, listar grupos ou alerta de erro."
+  },
+  {
+   "id": "22b80c7b-7491-44bd-bc2e-1dd625bb9d1b",
+   "name": "Alerta de erro",
+   "nodeNames": [
+    "🧯 Montar alerta",
+    "📮 Tem admin configurado?",
+    "📲 Alerta para o admin"
+   ],
+   "description": "Se uma execução de produção falhar, você recebe um alerta no WhatsApp com a etapa e o erro."
+  },
+  {
+   "id": "6d3ef0db-5e1c-4ef3-b226-4db6bd62a0f3",
+   "name": "Plano do dia",
+   "nodeNames": [
+    "📖 Ler plano cronológico",
+    "📖 Ler plano alfabético",
+    "🗂️ Ler envios de hoje",
+    "🩺 Conferir configuração",
+    "📲 Avisar configuração errada",
+    "🧮 Preparar envios do dia"
+   ],
+   "description": "Lê as tabelas dos 2 planos e o histórico, calcula o dia de cada grupo e monta legendas e horários. O 🩺 avisa se algo estiver errado."
+  },
+  {
+   "id": "8bf15793-21cd-4d26-954b-3cb8718a1c6f",
+   "name": "Reconexão do WhatsApp",
+   "nodeNames": [
+    "🔌 Lista de números",
+    "🔁 Um número por vez",
+    "🔌 Instância a conferir",
+    "📡 Conferir e reconectar",
+    "✅ Está conectado?",
+    "⏳ Esperar 2 min",
+    "📡 Voltou?",
+    "✅ Reconectou?",
+    "🔄 Reiniciar a conexão",
+    "⏳ Esperar 1 min",
+    "📡 Voltou depois de reiniciar?",
+    "✅ Reconectou agora?",
+    "📋 Situação do número",
+    "📝 Montar aviso",
+    "⏰ Hora de avisar?",
+    "📧 Avisar por e-mail"
+   ],
+   "description": "Se o número cair, reconecta ou reinicia a conexão; se nem assim voltar, avisa por e-mail."
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+video/cenas/*.json -diff linguist-generated
+video/material/*.json -diff linguist-generated
+*.mp3 binary
+*.webp binary
+*.png binary
+*.jpg binary
