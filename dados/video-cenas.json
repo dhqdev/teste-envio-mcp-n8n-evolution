@@ -2355,7 +2355,7 @@
   "semanas": "C26, A1",
   "sons": "{\"lugar\":[{\"k\":\"fogo\",\"v\":0.5}],\"toques\":[{\"k\":\"trovao\",\"v\":0.6,\"f\":0.245},{\"k\":\"trovao\",\"v\":0.42,\"f\":0.625}]}",
   "arquivo": "c_Ap_12.json",
-  "pronta": false
+  "pronta": true
  },
  {
   "ref": "Ap 19",

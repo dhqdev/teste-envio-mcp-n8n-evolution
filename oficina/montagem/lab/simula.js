@@ -7,7 +7,7 @@ const browserless = async body => { if (JSON.stringify(body).length > 10485760) 
 module.exports = { roda, browserless, bin, DateTime, W, S, fs };
 if (require.main === module) (async () => {
   const [, , plano, semana, saida, so] = process.argv, tab = JSON.parse(fs.readFileSync(W + '/tabelas.json')), it = a => a.map(json => ({ json })); const PR = W + '/prontos/', D = {}, base = u => u.split('/').pop();
-  D['⚙️ Ajustes'] = it([{ biblioteca: 'X', tts_url: 'x', data_inicio: '2027-01-01', testar_semana: +semana, testar_plano: plano, voz: 'x', velocidade_voz: 1, qualidade_kbps: 850 }]); D['▶️ Testar agora'] = it([{}]); D['📅 Qual é a semana?'] = await roda('semana', D, D['⚙️ Ajustes']); console.log(JSON.stringify(D['📅 Qual é a semana?']));
+  D['⚙️ Ajustes'] = it([{ biblioteca: 'X', tts_url: 'x', data_inicio: '2027-01-01', testar_semana: +semana, testar_plano: plano, voz: 'x', velocidade_voz: 1, qualidade_kbps: +(process.env.Q || 700) }]); D['▶️ Testar agora'] = it([{}]); D['📅 Qual é a semana?'] = await roda('semana', D, D['⚙️ Ajustes']); console.log(JSON.stringify(D['📅 Qual é a semana?']));
   D['📒 Ler o que já foi feito'] = it([{}]); D['📚 Ler as semanas'] = it(tab.semanas); D['🖼️ Ler as cenas'] = it(tab.cenas.map(c => ({ ...c, pronta: fs.existsSync(PR + c.arquivo) })));
   let cenas = await roda('roteiro', D, []); if (so) { cenas = cenas.filter(c => so.split(',').includes(c.json.ref)); cenas.forEach((c, i) => { c.json.ordem = i; c.json.total = cenas.length; c.json.ultima = i === cenas.length - 1; }); } console.log(cenas.length, 'cenas; sem pintura:', cenas[0].json.sem_pintura.join(' '));
   const voz = `${W}/lab/voz/`; fs.mkdirSync(voz, { recursive: true }); const falta = cenas.filter(c => !fs.existsSync(voz + nomeVoz(c.json)));
