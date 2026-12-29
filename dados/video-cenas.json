@@ -2031,7 +2031,7 @@
   "semanas": "A1",
   "sons": "{\"lugar\":[{\"k\":\"povo\",\"v\":0.24}],\"toques\":[]}",
   "arquivo": "c_At_17.json",
-  "pronta": false
+  "pronta": true
  },
  {
   "ref": "At 20",
@@ -2058,7 +2058,7 @@
   "semanas": "A23",
   "sons": "{\"lugar\":[{\"k\":\"povo\",\"v\":0.24}],\"toques\":[]}",
   "arquivo": "c_Rm_1.json",
-  "pronta": false
+  "pronta": true
  },
  {
   "ref": "Rm 8",
@@ -2175,7 +2175,7 @@
   "semanas": "C25, A7",
   "sons": "{\"lugar\":[],\"toques\":[]}",
   "arquivo": "c_Fp_4.json",
-  "pronta": false
+  "pronta": true
  },
  {
   "ref": "Cl 3",
@@ -2229,7 +2229,7 @@
   "semanas": "C25, A26",
   "sons": "{\"lugar\":[],\"toques\":[]}",
   "arquivo": "c_2Tm_4.json",
-  "pronta": false
+  "pronta": true
  },
  {
   "ref": "Tt 2",
