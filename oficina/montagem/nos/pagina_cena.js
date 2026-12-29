@@ -9,6 +9,7 @@ const troca = v => typeof v === 'string' && v.length < 300 ? v.replace(/\{(\w+)\
 cena.etiqueta = troca(cena.etiqueta);
 for (const k of ['titulo', 'cartaz', 'rodape']) if (cena[k]) for (const q in cena[k]) cena[k][q] = troca(cena[k][q]);
 Object.assign(cena, { base, falas: [{ texto: c.fala, audio: voz.toString('base64') }], bitrate: c.qualidade * 1000, semVirada: c.ultima });
+if (c.capa) cena.capa = { url: c.capa, titulo: c.troca.titulo, alto: `Resumo da semana ${c.troca.semana}`, baixo: `${c.troca.de} até ${c.troca.ate}` };
 const seguro = o => JSON.stringify(o).replace(/</g, '\\u003c').replace(/[\u0100-\uffff]/g, x => '\\u' + x.charCodeAt(0).toString(16).padStart(4, '0'));
 const pagina = `<!DOCTYPE html><html><head><meta charset="utf-8"><style>${css}</style></head><body><script>${motor}</script><script>
 (async () => { let r; try {

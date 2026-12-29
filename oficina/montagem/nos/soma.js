@@ -10,8 +10,9 @@ for (const plano in planos) {
     binary['parte_' + k] = i.binary.parte; binary['voz_' + k] = i.binary.voz; refs.push(c.ref);
     (c.vozes || []).slice(0, 1).forEach(v => vozes.push({ t: +(T + v[0]).toFixed(3), arq: 'voz_' + k }));
     (s.lugar || []).forEach(q => lugar.push({ ...q, t0: +T.toFixed(3), t1: +(T + c.dur).toFixed(3) }));
-    (s.toques || []).forEach(({ f, t, ...q }) => toques.push({ ...q, t: +(T + (f != null ? f * c.dur : t || 0)).toFixed(3) }));
-    if (n < L.length - 1) toques.push({ k: 'folha', v: 0.55, t: +(T + c.dur - VIRA - 0.05).toFixed(3) });
+    (s.toques || []).forEach(({ f, t, ...q }) => toques.push({ ...q, t: +(T + (c.capa || 0) + (f != null ? f * c.dur : t || 0)).toFixed(3) }));
+    if (c.capa) toques.push({ k: 'folha', v: 0.55, t: +(T + c.capa - VIRA - 0.05).toFixed(3) }); // a capa do livro vira
+    if (n < L.length - 1) toques.push({ k: 'folha', v: 0.55, t: +(T + c.dur - VIRA - 0.05).toFixed(3) }); // som da página virando
     T += c.dur;
   });
   saida.push({ json: { tipo: 'trilha', plano, semana: p.semana, titulo: p.titulo, comecou: p.comecou, dur: +T.toFixed(3), cenas: refs.join('; '), faltaram: p.total - L.length, sem_pintura: p.sem_pintura, som: p.som, musica: p.musica, vozes, toques, lugar,
