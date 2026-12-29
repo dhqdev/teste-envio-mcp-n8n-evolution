@@ -5,7 +5,8 @@
   "fala": "Oi, gente! Hoje é sábado, e o grupo vai ser aberto para a gente conversar sobre o que leu nesta semana.",
   "semanas": "todas",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"harpa\",\"v\":0.34,\"t\":0.35},{\"k\":\"brilho\",\"v\":0.5,\"t\":2.95}]}",
-  "arquivo": "c_ABERTURA.json"
+  "arquivo": "c_ABERTURA.json",
+  "pronta": true
  },
  {
   "ref": "LIVRO",
@@ -13,7 +14,8 @@
   "fala": "Vamos relembrar juntos? Nesta semana, a leitura foi {trecho}.",
   "semanas": "todas",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"magia\",\"v\":0.26,\"t\":0.7}]}",
-  "arquivo": "c_LIVRO.json"
+  "arquivo": "c_LIVRO.json",
+  "pronta": true
  },
  {
   "ref": "LICAO",
@@ -21,7 +23,8 @@
   "fala": "{licao}",
   "semanas": "todas",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"folha1\",\"v\":0.5,\"t\":0.3},{\"k\":\"harpa\",\"v\":0.3,\"t\":0.6}]}",
-  "arquivo": "c_LICAO.json"
+  "arquivo": "c_LICAO.json",
+  "pronta": true
  },
  {
   "ref": "PERGUNTA",
@@ -29,7 +32,8 @@
   "fala": "{pergunta}",
   "semanas": "todas",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"pop\",\"v\":0.3,\"t\":0.4}]}",
-  "arquivo": "c_PERGUNTA.json"
+  "arquivo": "c_PERGUNTA.json",
+  "pronta": true
  },
  {
   "ref": "FINAL",
@@ -37,7 +41,8 @@
   "fala": "Agora é com você! Conte para a gente o que mais falou ao seu coração nesta semana.",
   "semanas": "todas",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"festa\",\"v\":0.34,\"t\":0.6},{\"k\":\"brilho\",\"v\":0.45,\"t\":0.6}]}",
-  "arquivo": "c_FINAL.json"
+  "arquivo": "c_FINAL.json",
+  "pronta": true
  },
  {
   "ref": "Gn 1",
@@ -45,7 +50,8 @@
   "fala": "No princípio, Deus criou os céus e a terra. Ele disse: haja luz! E houve luz.",
   "semanas": "C1, A8",
   "sons": "{\"lugar\":[{\"k\":\"mar\",\"v\":0.42}],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Gn_1.json"
+  "arquivo": "c_Gn_1.json",
+  "pronta": true
  },
  {
   "ref": "Gn 3",
@@ -53,7 +59,8 @@
   "fala": "A serpente enganou o casal, e eles desobedeceram. Mas Deus já prometeu que o mal seria vencido.",
   "semanas": "C1, A8",
   "sons": "{\"lugar\":[{\"k\":\"riacho\",\"v\":0.2},{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Gn_3.json"
+  "arquivo": "c_Gn_3.json",
+  "pronta": true
  },
  {
   "ref": "Gn 7",
@@ -61,7 +68,8 @@
   "fala": "Noé confiou em Deus e fez a arca. Entraram a família e os animais, e veio a chuva.",
   "semanas": "C1, A8",
   "sons": "{\"lugar\":[{\"k\":\"chuva\",\"v\":0.42}],\"toques\":[]}",
-  "arquivo": "c_Gn_7.json"
+  "arquivo": "c_Gn_7.json",
+  "pronta": true
  },
  {
   "ref": "Gn 9",
@@ -69,7 +77,8 @@
   "fala": "A pomba voltou com um ramo, e Deus pôs o arco-íris nas nuvens como sinal da sua promessa.",
   "semanas": "C1, A8",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05},{\"k\":\"harpa\",\"v\":0.3,\"t\":0.8}]}",
-  "arquivo": "c_Gn_9.json"
+  "arquivo": "c_Gn_9.json",
+  "pronta": true
  },
  {
   "ref": "Gn 15",
@@ -77,7 +86,8 @@
   "fala": "Olhe para o céu e conte as estrelas, disse Deus. Assim será a sua família!",
   "semanas": "C1, A8",
   "sons": "{\"lugar\":[{\"k\":\"noite\",\"v\":0.34}],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Gn_15.json"
+  "arquivo": "c_Gn_15.json",
+  "pronta": true
  },
  {
   "ref": "Gn 22",
@@ -85,7 +95,8 @@
   "fala": "No monte Moriá, Abraão obedeceu, e o próprio Deus providenciou o cordeiro. O Senhor proverá!",
   "semanas": "C1, A8",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Gn_22.json"
+  "arquivo": "c_Gn_22.json",
+  "pronta": true
  },
  {
   "ref": "Gn 28",
@@ -93,7 +104,8 @@
   "fala": "Dormindo sobre uma pedra, Jacó sonhou com uma escada até o céu. Deus prometeu: estou contigo!",
   "semanas": "C1, A8",
   "sons": "{\"lugar\":[{\"k\":\"noite\",\"v\":0.34}],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Gn_28.json"
+  "arquivo": "c_Gn_28.json",
+  "pronta": true
  },
  {
   "ref": "Gn 32",
@@ -101,7 +113,8 @@
   "fala": "Jacó lutou até o amanhecer e saiu com um novo nome: Israel.",
   "semanas": "A8",
   "sons": "{\"lugar\":[{\"k\":\"riacho\",\"v\":0.2},{\"k\":\"noite\",\"v\":0.34}],\"toques\":[]}",
-  "arquivo": "c_Gn_32.json"
+  "arquivo": "c_Gn_32.json",
+  "pronta": false
  },
  {
   "ref": "Gn 37",
@@ -109,7 +122,8 @@
   "fala": "José ganhou uma túnica colorida e teve sonhos grandes. Com inveja, os irmãos o venderam.",
   "semanas": "C1, A8",
   "sons": "{\"lugar\":[{\"k\":\"vento\",\"v\":0.36}],\"toques\":[]}",
-  "arquivo": "c_Gn_37.json"
+  "arquivo": "c_Gn_37.json",
+  "pronta": true
  },
  {
   "ref": "Gn 45",
@@ -117,7 +131,8 @@
   "fala": "José perdoou os irmãos: Deus me enviou na frente de vocês para salvar vidas!",
   "semanas": "C1, A8",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Gn_45.json"
+  "arquivo": "c_Gn_45.json",
+  "pronta": true
  },
  {
   "ref": "Jó 1",
@@ -125,7 +140,8 @@
   "fala": "Jó perdeu tudo em um só dia. Mesmo chorando, ele disse: bendito seja o nome do Senhor!",
   "semanas": "C1, A11",
   "sons": "{\"lugar\":[{\"k\":\"vento\",\"v\":0.36}],\"toques\":[]}",
-  "arquivo": "c_Job_1.json"
+  "arquivo": "c_Job_1.json",
+  "pronta": true
  },
  {
   "ref": "Jó 8",
@@ -133,7 +149,8 @@
   "fala": "Os amigos diziam que Jó sofria por culpa dele. Mas nem toda dor é castigo.",
   "semanas": "C2, A11",
   "sons": "{\"lugar\":[{\"k\":\"vento\",\"v\":0.36}],\"toques\":[]}",
-  "arquivo": "c_Job_8.json"
+  "arquivo": "c_Job_8.json",
+  "pronta": false
  },
  {
   "ref": "Jó 14",
@@ -141,7 +158,8 @@
   "fala": "Até uma árvore cortada pode brotar de novo, disse Jó, procurando esperança.",
   "semanas": "C2",
   "sons": "{\"lugar\":[{\"k\":\"riacho\",\"v\":0.2},{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Job_14.json"
+  "arquivo": "c_Job_14.json",
+  "pronta": false
  },
  {
   "ref": "Jó 19",
@@ -149,7 +167,8 @@
   "fala": "No meio da dor, Jó declarou: eu sei que o meu Redentor vive!",
   "semanas": "C2, A12",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"harpa\",\"v\":0.3,\"t\":0.8}]}",
-  "arquivo": "c_Job_19.json"
+  "arquivo": "c_Job_19.json",
+  "pronta": false
  },
  {
   "ref": "Jó 23",
@@ -157,7 +176,8 @@
   "fala": "Deus conhece o meu caminho, disse Jó. Depois de provado, sairei como o ouro.",
   "semanas": "A12",
   "sons": "{\"lugar\":[{\"k\":\"fogo\",\"v\":0.5}],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Job_23.json"
+  "arquivo": "c_Job_23.json",
+  "pronta": false
  },
  {
   "ref": "Jó 28",
@@ -165,7 +185,8 @@
   "fala": "Os homens cavam fundo atrás de ouro, mas a sabedoria começa no temor do Senhor.",
   "semanas": "C2, A12",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Job_28.json"
+  "arquivo": "c_Job_28.json",
+  "pronta": false
  },
  {
   "ref": "Jó 37",
@@ -173,7 +194,8 @@
   "fala": "Eliú apontou para a neve e os trovões: Deus é maior do que podemos entender!",
   "semanas": "C2",
   "sons": "{\"lugar\":[{\"k\":\"neve\",\"v\":0.22}],\"toques\":[{\"k\":\"trovao\",\"v\":0.6,\"f\":0.245},{\"k\":\"trovao\",\"v\":0.42,\"f\":0.625}]}",
-  "arquivo": "c_Job_37.json"
+  "arquivo": "c_Job_37.json",
+  "pronta": false
  },
  {
   "ref": "Jó 38",
@@ -181,7 +203,8 @@
   "fala": "Do meio do redemoinho, Deus perguntou: onde você estava quando eu criei as estrelas?",
   "semanas": "C2, A12",
   "sons": "{\"lugar\":[{\"k\":\"mar\",\"v\":0.42},{\"k\":\"vento\",\"v\":0.36}],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Job_38.json"
+  "arquivo": "c_Job_38.json",
+  "pronta": true
  },
  {
   "ref": "Jó 42",
@@ -189,7 +212,8 @@
   "fala": "Deus restaurou Jó em dobro, e ele pôde dizer: agora os meus olhos te veem!",
   "semanas": "C2, A12",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"camelo\",\"v\":0.22,\"t\":1.6},{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Job_42.json"
+  "arquivo": "c_Job_42.json",
+  "pronta": false
  },
  {
   "ref": "Êx 2",
@@ -197,7 +221,8 @@
   "fala": "Num cestinho no rio Nilo, o bebê Moisés foi encontrado e salvo pela filha do Faraó.",
   "semanas": "C2, A6",
   "sons": "{\"lugar\":[{\"k\":\"ondas\",\"v\":0.5}],\"toques\":[]}",
-  "arquivo": "c_Ex_2.json"
+  "arquivo": "c_Ex_2.json",
+  "pronta": false
  },
  {
   "ref": "Êx 3",
@@ -205,7 +230,8 @@
   "fala": "Da sarça que ardia sem se queimar, Deus chamou: Moisés, vá libertar o meu povo!",
   "semanas": "C2, A6",
   "sons": "{\"lugar\":[{\"k\":\"fogo\",\"v\":0.5}],\"toques\":[]}",
-  "arquivo": "c_Ex_3.json"
+  "arquivo": "c_Ex_3.json",
+  "pronta": false
  },
  {
   "ref": "Êx 12",
@@ -213,7 +239,8 @@
   "fala": "Na noite da Páscoa, o sangue do cordeiro nas portas protegeu as famílias de Israel.",
   "semanas": "C3, A6",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Ex_12.json"
+  "arquivo": "c_Ex_12.json",
+  "pronta": false
  },
  {
   "ref": "Êx 14",
@@ -221,7 +248,8 @@
   "fala": "Moisés levantou o cajado, o mar se abriu, e o povo passou em terra seca!",
   "semanas": "C3, A6",
   "sons": "{\"lugar\":[{\"k\":\"ondas\",\"v\":0.5},{\"k\":\"vento\",\"v\":0.36},{\"k\":\"povo\",\"v\":0.24}],\"toques\":[]}",
-  "arquivo": "c_Ex_14.json"
+  "arquivo": "c_Ex_14.json",
+  "pronta": false
  },
  {
   "ref": "Êx 16",
@@ -229,7 +257,8 @@
   "fala": "Com fome no deserto, o povo viu cair pão do céu. Era o maná, todo dia!",
   "semanas": "C3",
   "sons": "{\"lugar\":[{\"k\":\"povo\",\"v\":0.24}],\"toques\":[]}",
-  "arquivo": "c_Ex_16.json"
+  "arquivo": "c_Ex_16.json",
+  "pronta": false
  },
  {
   "ref": "Êx 20",
@@ -237,7 +266,8 @@
   "fala": "No monte Sinai, entre trovões, Deus deu os Dez Mandamentos para ensinar o povo a viver.",
   "semanas": "C3, A6",
   "sons": "{\"lugar\":[{\"k\":\"vento\",\"v\":0.36}],\"toques\":[{\"k\":\"trovao\",\"v\":0.6,\"f\":0.245},{\"k\":\"trovao\",\"v\":0.42,\"f\":0.625}]}",
-  "arquivo": "c_Ex_20.json"
+  "arquivo": "c_Ex_20.json",
+  "pronta": false
  },
  {
   "ref": "Êx 25",
@@ -245,7 +275,8 @@
   "fala": "Façam uma tenda para mim, pediu Deus, e eu vou morar no meio de vocês.",
   "semanas": "C3, A6",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Ex_25.json"
+  "arquivo": "c_Ex_25.json",
+  "pronta": false
  },
  {
   "ref": "Êx 32",
@@ -253,7 +284,8 @@
   "fala": "Com pressa, o povo fez um bezerro de ouro. Moisés intercedeu, e Deus teve misericórdia.",
   "semanas": "C3, A6",
   "sons": "{\"lugar\":[{\"k\":\"fogo\",\"v\":0.5},{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Ex_32.json"
+  "arquivo": "c_Ex_32.json",
+  "pronta": false
  },
  {
   "ref": "Êx 40",
@@ -261,7 +293,8 @@
   "fala": "A nuvem cobriu a tenda, e a glória do Senhor encheu o tabernáculo.",
   "semanas": "C3, A6",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26},{\"k\":\"povo\",\"v\":0.24}],\"toques\":[{\"k\":\"coro\",\"v\":0.3,\"t\":0.7}]}",
-  "arquivo": "c_Ex_40.json"
+  "arquivo": "c_Ex_40.json",
+  "pronta": false
  },
  {
   "ref": "Lv 6",
@@ -269,7 +302,8 @@
   "fala": "O fogo do altar não podia apagar. Assim também a nossa oração, todo dia.",
   "semanas": "C3, A14",
   "sons": "{\"lugar\":[{\"k\":\"fogo\",\"v\":0.5},{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Lv_6.json"
+  "arquivo": "c_Lv_6.json",
+  "pronta": false
  },
  {
   "ref": "Lv 14",
@@ -277,7 +311,8 @@
   "fala": "Quem era curado trazia a sua oferta, e um passarinho era solto: livre outra vez!",
   "semanas": "C3",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Lv_14.json"
+  "arquivo": "c_Lv_14.json",
+  "pronta": false
  },
  {
   "ref": "Lv 16",
@@ -285,7 +320,8 @@
   "fala": "No Dia da Expiação, um bode levava para longe, no deserto, os pecados do povo.",
   "semanas": "C4, A14",
   "sons": "{\"lugar\":[{\"k\":\"vento\",\"v\":0.36}],\"toques\":[]}",
-  "arquivo": "c_Lv_16.json"
+  "arquivo": "c_Lv_16.json",
+  "pronta": false
  },
  {
   "ref": "Lv 19",
@@ -293,7 +329,8 @@
   "fala": "Ame o seu próximo como a si mesmo, disse Deus, e deixe espigas para quem precisa.",
   "semanas": "C4, A14",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Lv_19.json"
+  "arquivo": "c_Lv_19.json",
+  "pronta": false
  },
  {
   "ref": "Lv 23",
@@ -301,7 +338,8 @@
   "fala": "Deus marcou festas no calendário: tempo de parar, lembrar e celebrar em família.",
   "semanas": "C4",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"festa\",\"v\":0.3,\"t\":1.3}]}",
-  "arquivo": "c_Lv_23.json"
+  "arquivo": "c_Lv_23.json",
+  "pronta": false
  },
  {
   "ref": "Nm 6",
@@ -309,7 +347,8 @@
   "fala": "O Senhor te abençoe e te guarde, e faça brilhar o rosto dele sobre você!",
   "semanas": "C4, A17",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Nm_6.json"
+  "arquivo": "c_Nm_6.json",
+  "pronta": false
  },
  {
   "ref": "Nm 13",
@@ -317,7 +356,8 @@
   "fala": "Doze espias viram a terra boa. Dez tiveram medo. Josué e Calebe confiaram em Deus!",
   "semanas": "C4, A17",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Nm_13.json"
+  "arquivo": "c_Nm_13.json",
+  "pronta": false
  },
  {
   "ref": "Nm 17",
@@ -325,7 +365,8 @@
   "fala": "De um dia para o outro, a vara de Arão floresceu e deu amêndoas.",
   "semanas": "C4, A17",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Nm_17.json"
+  "arquivo": "c_Nm_17.json",
+  "pronta": false
  },
  {
   "ref": "Nm 21",
@@ -333,7 +374,8 @@
   "fala": "Quem olhava para a serpente de bronze que Moisés levantou ficava curado.",
   "semanas": "C4, A17",
   "sons": "{\"lugar\":[{\"k\":\"vento\",\"v\":0.36},{\"k\":\"povo\",\"v\":0.24}],\"toques\":[]}",
-  "arquivo": "c_Nm_21.json"
+  "arquivo": "c_Nm_21.json",
+  "pronta": false
  },
  {
   "ref": "Nm 22",
@@ -341,7 +383,8 @@
   "fala": "A jumenta viu o anjo antes de Balaão, e até falou! Deus trocou a maldição por bênção.",
   "semanas": "C4, A17",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Nm_22.json"
+  "arquivo": "c_Nm_22.json",
+  "pronta": false
  },
  {
   "ref": "Nm 33",
@@ -349,7 +392,8 @@
   "fala": "Foram quarenta anos de caminhada, e em nenhum acampamento Deus abandonou o povo.",
   "semanas": "C4, A17",
   "sons": "{\"lugar\":[{\"k\":\"vento\",\"v\":0.36},{\"k\":\"povo\",\"v\":0.24}],\"toques\":[{\"k\":\"camelo\",\"v\":0.22,\"t\":1.6}]}",
-  "arquivo": "c_Nm_33.json"
+  "arquivo": "c_Nm_33.json",
+  "pronta": false
  },
  {
   "ref": "Nm 35",
@@ -357,7 +401,8 @@
   "fala": "Cidades de refúgio, de portas abertas: ali quem fugia encontrava proteção.",
   "semanas": "C5",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Nm_35.json"
+  "arquivo": "c_Nm_35.json",
+  "pronta": false
  },
  {
   "ref": "Dt 6",
@@ -365,7 +410,8 @@
   "fala": "Ame o Senhor de todo o coração, e ensine isso aos seus filhos, em casa e no caminho.",
   "semanas": "C5, A4",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Dt_6.json"
+  "arquivo": "c_Dt_6.json",
+  "pronta": false
  },
  {
   "ref": "Dt 15",
@@ -373,7 +419,8 @@
   "fala": "Abra a mão para o seu irmão pobre, sem endurecer o coração.",
   "semanas": "C5, A4",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Dt_15.json"
+  "arquivo": "c_Dt_15.json",
+  "pronta": false
  },
  {
   "ref": "Dt 22",
@@ -381,7 +428,8 @@
   "fala": "Achou a ovelha perdida do vizinho? Leve de volta! Amor também é cuidar das pequenas coisas.",
   "semanas": "C5, A4",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Dt_22.json"
+  "arquivo": "c_Dt_22.json",
+  "pronta": false
  },
  {
   "ref": "Dt 30",
@@ -389,7 +437,8 @@
   "fala": "Hoje coloco diante de você a vida e a morte. Escolha a vida!",
   "semanas": "C5, A5",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Dt_30.json"
+  "arquivo": "c_Dt_30.json",
+  "pronta": false
  },
  {
   "ref": "Js 1",
@@ -397,7 +446,8 @@
   "fala": "Seja forte e corajoso, disse Deus a Josué, porque eu estarei com você por onde andar.",
   "semanas": "C5, A13",
   "sons": "{\"lugar\":[{\"k\":\"riacho\",\"v\":0.2},{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Js_1.json"
+  "arquivo": "c_Js_1.json",
+  "pronta": false
  },
  {
   "ref": "Js 2",
@@ -405,7 +455,8 @@
   "fala": "Raabe escondeu os espias e amarrou um cordão vermelho na janela. A fé salvou a sua casa.",
   "semanas": "C5",
   "sons": "{\"lugar\":[{\"k\":\"noite\",\"v\":0.34}],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Js_2.json"
+  "arquivo": "c_Js_2.json",
+  "pronta": false
  },
  {
   "ref": "Js 6",
@@ -413,7 +464,8 @@
   "fala": "Sete voltas, trombetas e um grande grito: as muralhas de Jericó caíram!",
   "semanas": "C5, A13",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"trovao\",\"v\":0.5,\"t\":0.9},{\"k\":\"trombeta\",\"v\":0.36,\"t\":0.9}]}",
-  "arquivo": "c_Js_6.json"
+  "arquivo": "c_Js_6.json",
+  "pronta": false
  },
  {
   "ref": "Js 10",
@@ -421,7 +473,8 @@
   "fala": "Josué orou, e o sol parou no céu até a vitória do povo.",
   "semanas": "C6",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Js_10.json"
+  "arquivo": "c_Js_10.json",
+  "pronta": false
  },
  {
   "ref": "Js 14",
@@ -429,7 +482,8 @@
   "fala": "Aos oitenta e cinco anos, Calebe pediu a montanha mais difícil. Com Deus, ainda sou forte!",
   "semanas": "A13",
   "sons": "{\"lugar\":[{\"k\":\"vento\",\"v\":0.36}],\"toques\":[]}",
-  "arquivo": "c_Js_14.json"
+  "arquivo": "c_Js_14.json",
+  "pronta": false
  },
  {
   "ref": "Js 21",
@@ -437,7 +491,8 @@
   "fala": "Nenhuma das boas promessas de Deus falhou. Tudo se cumpriu!",
   "semanas": "C6",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Js_21.json"
+  "arquivo": "c_Js_21.json",
+  "pronta": false
  },
  {
   "ref": "Js 24",
@@ -445,7 +500,8 @@
   "fala": "Escolham hoje a quem servir. Eu e a minha casa serviremos ao Senhor!",
   "semanas": "C6, A13",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Js_24.json"
+  "arquivo": "c_Js_24.json",
+  "pronta": false
  },
  {
   "ref": "Jz 4",
@@ -453,7 +509,8 @@
   "fala": "Débora animou Baraque: levante-se, o Senhor vai na sua frente!",
   "semanas": "C6, A13",
   "sons": "{\"lugar\":[{\"k\":\"vento\",\"v\":0.36}],\"toques\":[]}",
-  "arquivo": "c_Jz_4.json"
+  "arquivo": "c_Jz_4.json",
+  "pronta": false
  },
  {
   "ref": "Jz 7",
@@ -461,7 +518,8 @@
   "fala": "Com trezentos homens, tochas e trombetas, Gideão venceu um exército inteiro.",
   "semanas": "C6",
   "sons": "{\"lugar\":[{\"k\":\"fogo\",\"v\":0.5},{\"k\":\"noite\",\"v\":0.34}],\"toques\":[]}",
-  "arquivo": "c_Jz_7.json"
+  "arquivo": "c_Jz_7.json",
+  "pronta": false
  },
  {
   "ref": "Jz 14",
@@ -469,7 +527,8 @@
   "fala": "Sansão recebeu de Deus uma força enorme, capaz de vencer até um leão.",
   "semanas": "A14",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Jz_14.json"
+  "arquivo": "c_Jz_14.json",
+  "pronta": false
  },
  {
   "ref": "Jz 16",
@@ -477,7 +536,8 @@
   "fala": "Traído e sem forças, Sansão orou mais uma vez, e Deus o ouviu.",
   "semanas": "C6, A14",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"trovao\",\"v\":0.5,\"t\":0.9}]}",
-  "arquivo": "c_Jz_16.json"
+  "arquivo": "c_Jz_16.json",
+  "pronta": false
  },
  {
   "ref": "Rt 1",
@@ -485,7 +545,8 @@
   "fala": "Rute disse a Noemi: o teu povo será o meu povo, e o teu Deus será o meu Deus.",
   "semanas": "C6, A24",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Rt_1.json"
+  "arquivo": "c_Rt_1.json",
+  "pronta": false
  },
  {
   "ref": "1Sm 3",
@@ -493,7 +554,8 @@
   "fala": "No meio da noite, o menino respondeu: fala, Senhor, porque o teu servo ouve.",
   "semanas": "C6, A24",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"festa\",\"v\":0.3,\"t\":1.3}]}",
-  "arquivo": "c_1Sm_3.json"
+  "arquivo": "c_1Sm_3.json",
+  "pronta": false
  },
  {
   "ref": "1Sm 10",
@@ -501,7 +563,8 @@
   "fala": "Samuel derramou o óleo sobre Saul, o primeiro rei de Israel.",
   "semanas": "C7, A24",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_1Sm_10.json"
+  "arquivo": "c_1Sm_10.json",
+  "pronta": false
  },
  {
   "ref": "1Sm 16",
@@ -509,7 +572,8 @@
   "fala": "Deus não olha a aparência, olha o coração. E escolheu Davi, o pequeno pastor.",
   "semanas": "C7, A24",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_1Sm_16.json"
+  "arquivo": "c_1Sm_16.json",
+  "pronta": false
  },
  {
   "ref": "1Sm 17",
@@ -517,7 +581,8 @@
   "fala": "Com uma funda, uma pedra e o nome do Senhor, Davi derrubou o gigante Golias!",
   "semanas": "C7, A24",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_1Sm_17.json"
+  "arquivo": "c_1Sm_17.json",
+  "pronta": false
  },
  {
   "ref": "1Sm 24",
@@ -525,7 +590,8 @@
   "fala": "Na caverna, Davi podia se vingar de Saul, mas escolheu não fazer mal.",
   "semanas": "C7, A24",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_1Sm_24.json"
+  "arquivo": "c_1Sm_24.json",
+  "pronta": false
  },
  {
   "ref": "1Sm 30",
@@ -533,7 +599,8 @@
   "fala": "Davi perdeu tudo em Ziclague, mas se fortaleceu no Senhor e recuperou o que era seu.",
   "semanas": "C7, A24",
   "sons": "{\"lugar\":[{\"k\":\"vento\",\"v\":0.36}],\"toques\":[]}",
-  "arquivo": "c_1Sm_30.json"
+  "arquivo": "c_1Sm_30.json",
+  "pronta": false
  },
  {
   "ref": "2Sm 6",
@@ -541,7 +608,8 @@
   "fala": "Davi dançou com toda a força diante da arca do Senhor, sem vergonha de adorar.",
   "semanas": "C7, A25",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"festa\",\"v\":0.3,\"t\":1.3},{\"k\":\"harpa\",\"v\":0.3,\"t\":0.8}]}",
-  "arquivo": "c_2Sm_6.json"
+  "arquivo": "c_2Sm_6.json",
+  "pronta": false
  },
  {
   "ref": "2Sm 9",
@@ -549,7 +617,8 @@
   "fala": "Mefibosete não podia andar, mas Davi lhe deu um lugar na mesa do rei todos os dias.",
   "semanas": "A25",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_2Sm_9.json"
+  "arquivo": "c_2Sm_9.json",
+  "pronta": false
  },
  {
   "ref": "2Sm 12",
@@ -557,7 +626,8 @@
   "fala": "Natã contou a história da ovelhinha roubada, e Davi reconheceu: pequei contra o Senhor.",
   "semanas": "C7, A25",
   "sons": "{\"lugar\":[{\"k\":\"noite\",\"v\":0.34}],\"toques\":[]}",
-  "arquivo": "c_2Sm_12.json"
+  "arquivo": "c_2Sm_12.json",
+  "pronta": false
  },
  {
   "ref": "2Sm 18",
@@ -565,7 +635,8 @@
   "fala": "Absalão, meu filho! O rei venceu a guerra, mas o pai chorou pelo filho.",
   "semanas": "C7, A25",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_2Sm_18.json"
+  "arquivo": "c_2Sm_18.json",
+  "pronta": false
  },
  {
   "ref": "2Sm 22",
@@ -573,7 +644,8 @@
   "fala": "O Senhor é a minha rocha e a minha fortaleza, cantou Davi depois de tantas lutas.",
   "semanas": "A25",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"trovao\",\"v\":0.6,\"f\":0.245},{\"k\":\"trovao\",\"v\":0.42,\"f\":0.625},{\"k\":\"harpa\",\"v\":0.3,\"t\":0.8}]}",
-  "arquivo": "c_2Sm_22.json"
+  "arquivo": "c_2Sm_22.json",
+  "pronta": false
  },
  {
   "ref": "1Rs 3",
@@ -581,7 +653,8 @@
   "fala": "Salomão podia pedir riquezas, mas pediu sabedoria para cuidar bem do povo.",
   "semanas": "C11, A22",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_1Rs_3.json"
+  "arquivo": "c_1Rs_3.json",
+  "pronta": false
  },
  {
   "ref": "1Rs 8",
@@ -589,7 +662,8 @@
   "fala": "A glória de Deus encheu o templo, e Salomão orou: ouve, Senhor, dos céus!",
   "semanas": "C11, A22",
   "sons": "{\"lugar\":[{\"k\":\"povo\",\"v\":0.24}],\"toques\":[{\"k\":\"coro\",\"v\":0.3,\"t\":0.7},{\"k\":\"harpa\",\"v\":0.3,\"t\":0.8}]}",
-  "arquivo": "c_1Rs_8.json"
+  "arquivo": "c_1Rs_8.json",
+  "pronta": false
  },
  {
   "ref": "1Rs 10",
@@ -597,7 +671,8 @@
   "fala": "A rainha de Sabá veio de longe para ouvir a sabedoria que Deus deu a Salomão.",
   "semanas": "A22",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_1Rs_10.json"
+  "arquivo": "c_1Rs_10.json",
+  "pronta": false
  },
  {
   "ref": "1Rs 17",
@@ -605,7 +680,8 @@
   "fala": "Na seca, corvos levavam pão e carne para Elias, e a farinha da viúva nunca acabou.",
   "semanas": "C11",
   "sons": "{\"lugar\":[{\"k\":\"riacho\",\"v\":0.2},{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_1Rs_17.json"
+  "arquivo": "c_1Rs_17.json",
+  "pronta": false
  },
  {
   "ref": "1Rs 18",
@@ -613,7 +689,8 @@
   "fala": "Elias orou no monte Carmelo, e o fogo caiu do céu. Só o Senhor é Deus!",
   "semanas": "C11, A23",
   "sons": "{\"lugar\":[{\"k\":\"fogo\",\"v\":0.5},{\"k\":\"povo\",\"v\":0.24}],\"toques\":[{\"k\":\"harpa\",\"v\":0.3,\"t\":0.8}]}",
-  "arquivo": "c_1Rs_18.json"
+  "arquivo": "c_1Rs_18.json",
+  "pronta": false
  },
  {
   "ref": "1Rs 19",
@@ -621,7 +698,8 @@
   "fala": "Cansado e com medo, Elias ouviu Deus não no vento nem no fogo, mas numa voz suave.",
   "semanas": "C11, A23",
   "sons": "{\"lugar\":[{\"k\":\"vento\",\"v\":0.36}],\"toques\":[]}",
-  "arquivo": "c_1Rs_19.json"
+  "arquivo": "c_1Rs_19.json",
+  "pronta": false
  },
  {
   "ref": "2Rs 2",
@@ -629,7 +707,8 @@
   "fala": "Um carro de fogo levou Elias ao céu, e Eliseu ficou com o manto e a missão.",
   "semanas": "C14, A23",
   "sons": "{\"lugar\":[{\"k\":\"fogo\",\"v\":0.5},{\"k\":\"vento\",\"v\":0.36}],\"toques\":[]}",
-  "arquivo": "c_2Rs_2.json"
+  "arquivo": "c_2Rs_2.json",
+  "pronta": false
  },
  {
   "ref": "2Rs 4",
@@ -637,7 +716,8 @@
   "fala": "Só havia um pouco de azeite, mas Deus encheu todas as vasilhas da viúva.",
   "semanas": "C14, A23",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_2Rs_4.json"
+  "arquivo": "c_2Rs_4.json",
+  "pronta": false
  },
  {
   "ref": "2Rs 5",
@@ -645,7 +725,8 @@
   "fala": "Naamã mergulhou sete vezes no Jordão e ficou curado. Tudo começou com a fé de uma menina.",
   "semanas": "C14",
   "sons": "{\"lugar\":[{\"k\":\"ondas\",\"v\":0.5},{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_2Rs_5.json"
+  "arquivo": "c_2Rs_5.json",
+  "pronta": false
  },
  {
   "ref": "2Rs 11",
@@ -653,7 +734,8 @@
   "fala": "Escondido por seis anos no templo, o menino Joás foi coroado rei com sete anos.",
   "semanas": "C14, A23",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_2Rs_11.json"
+  "arquivo": "c_2Rs_11.json",
+  "pronta": false
  },
  {
   "ref": "2Rs 17",
@@ -661,7 +743,8 @@
   "fala": "Israel não quis ouvir os profetas e foi levado para longe da sua terra.",
   "semanas": "A23",
   "sons": "{\"lugar\":[{\"k\":\"vento\",\"v\":0.36},{\"k\":\"povo\",\"v\":0.24}],\"toques\":[]}",
-  "arquivo": "c_2Rs_17.json"
+  "arquivo": "c_2Rs_17.json",
+  "pronta": false
  },
  {
   "ref": "2Rs 19",
@@ -669,7 +752,8 @@
   "fala": "Ezequias abriu a carta de ameaça diante de Deus, e Jerusalém foi salva.",
   "semanas": "C14, A23",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_2Rs_19.json"
+  "arquivo": "c_2Rs_19.json",
+  "pronta": false
  },
  {
   "ref": "2Rs 25",
@@ -677,7 +761,8 @@
   "fala": "Jerusalém caiu, e o povo foi levado para a Babilônia. Mas a história não acabou ali.",
   "semanas": "C14",
   "sons": "{\"lugar\":[{\"k\":\"fogo\",\"v\":0.5},{\"k\":\"povo\",\"v\":0.24}],\"toques\":[]}",
-  "arquivo": "c_2Rs_25.json"
+  "arquivo": "c_2Rs_25.json",
+  "pronta": false
  },
  {
   "ref": "1Cr 4",
@@ -685,7 +770,8 @@
   "fala": "Jabez orou: abençoa-me, alarga as minhas terras e guarda-me do mal. E Deus atendeu.",
   "semanas": "A3",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_1Cr_4.json"
+  "arquivo": "c_1Cr_4.json",
+  "pronta": false
  },
  {
   "ref": "1Cr 11",
@@ -693,7 +779,8 @@
   "fala": "Três valentes atravessaram o acampamento inimigo só para trazer água a Davi.",
   "semanas": "C13",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_1Cr_11.json"
+  "arquivo": "c_1Cr_11.json",
+  "pronta": false
  },
  {
   "ref": "1Cr 16",
@@ -701,7 +788,8 @@
   "fala": "Com harpas, címbalos e muita alegria, a arca chegou a Jerusalém. Deem graças ao Senhor!",
   "semanas": "C13, A3",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"festa\",\"v\":0.3,\"t\":1.3},{\"k\":\"harpa\",\"v\":0.3,\"t\":0.8}]}",
-  "arquivo": "c_1Cr_16.json"
+  "arquivo": "c_1Cr_16.json",
+  "pronta": false
  },
  {
   "ref": "1Cr 21",
@@ -709,7 +797,8 @@
   "fala": "Davi comprou o campo de Ornã e fez um altar. Ali seria construído o templo.",
   "semanas": "C13, A3",
   "sons": "{\"lugar\":[{\"k\":\"fogo\",\"v\":0.5},{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_1Cr_21.json"
+  "arquivo": "c_1Cr_21.json",
+  "pronta": false
  },
  {
   "ref": "1Cr 28",
@@ -717,7 +806,8 @@
   "fala": "Davi entregou a planta do templo ao filho Salomão: seja forte e mãos à obra!",
   "semanas": "C13, A3",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_1Cr_28.json"
+  "arquivo": "c_1Cr_28.json",
+  "pronta": false
  },
  {
   "ref": "2Cr 5",
@@ -725,7 +815,8 @@
   "fala": "Trombetas e vozes juntas: Ele é bom! E a glória do Senhor encheu o templo.",
   "semanas": "C13, A3",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"coro\",\"v\":0.3,\"t\":0.7},{\"k\":\"harpa\",\"v\":0.3,\"t\":0.8}]}",
-  "arquivo": "c_2Cr_5.json"
+  "arquivo": "c_2Cr_5.json",
+  "pronta": false
  },
  {
   "ref": "2Cr 7",
@@ -733,7 +824,8 @@
   "fala": "Se o meu povo se humilhar e orar, eu ouvirei dos céus e curarei a sua terra.",
   "semanas": "C13, A3",
   "sons": "{\"lugar\":[{\"k\":\"povo\",\"v\":0.24}],\"toques\":[]}",
-  "arquivo": "c_2Cr_7.json"
+  "arquivo": "c_2Cr_7.json",
+  "pronta": false
  },
  {
   "ref": "2Cr 14",
@@ -741,7 +833,8 @@
   "fala": "Diante de um exército enorme, o rei Asa orou: em ti confiamos! E Deus deu a vitória.",
   "semanas": "C13, A3",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_2Cr_14.json"
+  "arquivo": "c_2Cr_14.json",
+  "pronta": false
  },
  {
   "ref": "2Cr 20",
@@ -749,7 +842,8 @@
   "fala": "Josafá pôs os cantores na frente do exército, e a batalha foi vencida com louvor!",
   "semanas": "C13, A3",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"harpa\",\"v\":0.3,\"t\":0.8}]}",
-  "arquivo": "c_2Cr_20.json"
+  "arquivo": "c_2Cr_20.json",
+  "pronta": false
  },
  {
   "ref": "2Cr 29",
@@ -757,7 +851,8 @@
   "fala": "Ezequias abriu de novo as portas do templo e chamou todos para recomeçar com Deus.",
   "semanas": "C14, A4",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_2Cr_29.json"
+  "arquivo": "c_2Cr_29.json",
+  "pronta": false
  },
  {
   "ref": "2Cr 34",
@@ -765,7 +860,8 @@
   "fala": "Josias virou rei com oito anos e, ainda bem jovem, buscou a Deus de verdade.",
   "semanas": "C14, A4",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_2Cr_34.json"
+  "arquivo": "c_2Cr_34.json",
+  "pronta": false
  },
  {
   "ref": "Ed 7",
@@ -773,7 +869,8 @@
   "fala": "Esdras preparou o coração para estudar, viver e ensinar a Palavra de Deus.",
   "semanas": "C19, A5",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Ed_7.json"
+  "arquivo": "c_Ed_7.json",
+  "pronta": false
  },
  {
   "ref": "Ne 4",
@@ -781,7 +878,8 @@
   "fala": "Com uma mão trabalhavam, com a outra seguravam a espada. E o muro subia!",
   "semanas": "C20, A16",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Ne_4.json"
+  "arquivo": "c_Ne_4.json",
+  "pronta": false
  },
  {
   "ref": "Ne 8",
@@ -789,7 +887,8 @@
   "fala": "Esdras leu a Lei, o povo chorou e ouviu: a alegria do Senhor é a força de vocês!",
   "semanas": "C20, A16",
   "sons": "{\"lugar\":[{\"k\":\"povo\",\"v\":0.24}],\"toques\":[]}",
-  "arquivo": "c_Ne_8.json"
+  "arquivo": "c_Ne_8.json",
+  "pronta": false
  },
  {
   "ref": "Ne 12",
@@ -797,7 +896,8 @@
   "fala": "Dois corais andaram cantando sobre os muros, e a alegria foi ouvida de longe.",
   "semanas": "A16",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"harpa\",\"v\":0.3,\"t\":0.8}]}",
-  "arquivo": "c_Ne_12.json"
+  "arquivo": "c_Ne_12.json",
+  "pronta": false
  },
  {
   "ref": "Et 2",
@@ -805,7 +905,8 @@
   "fala": "Ester, uma órfã do povo judeu, foi escolhida para ser rainha da Pérsia.",
   "semanas": "C20",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Et_2.json"
+  "arquivo": "c_Et_2.json",
+  "pronta": false
  },
  {
   "ref": "Et 4",
@@ -813,7 +914,8 @@
   "fala": "Mardoqueu disse: quem sabe se não foi para um tempo como este que você virou rainha?",
   "semanas": "C20, A5",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Et_4.json"
+  "arquivo": "c_Et_4.json",
+  "pronta": false
  },
  {
   "ref": "Et 9",
@@ -821,7 +923,8 @@
   "fala": "A tristeza virou alegria! O povo foi salvo, e nasceu a festa de Purim.",
   "semanas": "C20, A5",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26},{\"k\":\"povo\",\"v\":0.24}],\"toques\":[{\"k\":\"festa\",\"v\":0.3,\"t\":1.3}]}",
-  "arquivo": "c_Et_9.json"
+  "arquivo": "c_Et_9.json",
+  "pronta": false
  },
  {
   "ref": "Sl 1",
@@ -829,7 +932,8 @@
   "fala": "Feliz quem ama a Palavra de Deus: é como árvore plantada junto às águas.",
   "semanas": "C8, A19",
   "sons": "{\"lugar\":[{\"k\":\"riacho\",\"v\":0.2},{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Sl_1.json"
+  "arquivo": "c_Sl_1.json",
+  "pronta": false
  },
  {
   "ref": "Sl 8",
@@ -837,7 +941,8 @@
   "fala": "Vejo a lua e as estrelas que criaste. Quem somos nós, para que te lembres da gente?",
   "semanas": "C8, A19",
   "sons": "{\"lugar\":[{\"k\":\"noite\",\"v\":0.34}],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Sl_8.json"
+  "arquivo": "c_Sl_8.json",
+  "pronta": false
  },
  {
   "ref": "Sl 13",
@@ -845,7 +950,8 @@
   "fala": "Até quando, Senhor? perguntou Davi, triste. E terminou cantando: confio no teu amor!",
   "semanas": "A19",
   "sons": "{\"lugar\":[{\"k\":\"noite\",\"v\":0.34}],\"toques\":[]}",
-  "arquivo": "c_Sl_13.json"
+  "arquivo": "c_Sl_13.json",
+  "pronta": false
  },
  {
   "ref": "Sl 18",
@@ -853,7 +959,8 @@
   "fala": "O Senhor é a minha rocha, a minha fortaleza e o meu libertador.",
   "semanas": "C8, A19",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"trovao\",\"v\":0.6,\"f\":0.245},{\"k\":\"trovao\",\"v\":0.42,\"f\":0.625},{\"k\":\"harpa\",\"v\":0.3,\"t\":0.8}]}",
-  "arquivo": "c_Sl_18.json"
+  "arquivo": "c_Sl_18.json",
+  "pronta": false
  },
  {
   "ref": "Sl 19",
@@ -861,7 +968,8 @@
   "fala": "Os céus contam a glória de Deus, e um dia fala dela para o outro.",
   "semanas": "C8",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"harpa\",\"v\":0.3,\"t\":0.8}]}",
-  "arquivo": "c_Sl_19.json"
+  "arquivo": "c_Sl_19.json",
+  "pronta": false
  },
  {
   "ref": "Sl 23",
@@ -869,7 +977,8 @@
   "fala": "O Senhor é o meu pastor, nada me faltará. Ele me leva a águas tranquilas.",
   "semanas": "C8, A19",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Sl_23.json"
+  "arquivo": "c_Sl_23.json",
+  "pronta": false
  },
  {
   "ref": "Sl 27",
@@ -877,7 +986,8 @@
   "fala": "O Senhor é a minha luz e a minha salvação. De quem eu vou ter medo?",
   "semanas": "C8, A19",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Sl_27.json"
+  "arquivo": "c_Sl_27.json",
+  "pronta": false
  },
  {
   "ref": "Sl 30",
@@ -885,7 +995,8 @@
   "fala": "O choro pode durar uma noite, mas a alegria vem pela manhã.",
   "semanas": "A19",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"festa\",\"v\":0.3,\"t\":1.3}]}",
-  "arquivo": "c_Sl_30.json"
+  "arquivo": "c_Sl_30.json",
+  "pronta": false
  },
  {
   "ref": "Sl 34",
@@ -893,7 +1004,8 @@
   "fala": "Provem e vejam como o Senhor é bom! Feliz quem se abriga nele.",
   "semanas": "C8, A19",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Sl_34.json"
+  "arquivo": "c_Sl_34.json",
+  "pronta": false
  },
  {
   "ref": "Sl 42",
@@ -901,7 +1013,8 @@
   "fala": "Como a corça procura as águas, assim a minha alma procura por ti, ó Deus.",
   "semanas": "C8, A20",
   "sons": "{\"lugar\":[{\"k\":\"riacho\",\"v\":0.2},{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Sl_42.json"
+  "arquivo": "c_Sl_42.json",
+  "pronta": false
  },
  {
   "ref": "Sl 46",
@@ -909,7 +1022,8 @@
   "fala": "Deus é o nosso refúgio. Mesmo que a terra trema, não teremos medo.",
   "semanas": "C9, A20",
   "sons": "{\"lugar\":[{\"k\":\"mar\",\"v\":0.42}],\"toques\":[{\"k\":\"trovao\",\"v\":0.6,\"f\":0.245},{\"k\":\"trovao\",\"v\":0.42,\"f\":0.625}]}",
-  "arquivo": "c_Sl_46.json"
+  "arquivo": "c_Sl_46.json",
+  "pronta": false
  },
  {
   "ref": "Sl 51",
@@ -917,7 +1031,8 @@
   "fala": "Cria em mim, ó Deus, um coração puro, orou Davi, arrependido.",
   "semanas": "C9, A20",
   "sons": "{\"lugar\":[{\"k\":\"noite\",\"v\":0.34}],\"toques\":[]}",
-  "arquivo": "c_Sl_51.json"
+  "arquivo": "c_Sl_51.json",
+  "pronta": false
  },
  {
   "ref": "Sl 55",
@@ -925,7 +1040,8 @@
   "fala": "Entregue ao Senhor as suas preocupações, e Ele vai sustentar você.",
   "semanas": "C9, A20",
   "sons": "{\"lugar\":[{\"k\":\"vento\",\"v\":0.36}],\"toques\":[]}",
-  "arquivo": "c_Sl_55.json"
+  "arquivo": "c_Sl_55.json",
+  "pronta": false
  },
  {
   "ref": "Sl 63",
@@ -933,7 +1049,8 @@
   "fala": "A minha alma tem sede de ti, como terra seca que espera a chuva.",
   "semanas": "C9, A20",
   "sons": "{\"lugar\":[{\"k\":\"vento\",\"v\":0.36}],\"toques\":[{\"k\":\"harpa\",\"v\":0.3,\"t\":0.8}]}",
-  "arquivo": "c_Sl_63.json"
+  "arquivo": "c_Sl_63.json",
+  "pronta": false
  },
  {
   "ref": "Sl 65",
@@ -941,7 +1058,8 @@
   "fala": "Tu coroas o ano com a tua bondade, e os campos se enchem de trigo.",
   "semanas": "C9, A20",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Sl_65.json"
+  "arquivo": "c_Sl_65.json",
+  "pronta": false
  },
  {
   "ref": "Sl 73",
@@ -949,7 +1067,8 @@
   "fala": "Asafe teve inveja dos maus, até entrar na presença de Deus e entender: tu és tudo para mim.",
   "semanas": "C9, A20",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Sl_73.json"
+  "arquivo": "c_Sl_73.json",
+  "pronta": false
  },
  {
   "ref": "Sl 78",
@@ -957,7 +1076,8 @@
   "fala": "O que ouvimos dos nossos pais, vamos contar aos nossos filhos.",
   "semanas": "A20",
   "sons": "{\"lugar\":[{\"k\":\"fogo\",\"v\":0.5},{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Sl_78.json"
+  "arquivo": "c_Sl_78.json",
+  "pronta": false
  },
  {
   "ref": "Sl 84",
@@ -965,7 +1085,8 @@
   "fala": "Um dia na tua casa vale mais do que mil em outro lugar. Até o pardal achou ninho ali!",
   "semanas": "C9, A21",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"harpa\",\"v\":0.3,\"t\":0.8}]}",
-  "arquivo": "c_Sl_84.json"
+  "arquivo": "c_Sl_84.json",
+  "pronta": false
  },
  {
   "ref": "Sl 90",
@@ -973,7 +1094,8 @@
   "fala": "Ensina-nos a contar os nossos dias, orou Moisés, para termos um coração sábio.",
   "semanas": "C9",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Sl_90.json"
+  "arquivo": "c_Sl_90.json",
+  "pronta": false
  },
  {
   "ref": "Sl 91",
@@ -981,7 +1103,8 @@
   "fala": "Quem mora no abrigo do Altíssimo descansa debaixo das asas dele.",
   "semanas": "C10, A21",
   "sons": "{\"lugar\":[{\"k\":\"vento\",\"v\":0.36}],\"toques\":[]}",
-  "arquivo": "c_Sl_91.json"
+  "arquivo": "c_Sl_91.json",
+  "pronta": false
  },
  {
   "ref": "Sl 96",
@@ -989,7 +1112,8 @@
   "fala": "Cantem ao Senhor um cântico novo, cante ao Senhor toda a terra!",
   "semanas": "A21",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26},{\"k\":\"povo\",\"v\":0.24}],\"toques\":[{\"k\":\"festa\",\"v\":0.3,\"t\":1.3},{\"k\":\"harpa\",\"v\":0.3,\"t\":0.8}]}",
-  "arquivo": "c_Sl_96.json"
+  "arquivo": "c_Sl_96.json",
+  "pronta": false
  },
  {
   "ref": "Sl 103",
@@ -997,7 +1121,8 @@
   "fala": "Como um pai ama os filhos, assim o Senhor nos ama. Bendize, ó minha alma, ao Senhor!",
   "semanas": "C10, A21",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Sl_103.json"
+  "arquivo": "c_Sl_103.json",
+  "pronta": false
  },
  {
   "ref": "Sl 104",
@@ -1005,7 +1130,8 @@
   "fala": "Quantas são as tuas obras, Senhor! A terra está cheia das tuas criaturas.",
   "semanas": "C10",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Sl_104.json"
+  "arquivo": "c_Sl_104.json",
+  "pronta": false
  },
  {
   "ref": "Sl 107",
@@ -1013,7 +1139,8 @@
   "fala": "Clamaram ao Senhor na tempestade, e Ele acalmou o mar e os levou ao porto.",
   "semanas": "A21",
   "sons": "{\"lugar\":[{\"k\":\"chuva\",\"v\":0.42},{\"k\":\"mar\",\"v\":0.42}],\"toques\":[{\"k\":\"trovao\",\"v\":0.6,\"f\":0.245},{\"k\":\"trovao\",\"v\":0.42,\"f\":0.625}]}",
-  "arquivo": "c_Sl_107.json"
+  "arquivo": "c_Sl_107.json",
+  "pronta": false
  },
  {
   "ref": "Sl 115",
@@ -1021,7 +1148,8 @@
   "fala": "Os ídolos têm boca e não falam, têm olhos e não veem. O nosso Deus está vivo!",
   "semanas": "C10, A21",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Sl_115.json"
+  "arquivo": "c_Sl_115.json",
+  "pronta": false
  },
  {
   "ref": "Sl 119",
@@ -1029,7 +1157,8 @@
   "fala": "Lâmpada para os meus pés é a tua palavra, e luz para o meu caminho.",
   "semanas": "C10, A21",
   "sons": "{\"lugar\":[{\"k\":\"noite\",\"v\":0.34}],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Sl_119.json"
+  "arquivo": "c_Sl_119.json",
+  "pronta": false
  },
  {
   "ref": "Sl 121",
@@ -1037,7 +1166,8 @@
   "fala": "Olho para os montes: de onde vem o meu socorro? Vem do Senhor, que fez o céu e a terra!",
   "semanas": "C10, A21",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Sl_121.json"
+  "arquivo": "c_Sl_121.json",
+  "pronta": false
  },
  {
   "ref": "Sl 126",
@@ -1045,7 +1175,8 @@
   "fala": "Quem semeia com lágrimas colhe com alegria!",
   "semanas": "C10, A22",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Sl_126.json"
+  "arquivo": "c_Sl_126.json",
+  "pronta": false
  },
  {
   "ref": "Sl 133",
@@ -1053,7 +1184,8 @@
   "fala": "Como é bom e agradável que os irmãos vivam em união!",
   "semanas": "C10, A22",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Sl_133.json"
+  "arquivo": "c_Sl_133.json",
+  "pronta": false
  },
  {
   "ref": "Sl 139",
@@ -1061,7 +1193,8 @@
   "fala": "Senhor, tu me conheces por inteiro. Para onde eu iria, longe do teu Espírito?",
   "semanas": "C11, A22",
   "sons": "{\"lugar\":[{\"k\":\"noite\",\"v\":0.34}],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Sl_139.json"
+  "arquivo": "c_Sl_139.json",
+  "pronta": false
  },
  {
   "ref": "Sl 147",
@@ -1069,7 +1202,8 @@
   "fala": "Ele conta as estrelas, chama cada uma pelo nome e cura os corações partidos.",
   "semanas": "A22",
   "sons": "{\"lugar\":[{\"k\":\"neve\",\"v\":0.22}],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Sl_147.json"
+  "arquivo": "c_Sl_147.json",
+  "pronta": false
  },
  {
   "ref": "Sl 150",
@@ -1077,7 +1211,8 @@
   "fala": "Trombetas, harpas e danças: tudo o que respira louve ao Senhor!",
   "semanas": "C11, A22",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"harpa\",\"v\":0.3,\"t\":0.8}]}",
-  "arquivo": "c_Sl_150.json"
+  "arquivo": "c_Sl_150.json",
+  "pronta": false
  },
  {
   "ref": "Pv 3",
@@ -1085,7 +1220,8 @@
   "fala": "Confie no Senhor de todo o coração, e Ele vai endireitar os seus caminhos.",
   "semanas": "C11, A18",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Pv_3.json"
+  "arquivo": "c_Pv_3.json",
+  "pronta": false
  },
  {
   "ref": "Pv 6",
@@ -1093,7 +1229,8 @@
   "fala": "Olhe a formiga, preguiçoso! Ela trabalha no verão e guarda para o inverno.",
   "semanas": "C11, A18",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Pv_6.json"
+  "arquivo": "c_Pv_6.json",
+  "pronta": false
  },
  {
   "ref": "Pv 15",
@@ -1101,7 +1238,8 @@
   "fala": "A resposta calma acaba com a raiva, mas a palavra dura faz a briga crescer.",
   "semanas": "C12, A18",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Pv_15.json"
+  "arquivo": "c_Pv_15.json",
+  "pronta": false
  },
  {
   "ref": "Pv 17",
@@ -1109,7 +1247,8 @@
   "fala": "O amigo ama em todos os momentos e vira irmão na hora difícil.",
   "semanas": "C12",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Pv_17.json"
+  "arquivo": "c_Pv_17.json",
+  "pronta": false
  },
  {
   "ref": "Pv 22",
@@ -1117,7 +1256,8 @@
   "fala": "Ensine a criança no caminho certo, e nem quando envelhecer ela vai se desviar.",
   "semanas": "C12, A18",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Pv_22.json"
+  "arquivo": "c_Pv_22.json",
+  "pronta": false
  },
  {
   "ref": "Pv 25",
@@ -1125,7 +1265,8 @@
   "fala": "A palavra dita na hora certa é como maçã de ouro em bandeja de prata.",
   "semanas": "C12, A18",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Pv_25.json"
+  "arquivo": "c_Pv_25.json",
+  "pronta": false
  },
  {
   "ref": "Pv 31",
@@ -1133,7 +1274,8 @@
   "fala": "Força e dignidade são as roupas dela, e os filhos se levantam para elogiá-la.",
   "semanas": "C12, A19",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Pv_31.json"
+  "arquivo": "c_Pv_31.json",
+  "pronta": false
  },
  {
   "ref": "Ec 3",
@@ -1141,7 +1283,8 @@
   "fala": "Há tempo para tudo: tempo de plantar e de colher, de chorar e de rir.",
   "semanas": "C12, A5",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Ec_3.json"
+  "arquivo": "c_Ec_3.json",
+  "pronta": false
  },
  {
   "ref": "Ec 11",
@@ -1149,7 +1292,8 @@
   "fala": "Lance o seu pão sobre as águas, e depois de muitos dias você o encontrará.",
   "semanas": "A5",
   "sons": "{\"lugar\":[{\"k\":\"ondas\",\"v\":0.5},{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Ec_11.json"
+  "arquivo": "c_Ec_11.json",
+  "pronta": false
  },
  {
   "ref": "Ec 12",
@@ -1157,7 +1301,8 @@
   "fala": "Lembre-se do seu Criador enquanto você é jovem!",
   "semanas": "C12",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"festa\",\"v\":0.3,\"t\":1.3}]}",
-  "arquivo": "c_Ec_12.json"
+  "arquivo": "c_Ec_12.json",
+  "pronta": false
  },
  {
   "ref": "Ct 2",
@@ -1165,7 +1310,8 @@
   "fala": "O inverno passou, as flores apareceram. Levante-se, meu amor, e venha!",
   "semanas": "C12",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"festa\",\"v\":0.3,\"t\":1.3}]}",
-  "arquivo": "c_Ct_2.json"
+  "arquivo": "c_Ct_2.json",
+  "pronta": false
  },
  {
   "ref": "Ct 8",
@@ -1173,7 +1319,8 @@
   "fala": "O amor é forte como uma chama. Nem muitas águas conseguem apagar.",
   "semanas": "C12, A2",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"festa\",\"v\":0.3,\"t\":1.3},{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Ct_8.json"
+  "arquivo": "c_Ct_8.json",
+  "pronta": false
  },
  {
   "ref": "Is 1",
@@ -1181,7 +1328,8 @@
   "fala": "Mesmo que os seus pecados sejam bem vermelhos, diz Deus, eles ficarão brancos como a neve.",
   "semanas": "C15",
   "sons": "{\"lugar\":[{\"k\":\"neve\",\"v\":0.22}],\"toques\":[]}",
-  "arquivo": "c_Is_1.json"
+  "arquivo": "c_Is_1.json",
+  "pronta": false
  },
  {
   "ref": "Is 6",
@@ -1189,7 +1337,8 @@
   "fala": "Santo, santo, santo é o Senhor! E Isaías respondeu: eis-me aqui, envia-me!",
   "semanas": "C15, A9",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Is_6.json"
+  "arquivo": "c_Is_6.json",
+  "pronta": false
  },
  {
   "ref": "Is 9",
@@ -1197,7 +1346,8 @@
   "fala": "O povo que andava na escuridão viu uma grande luz: um menino nos nasceu, o Príncipe da Paz!",
   "semanas": "C15, A9",
   "sons": "{\"lugar\":[{\"k\":\"noite\",\"v\":0.34}],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Is_9.json"
+  "arquivo": "c_Is_9.json",
+  "pronta": false
  },
  {
   "ref": "Is 11",
@@ -1205,7 +1355,8 @@
   "fala": "O lobo vai morar com o cordeiro, e um menino vai guiar os dois. É o reino da paz!",
   "semanas": "C15",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Is_11.json"
+  "arquivo": "c_Is_11.json",
+  "pronta": false
  },
  {
   "ref": "Is 17",
@@ -1213,7 +1364,8 @@
   "fala": "Do alto da torre, o vigia olhava as nações. Deus é o Senhor de todas elas.",
   "semanas": "C15, A9",
   "sons": "{\"lugar\":[{\"k\":\"vento\",\"v\":0.36}],\"toques\":[]}",
-  "arquivo": "c_Is_17.json"
+  "arquivo": "c_Is_17.json",
+  "pronta": false
  },
  {
   "ref": "Is 25",
@@ -1221,7 +1373,8 @@
   "fala": "Deus vai preparar um grande banquete e enxugar as lágrimas de todos os rostos.",
   "semanas": "C16, A9",
   "sons": "{\"lugar\":[{\"k\":\"povo\",\"v\":0.24}],\"toques\":[{\"k\":\"festa\",\"v\":0.3,\"t\":1.3}]}",
-  "arquivo": "c_Is_25.json"
+  "arquivo": "c_Is_25.json",
+  "pronta": false
  },
  {
   "ref": "Is 26",
@@ -1229,7 +1382,8 @@
   "fala": "Tu guardas em perfeita paz quem confia em ti, porque o Senhor é a rocha eterna.",
   "semanas": "A9",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Is_26.json"
+  "arquivo": "c_Is_26.json",
+  "pronta": false
  },
  {
   "ref": "Is 35",
@@ -1237,7 +1391,8 @@
   "fala": "O deserto vai florescer, e quem não podia andar vai saltar como um cervo!",
   "semanas": "C16, A10",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Is_35.json"
+  "arquivo": "c_Is_35.json",
+  "pronta": false
  },
  {
   "ref": "Is 40",
@@ -1245,7 +1400,8 @@
   "fala": "Quem espera no Senhor ganha novas forças e voa alto como a águia!",
   "semanas": "C16, A10",
   "sons": "{\"lugar\":[{\"k\":\"vento\",\"v\":0.36}],\"toques\":[]}",
-  "arquivo": "c_Is_40.json"
+  "arquivo": "c_Is_40.json",
+  "pronta": false
  },
  {
   "ref": "Is 43",
@@ -1253,7 +1409,8 @@
   "fala": "Não tenha medo: quando você passar pelas águas, eu estarei com você, diz o Senhor.",
   "semanas": "C16, A10",
   "sons": "{\"lugar\":[{\"k\":\"ondas\",\"v\":0.5},{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Is_43.json"
+  "arquivo": "c_Is_43.json",
+  "pronta": false
  },
  {
   "ref": "Is 49",
@@ -1261,7 +1418,8 @@
   "fala": "Uma mãe pode esquecer o filho? Mesmo que esquecesse, eu nunca vou esquecer de você.",
   "semanas": "C16",
   "sons": "{\"lugar\":[{\"k\":\"noite\",\"v\":0.34}],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Is_49.json"
+  "arquivo": "c_Is_49.json",
+  "pronta": false
  },
  {
   "ref": "Is 53",
@@ -1269,7 +1427,8 @@
   "fala": "Ele levou sobre si as nossas dores, e pelas suas feridas fomos curados.",
   "semanas": "C16, A10",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Is_53.json"
+  "arquivo": "c_Is_53.json",
+  "pronta": false
  },
  {
   "ref": "Is 55",
@@ -1277,7 +1436,8 @@
   "fala": "Quem tem sede, venha para as águas! É de graça, não precisa de dinheiro.",
   "semanas": "C16, A10",
   "sons": "{\"lugar\":[{\"k\":\"ondas\",\"v\":0.5},{\"k\":\"passaros\",\"v\":0.26},{\"k\":\"povo\",\"v\":0.24}],\"toques\":[]}",
-  "arquivo": "c_Is_55.json"
+  "arquivo": "c_Is_55.json",
+  "pronta": false
  },
  {
   "ref": "Is 58",
@@ -1285,7 +1445,8 @@
   "fala": "O jejum que Deus quer é repartir o pão e cuidar de quem sofre.",
   "semanas": "C16",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Is_58.json"
+  "arquivo": "c_Is_58.json",
+  "pronta": false
  },
  {
   "ref": "Is 64",
@@ -1293,7 +1454,8 @@
   "fala": "Nós somos o barro, e tu és o oleiro. Todos somos obra das tuas mãos.",
   "semanas": "C16, A10",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Is_64.json"
+  "arquivo": "c_Is_64.json",
+  "pronta": false
  },
  {
   "ref": "Jr 1",
@@ -1301,7 +1463,8 @@
   "fala": "Não diga que é só uma criança! Antes de você nascer eu já o conhecia, disse Deus a Jeremias.",
   "semanas": "C17, A10",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Jr_1.json"
+  "arquivo": "c_Jr_1.json",
+  "pronta": false
  },
  {
   "ref": "Jr 7",
@@ -1309,7 +1472,8 @@
   "fala": "Na porta do templo, Jeremias avisou: não basta entrar aqui, é preciso mudar de vida.",
   "semanas": "A10",
   "sons": "{\"lugar\":[{\"k\":\"povo\",\"v\":0.24}],\"toques\":[]}",
-  "arquivo": "c_Jr_7.json"
+  "arquivo": "c_Jr_7.json",
+  "pronta": false
  },
  {
   "ref": "Jr 9",
@@ -1317,7 +1481,8 @@
   "fala": "Quem quiser ter orgulho de alguma coisa, que seja de conhecer a Deus.",
   "semanas": "C17, A10",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Jr_9.json"
+  "arquivo": "c_Jr_9.json",
+  "pronta": false
  },
  {
   "ref": "Jr 18",
@@ -1325,7 +1490,8 @@
   "fala": "O vaso se quebrou nas mãos do oleiro, e ele fez outro novo. Assim Deus faz conosco!",
   "semanas": "C17, A11",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Jr_18.json"
+  "arquivo": "c_Jr_18.json",
+  "pronta": false
  },
  {
   "ref": "Jr 24",
@@ -1333,7 +1499,8 @@
   "fala": "Dois cestos de figos, uns bons e outros ruins. Deus prometeu um coração novo para o povo.",
   "semanas": "C17",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Jr_24.json"
+  "arquivo": "c_Jr_24.json",
+  "pronta": false
  },
  {
   "ref": "Jr 29",
@@ -1341,7 +1508,8 @@
   "fala": "Aos que estavam longe de casa, Deus escreveu: tenho planos de paz, de futuro e de esperança.",
   "semanas": "C17, A11",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Jr_29.json"
+  "arquivo": "c_Jr_29.json",
+  "pronta": false
  },
  {
   "ref": "Jr 31",
@@ -1349,7 +1517,8 @@
   "fala": "Com amor eterno eu amei vocês, diz Deus. Vou escrever a minha lei no coração de cada um.",
   "semanas": "A11",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"harpa\",\"v\":0.3,\"t\":0.8},{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Jr_31.json"
+  "arquivo": "c_Jr_31.json",
+  "pronta": false
  },
  {
   "ref": "Jr 36",
@@ -1357,7 +1526,8 @@
   "fala": "O rei queimou o livro, mas Deus mandou escrever tudo de novo. A Palavra não se apaga!",
   "semanas": "C18, A11",
   "sons": "{\"lugar\":[{\"k\":\"fogo\",\"v\":0.5}],\"toques\":[]}",
-  "arquivo": "c_Jr_36.json"
+  "arquivo": "c_Jr_36.json",
+  "pronta": false
  },
  {
   "ref": "Jr 38",
@@ -1365,7 +1535,8 @@
   "fala": "Jeremias foi jogado na lama, e Ebede-Meleque teve coragem de puxá-lo para fora.",
   "semanas": "C18, A11",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Jr_38.json"
+  "arquivo": "c_Jr_38.json",
+  "pronta": false
  },
  {
   "ref": "Jr 43",
@@ -1373,7 +1544,8 @@
   "fala": "O povo perguntou a Deus, mas não quis ouvir a resposta e fugiu para o Egito.",
   "semanas": "C18",
   "sons": "{\"lugar\":[{\"k\":\"vento\",\"v\":0.36},{\"k\":\"povo\",\"v\":0.24}],\"toques\":[]}",
-  "arquivo": "c_Jr_43.json"
+  "arquivo": "c_Jr_43.json",
+  "pronta": false
  },
  {
   "ref": "Jr 46",
@@ -1381,7 +1553,8 @@
   "fala": "No meio de tantas guerras, Deus disse ao seu povo: não tenha medo, eu estou com você.",
   "semanas": "A11",
   "sons": "{\"lugar\":[{\"k\":\"riacho\",\"v\":0.2},{\"k\":\"noite\",\"v\":0.34}],\"toques\":[]}",
-  "arquivo": "c_Jr_46.json"
+  "arquivo": "c_Jr_46.json",
+  "pronta": false
  },
  {
   "ref": "Lm 1",
@@ -1389,7 +1562,8 @@
   "fala": "Jeremias chorou sobre Jerusalém destruída. Deus não despreza as nossas lágrimas.",
   "semanas": "C18",
   "sons": "{\"lugar\":[{\"k\":\"vento\",\"v\":0.36}],\"toques\":[]}",
-  "arquivo": "c_Lm_1.json"
+  "arquivo": "c_Lm_1.json",
+  "pronta": false
  },
  {
   "ref": "Lm 3",
@@ -1397,7 +1571,8 @@
   "fala": "O amor do Senhor não tem fim e se renova a cada manhã. Grande é a tua fidelidade!",
   "semanas": "C18, A14",
   "sons": "{\"lugar\":[{\"k\":\"vento\",\"v\":0.36}],\"toques\":[{\"k\":\"harpa\",\"v\":0.3,\"t\":0.8}]}",
-  "arquivo": "c_Lm_3.json"
+  "arquivo": "c_Lm_3.json",
+  "pronta": false
  },
  {
   "ref": "Ez 4",
@@ -1405,7 +1580,8 @@
   "fala": "Ezequiel desenhou Jerusalém num tijolo para avisar o que ia acontecer.",
   "semanas": "C18, A6",
   "sons": "{\"lugar\":[{\"k\":\"povo\",\"v\":0.24}],\"toques\":[]}",
-  "arquivo": "c_Ez_4.json"
+  "arquivo": "c_Ez_4.json",
+  "pronta": false
  },
  {
   "ref": "Ez 11",
@@ -1413,7 +1589,8 @@
   "fala": "A glória deixou o templo, mas Deus prometeu trocar o coração de pedra por um de carne.",
   "semanas": "C18, A7",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"coro\",\"v\":0.3,\"t\":0.7}]}",
-  "arquivo": "c_Ez_11.json"
+  "arquivo": "c_Ez_11.json",
+  "pronta": false
  },
  {
   "ref": "Ez 18",
@@ -1421,7 +1598,8 @@
   "fala": "Deus não quer a morte de ninguém. Voltem para mim e vivam, diz o Senhor!",
   "semanas": "C18, A7",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Ez_18.json"
+  "arquivo": "c_Ez_18.json",
+  "pronta": false
  },
  {
   "ref": "Ez 27",
@@ -1429,7 +1607,8 @@
   "fala": "Tiro era linda como um navio de luxo, mas o orgulho a levou para o fundo.",
   "semanas": "C19, A7",
   "sons": "{\"lugar\":[{\"k\":\"ondas\",\"v\":0.5}],\"toques\":[]}",
-  "arquivo": "c_Ez_27.json"
+  "arquivo": "c_Ez_27.json",
+  "pronta": false
  },
  {
   "ref": "Ez 34",
@@ -1437,7 +1616,8 @@
   "fala": "Eu mesmo vou cuidar das minhas ovelhas, diz Deus: buscar a perdida e curar a ferida.",
   "semanas": "C19, A7",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Ez_34.json"
+  "arquivo": "c_Ez_34.json",
+  "pronta": false
  },
  {
   "ref": "Ez 37",
@@ -1445,7 +1625,8 @@
   "fala": "No vale de ossos secos, Deus soprou, e eles viveram! Para Ele não há causa perdida.",
   "semanas": "C19, A7",
   "sons": "{\"lugar\":[{\"k\":\"vento\",\"v\":0.36}],\"toques\":[]}",
-  "arquivo": "c_Ez_37.json"
+  "arquivo": "c_Ez_37.json",
+  "pronta": false
  },
  {
   "ref": "Ez 43",
@@ -1453,7 +1634,8 @@
   "fala": "Um anjo mediu o novo templo, e a glória do Senhor voltou para lá.",
   "semanas": "A7",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"coro\",\"v\":0.3,\"t\":0.7}]}",
-  "arquivo": "c_Ez_43.json"
+  "arquivo": "c_Ez_43.json",
+  "pronta": false
  },
  {
   "ref": "Ez 47",
@@ -1461,7 +1643,8 @@
   "fala": "Do templo saía um rio, e tudo por onde ele passava voltava a viver.",
   "semanas": "C19, A7",
   "sons": "{\"lugar\":[{\"k\":\"ondas\",\"v\":0.5},{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Ez_47.json"
+  "arquivo": "c_Ez_47.json",
+  "pronta": false
  },
  {
   "ref": "Dn 3",
@@ -1469,7 +1652,8 @@
   "fala": "Três amigos não se curvaram, e na fornalha havia um quarto homem andando com eles!",
   "semanas": "C19, A4",
   "sons": "{\"lugar\":[{\"k\":\"fogo\",\"v\":0.5}],\"toques\":[{\"k\":\"festa\",\"v\":0.3,\"t\":1.3}]}",
-  "arquivo": "c_Dn_3.json"
+  "arquivo": "c_Dn_3.json",
+  "pronta": false
  },
  {
   "ref": "Dn 6",
@@ -1477,7 +1661,8 @@
   "fala": "Daniel continuou orando mesmo proibido, e Deus fechou a boca dos leões!",
   "semanas": "C19, A4",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Dn_6.json"
+  "arquivo": "c_Dn_6.json",
+  "pronta": false
  },
  {
   "ref": "Dn 9",
@@ -1485,7 +1670,8 @@
   "fala": "Daniel orou pelo seu povo, e o anjo Gabriel disse: você é muito amado!",
   "semanas": "C19, A4",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Dn_9.json"
+  "arquivo": "c_Dn_9.json",
+  "pronta": false
  },
  {
   "ref": "Os 2",
@@ -1493,7 +1679,8 @@
   "fala": "Oseias amou e perdoou a esposa que o abandonou. É assim que Deus ama o seu povo.",
   "semanas": "C15, A17",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Os_2.json"
+  "arquivo": "c_Os_2.json",
+  "pronta": false
  },
  {
   "ref": "Os 6",
@@ -1501,7 +1688,8 @@
   "fala": "Venham, vamos voltar para o Senhor! Ele virá como a chuva que rega a terra.",
   "semanas": "A17",
   "sons": "{\"lugar\":[{\"k\":\"chuva\",\"v\":0.42},{\"k\":\"povo\",\"v\":0.24}],\"toques\":[]}",
-  "arquivo": "c_Os_6.json"
+  "arquivo": "c_Os_6.json",
+  "pronta": false
  },
  {
   "ref": "Os 11",
@@ -1509,7 +1697,8 @@
   "fala": "Eu ensinei o meu povo a andar, segurando pela mão, com laços de amor, diz Deus.",
   "semanas": "C15, A18",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Os_11.json"
+  "arquivo": "c_Os_11.json",
+  "pronta": false
  },
  {
   "ref": "Am 5",
@@ -1517,7 +1706,8 @@
   "fala": "Busquem a Deus e vivam! Que a justiça corra como um rio que nunca seca.",
   "semanas": "C15, A1",
   "sons": "{\"lugar\":[{\"k\":\"ondas\",\"v\":0.5},{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Am_5.json"
+  "arquivo": "c_Am_5.json",
+  "pronta": false
  },
  {
   "ref": "Jn 1",
@@ -1525,7 +1715,8 @@
   "fala": "Jonas fugiu de Deus num navio, veio a tempestade, e ele foi parar no mar.",
   "semanas": "C14, A13",
   "sons": "{\"lugar\":[{\"k\":\"chuva\",\"v\":0.42},{\"k\":\"mar\",\"v\":0.42}],\"toques\":[{\"k\":\"trovao\",\"v\":0.6,\"f\":0.245},{\"k\":\"trovao\",\"v\":0.42,\"f\":0.625}]}",
-  "arquivo": "c_Jn_1.json"
+  "arquivo": "c_Jn_1.json",
+  "pronta": false
  },
  {
   "ref": "Jn 2",
@@ -1533,7 +1724,8 @@
   "fala": "Dentro do grande peixe, Jonas orou, e Deus o ouviu lá do fundo do mar.",
   "semanas": "C14, A13",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Jn_2.json"
+  "arquivo": "c_Jn_2.json",
+  "pronta": false
  },
  {
   "ref": "Mq 5",
@@ -1541,7 +1733,8 @@
   "fala": "De Belém, tão pequenina, sairia o Rei que governa para sempre.",
   "semanas": "C17",
   "sons": "{\"lugar\":[{\"k\":\"noite\",\"v\":0.34},{\"k\":\"povo\",\"v\":0.24}],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Mq_5.json"
+  "arquivo": "c_Mq_5.json",
+  "pronta": false
  },
  {
   "ref": "Mq 6",
@@ -1549,7 +1742,8 @@
   "fala": "O que Deus pede? Pratique a justiça, ame a misericórdia e ande humildemente com Ele.",
   "semanas": "C17, A16",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Mq_6.json"
+  "arquivo": "c_Mq_6.json",
+  "pronta": false
  },
  {
   "ref": "Hc 3",
@@ -1557,7 +1751,8 @@
   "fala": "Mesmo que a figueira não dê flor, eu vou me alegrar no Senhor.",
   "semanas": "C17, A9",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"harpa\",\"v\":0.3,\"t\":0.8}]}",
-  "arquivo": "c_Hc_3.json"
+  "arquivo": "c_Hc_3.json",
+  "pronta": false
  },
  {
   "ref": "Sf 3",
@@ -1565,7 +1760,8 @@
   "fala": "O Senhor está no meio de vocês e canta de alegria por sua causa!",
   "semanas": "C17, A25",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26},{\"k\":\"povo\",\"v\":0.24}],\"toques\":[{\"k\":\"festa\",\"v\":0.3,\"t\":1.3},{\"k\":\"harpa\",\"v\":0.3,\"t\":0.8}]}",
-  "arquivo": "c_Sf_3.json"
+  "arquivo": "c_Sf_3.json",
+  "pronta": false
  },
  {
   "ref": "Ag 2",
@@ -1573,7 +1769,8 @@
   "fala": "Coragem! A glória desta nova casa será maior do que a da primeira.",
   "semanas": "C20",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"coro\",\"v\":0.3,\"t\":0.7}]}",
-  "arquivo": "c_Ag_2.json"
+  "arquivo": "c_Ag_2.json",
+  "pronta": false
  },
  {
   "ref": "Zc 3",
@@ -1581,7 +1778,8 @@
   "fala": "Deus tirou as roupas sujas do sacerdote Josué e o vestiu de novo: pecado perdoado!",
   "semanas": "A26",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Zc_3.json"
+  "arquivo": "c_Zc_3.json",
+  "pronta": false
  },
  {
   "ref": "Zc 4",
@@ -1589,7 +1787,8 @@
   "fala": "Não por força nem por violência, mas pelo meu Espírito, diz o Senhor.",
   "semanas": "C20, A26",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Zc_4.json"
+  "arquivo": "c_Zc_4.json",
+  "pronta": false
  },
  {
   "ref": "Zc 9",
@@ -1597,7 +1796,8 @@
   "fala": "Alegre-se! O seu Rei vem até você, humilde, montado num jumentinho.",
   "semanas": "A26",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Zc_9.json"
+  "arquivo": "c_Zc_9.json",
+  "pronta": false
  },
  {
   "ref": "Mt 2",
@@ -1605,7 +1805,8 @@
   "fala": "Guiados por uma estrela, os magos vieram de longe para adorar o menino Jesus.",
   "semanas": "C20",
   "sons": "{\"lugar\":[{\"k\":\"noite\",\"v\":0.34}],\"toques\":[{\"k\":\"camelo\",\"v\":0.22,\"t\":1.6},{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Mt_2.json"
+  "arquivo": "c_Mt_2.json",
+  "pronta": false
  },
  {
   "ref": "Mt 5",
@@ -1613,7 +1814,8 @@
   "fala": "No monte, Jesus ensinou: felizes os humildes, felizes os que constroem a paz.",
   "semanas": "C21, A15",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26},{\"k\":\"povo\",\"v\":0.24}],\"toques\":[]}",
-  "arquivo": "c_Mt_5.json"
+  "arquivo": "c_Mt_5.json",
+  "pronta": false
  },
  {
   "ref": "Mt 14",
@@ -1621,7 +1823,8 @@
   "fala": "Pedro andou sobre as águas olhando para Jesus. Quando teve medo, Jesus o segurou.",
   "semanas": "C21, A16",
   "sons": "{\"lugar\":[{\"k\":\"ondas\",\"v\":0.5},{\"k\":\"vento\",\"v\":0.36}],\"toques\":[]}",
-  "arquivo": "c_Mt_14.json"
+  "arquivo": "c_Mt_14.json",
+  "pronta": false
  },
  {
   "ref": "Mt 19",
@@ -1629,7 +1832,8 @@
   "fala": "Deixem vir a mim as crianças, porque o Reino dos céus é delas.",
   "semanas": "C21, A16",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"festa\",\"v\":0.3,\"t\":1.3},{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Mt_19.json"
+  "arquivo": "c_Mt_19.json",
+  "pronta": false
  },
  {
   "ref": "Mt 21",
@@ -1637,7 +1841,8 @@
   "fala": "Hosana! Jesus entrou em Jerusalém montado num jumentinho, e o povo cantou.",
   "semanas": "C21, A16",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26},{\"k\":\"povo\",\"v\":0.24}],\"toques\":[{\"k\":\"festa\",\"v\":0.3,\"t\":1.3}]}",
-  "arquivo": "c_Mt_21.json"
+  "arquivo": "c_Mt_21.json",
+  "pronta": false
  },
  {
   "ref": "Mt 26",
@@ -1645,7 +1850,8 @@
   "fala": "Na última ceia, Jesus partiu o pão: isto é o meu corpo, dado por vocês.",
   "semanas": "C21, A16",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Mt_26.json"
+  "arquivo": "c_Mt_26.json",
+  "pronta": false
  },
  {
   "ref": "Mt 27",
@@ -1653,7 +1859,8 @@
   "fala": "Na cruz, Jesus entregou a vida por amor, e o véu do templo se rasgou.",
   "semanas": "C21, A16",
   "sons": "{\"lugar\":[{\"k\":\"vento\",\"v\":0.36}],\"toques\":[]}",
-  "arquivo": "c_Mt_27.json"
+  "arquivo": "c_Mt_27.json",
+  "pronta": false
  },
  {
   "ref": "Mc 2",
@@ -1661,7 +1868,8 @@
   "fala": "Quatro amigos abriram o telhado para levar o paralítico até Jesus. Isso é amizade!",
   "semanas": "C21, A15",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Mc_2.json"
+  "arquivo": "c_Mc_2.json",
+  "pronta": false
  },
  {
   "ref": "Mc 4",
@@ -1669,7 +1877,8 @@
   "fala": "Silêncio! Acalme-se! E até o vento e o mar obedeceram a Jesus.",
   "semanas": "A15",
   "sons": "{\"lugar\":[{\"k\":\"chuva\",\"v\":0.42},{\"k\":\"mar\",\"v\":0.42}],\"toques\":[{\"k\":\"trovao\",\"v\":0.6,\"f\":0.245},{\"k\":\"trovao\",\"v\":0.42,\"f\":0.625}]}",
-  "arquivo": "c_Mc_4.json"
+  "arquivo": "c_Mc_4.json",
+  "pronta": false
  },
  {
   "ref": "Mc 10",
@@ -1677,7 +1886,8 @@
   "fala": "Jesus, tem compaixão de mim! gritou Bartimeu. E o cego voltou a ver.",
   "semanas": "C21, A15",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Mc_10.json"
+  "arquivo": "c_Mc_10.json",
+  "pronta": false
  },
  {
   "ref": "Mc 16",
@@ -1685,7 +1895,8 @@
   "fala": "A pedra foi tirada! O anjo disse às mulheres: Ele não está aqui, ressuscitou!",
   "semanas": "C21, A15",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Mc_16.json"
+  "arquivo": "c_Mc_16.json",
+  "pronta": false
  },
  {
   "ref": "Lc 1",
@@ -1693,7 +1904,8 @@
   "fala": "O anjo Gabriel anunciou a Maria: você vai ser a mãe do Filho do Altíssimo.",
   "semanas": "A14",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Lc_1.json"
+  "arquivo": "c_Lc_1.json",
+  "pronta": false
  },
  {
   "ref": "Lc 2",
@@ -1701,7 +1913,8 @@
   "fala": "Numa manjedoura em Belém nasceu Jesus, e os anjos deram a notícia aos pastores.",
   "semanas": "A14",
   "sons": "{\"lugar\":[{\"k\":\"noite\",\"v\":0.34},{\"k\":\"povo\",\"v\":0.24}],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Lc_2.json"
+  "arquivo": "c_Lc_2.json",
+  "pronta": false
  },
  {
   "ref": "Lc 10",
@@ -1709,7 +1922,8 @@
   "fala": "Outros passaram longe, mas o samaritano parou e cuidou do ferido. Vá e faça o mesmo!",
   "semanas": "C22, A15",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Lc_10.json"
+  "arquivo": "c_Lc_10.json",
+  "pronta": false
  },
  {
   "ref": "Lc 15",
@@ -1717,7 +1931,8 @@
   "fala": "O filho voltou arrependido, e o pai correu para abraçá-lo. Que festa!",
   "semanas": "C22, A15",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Lc_15.json"
+  "arquivo": "c_Lc_15.json",
+  "pronta": false
  },
  {
   "ref": "Lc 19",
@@ -1725,7 +1940,8 @@
   "fala": "Zaqueu, desça depressa! Hoje eu vou ficar na sua casa.",
   "semanas": "C22, A15",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Lc_19.json"
+  "arquivo": "c_Lc_19.json",
+  "pronta": false
  },
  {
   "ref": "Jo 3",
@@ -1733,7 +1949,8 @@
   "fala": "Deus amou tanto o mundo que deu o seu Filho, para nos dar a vida eterna.",
   "semanas": "C22, A12",
   "sons": "{\"lugar\":[{\"k\":\"noite\",\"v\":0.34}],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Jo_3.json"
+  "arquivo": "c_Jo_3.json",
+  "pronta": false
  },
  {
   "ref": "Jo 10",
@@ -1741,7 +1958,8 @@
   "fala": "Eu sou o bom pastor: conheço as minhas ovelhas e dou a vida por elas.",
   "semanas": "C22, A12",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_Jo_10.json"
+  "arquivo": "c_Jo_10.json",
+  "pronta": false
  },
  {
   "ref": "Jo 13",
@@ -1749,7 +1967,8 @@
   "fala": "O Mestre se ajoelhou e lavou os pés dos discípulos: façam o mesmo uns pelos outros.",
   "semanas": "C22, A12",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Jo_13.json"
+  "arquivo": "c_Jo_13.json",
+  "pronta": false
  },
  {
   "ref": "Jo 19",
@@ -1757,7 +1976,8 @@
   "fala": "Está consumado! Na cruz, Jesus completou a obra do amor de Deus.",
   "semanas": "C22, A12",
   "sons": "{\"lugar\":[{\"k\":\"vento\",\"v\":0.36}],\"toques\":[]}",
-  "arquivo": "c_Jo_19.json"
+  "arquivo": "c_Jo_19.json",
+  "pronta": false
  },
  {
   "ref": "Jo 20",
@@ -1765,7 +1985,8 @@
   "fala": "Maria! disse Jesus. E ela reconheceu a voz. Ele está vivo!",
   "semanas": "C22, A13",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Jo_20.json"
+  "arquivo": "c_Jo_20.json",
+  "pronta": false
  },
  {
   "ref": "At 2",
@@ -1773,7 +1994,8 @@
   "fala": "Um vento forte, línguas de fogo, e todos ficaram cheios do Espírito Santo!",
   "semanas": "C22, A1",
   "sons": "{\"lugar\":[{\"k\":\"fogo\",\"v\":0.5},{\"k\":\"vento\",\"v\":0.36}],\"toques\":[]}",
-  "arquivo": "c_At_2.json"
+  "arquivo": "c_At_2.json",
+  "pronta": false
  },
  {
   "ref": "At 7",
@@ -1781,7 +2003,8 @@
   "fala": "Estêvão viu o céu aberto e, como Jesus, perdoou quem lhe fazia mal.",
   "semanas": "C23",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_At_7.json"
+  "arquivo": "c_At_7.json",
+  "pronta": false
  },
  {
   "ref": "At 9",
@@ -1789,7 +2012,8 @@
   "fala": "Uma luz do céu derrubou Saulo: por que você me persegue? E o perseguidor virou apóstolo.",
   "semanas": "C23, A1",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_At_9.json"
+  "arquivo": "c_At_9.json",
+  "pronta": false
  },
  {
   "ref": "At 16",
@@ -1797,7 +2021,8 @@
   "fala": "À meia-noite, presos, Paulo e Silas cantavam, e Deus abriu as portas da prisão!",
   "semanas": "C23, A1",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"trovao\",\"v\":0.5,\"t\":0.9},{\"k\":\"harpa\",\"v\":0.3,\"t\":0.8}]}",
-  "arquivo": "c_At_16.json"
+  "arquivo": "c_At_16.json",
+  "pronta": false
  },
  {
   "ref": "At 17",
@@ -1805,7 +2030,8 @@
   "fala": "Em Atenas, Paulo falou do Deus que eles não conheciam e que está perto de cada um.",
   "semanas": "A1",
   "sons": "{\"lugar\":[{\"k\":\"povo\",\"v\":0.24}],\"toques\":[]}",
-  "arquivo": "c_At_17.json"
+  "arquivo": "c_At_17.json",
+  "pronta": false
  },
  {
   "ref": "At 20",
@@ -1813,7 +2039,8 @@
   "fala": "Paulo se despediu dos amigos com oração, abraços e muitas lágrimas.",
   "semanas": "C23",
   "sons": "{\"lugar\":[{\"k\":\"mar\",\"v\":0.42}],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_At_20.json"
+  "arquivo": "c_At_20.json",
+  "pronta": false
  },
  {
   "ref": "At 27",
@@ -1821,7 +2048,8 @@
   "fala": "O navio se partiu na tempestade, mas todos chegaram vivos à praia, como Deus prometeu.",
   "semanas": "C23, A2",
   "sons": "{\"lugar\":[{\"k\":\"chuva\",\"v\":0.42},{\"k\":\"mar\",\"v\":0.42}],\"toques\":[{\"k\":\"trovao\",\"v\":0.6,\"f\":0.245},{\"k\":\"trovao\",\"v\":0.42,\"f\":0.625}]}",
-  "arquivo": "c_At_27.json"
+  "arquivo": "c_At_27.json",
+  "pronta": false
  },
  {
   "ref": "Rm 1",
@@ -1829,7 +2057,8 @@
   "fala": "Eu não me envergonho do evangelho, escreveu Paulo: é o poder de Deus que salva quem crê.",
   "semanas": "A23",
   "sons": "{\"lugar\":[{\"k\":\"povo\",\"v\":0.24}],\"toques\":[]}",
-  "arquivo": "c_Rm_1.json"
+  "arquivo": "c_Rm_1.json",
+  "pronta": false
  },
  {
   "ref": "Rm 8",
@@ -1837,7 +2066,8 @@
   "fala": "Nada, nada mesmo, pode nos separar do amor de Deus que está em Cristo Jesus!",
   "semanas": "C24, A23",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"festa\",\"v\":0.3,\"t\":1.3},{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Rm_8.json"
+  "arquivo": "c_Rm_8.json",
+  "pronta": false
  },
  {
   "ref": "Rm 12",
@@ -1845,7 +2075,8 @@
   "fala": "Ofereçam a vida inteira a Deus e sirvam uns aos outros com amor sincero.",
   "semanas": "C24, A24",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Rm_12.json"
+  "arquivo": "c_Rm_12.json",
+  "pronta": false
  },
  {
   "ref": "1Co 1",
@@ -1853,7 +2084,8 @@
   "fala": "A mensagem da cruz parece loucura para muitos, mas para nós é o poder de Deus.",
   "semanas": "C23",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_1Co_1.json"
+  "arquivo": "c_1Co_1.json",
+  "pronta": false
  },
  {
   "ref": "1Co 9",
@@ -1861,7 +2093,8 @@
   "fala": "Corram como atletas que querem o prêmio. A nossa coroa nunca vai murchar!",
   "semanas": "A2",
   "sons": "{\"lugar\":[{\"k\":\"povo\",\"v\":0.24}],\"toques\":[]}",
-  "arquivo": "c_1Co_9.json"
+  "arquivo": "c_1Co_9.json",
+  "pronta": false
  },
  {
   "ref": "1Co 12",
@@ -1869,7 +2102,8 @@
   "fala": "Somos um só corpo com muitas partes, e cada um é importante.",
   "semanas": "C24",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_1Co_12.json"
+  "arquivo": "c_1Co_12.json",
+  "pronta": false
  },
  {
   "ref": "1Co 13",
@@ -1877,7 +2111,8 @@
   "fala": "O amor é paciente, o amor é bondoso. Sem amor, nada disso vale.",
   "semanas": "C24, A2",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_1Co_13.json"
+  "arquivo": "c_1Co_13.json",
+  "pronta": false
  },
  {
   "ref": "1Co 15",
@@ -1885,7 +2120,8 @@
   "fala": "Onde está, ó morte, a sua vitória? Cristo ressuscitou, e nós também vamos ressuscitar!",
   "semanas": "C24, A2",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"trombeta\",\"v\":0.36,\"t\":0.9}]}",
-  "arquivo": "c_1Co_15.json"
+  "arquivo": "c_1Co_15.json",
+  "pronta": false
  },
  {
   "ref": "2Co 4",
@@ -1893,7 +2129,8 @@
   "fala": "Temos um tesouro em vasos de barro: a força é de Deus, não nossa.",
   "semanas": "C24, A2",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_2Co_4.json"
+  "arquivo": "c_2Co_4.json",
+  "pronta": false
  },
  {
   "ref": "2Co 12",
@@ -1901,7 +2138,8 @@
   "fala": "A minha graça é suficiente para você, disse o Senhor. O meu poder aparece na fraqueza.",
   "semanas": "C24, A2",
   "sons": "{\"lugar\":[{\"k\":\"noite\",\"v\":0.34}],\"toques\":[]}",
-  "arquivo": "c_2Co_12.json"
+  "arquivo": "c_2Co_12.json",
+  "pronta": false
  },
  {
   "ref": "Gl 5",
@@ -1909,7 +2147,8 @@
   "fala": "O fruto do Espírito é amor, alegria, paz, paciência e bondade.",
   "semanas": "C23, A7",
   "sons": "{\"lugar\":[{\"k\":\"riacho\",\"v\":0.2},{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[{\"k\":\"festa\",\"v\":0.3,\"t\":1.3}]}",
-  "arquivo": "c_Gl_5.json"
+  "arquivo": "c_Gl_5.json",
+  "pronta": false
  },
  {
   "ref": "Ef 2",
@@ -1917,7 +2156,8 @@
   "fala": "Vocês são salvos pela graça, por meio da fé. É presente de Deus!",
   "semanas": "C24, A5",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Ef_2.json"
+  "arquivo": "c_Ef_2.json",
+  "pronta": false
  },
  {
   "ref": "Ef 6",
@@ -1925,7 +2165,8 @@
   "fala": "Vistam a armadura de Deus: o escudo da fé, o capacete da salvação e a espada do Espírito.",
   "semanas": "C24, A5",
   "sons": "{\"lugar\":[{\"k\":\"vento\",\"v\":0.36}],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Ef_6.json"
+  "arquivo": "c_Ef_6.json",
+  "pronta": false
  },
  {
   "ref": "Fp 4",
@@ -1933,7 +2174,8 @@
   "fala": "Preso, Paulo escreveu: alegrem-se sempre no Senhor! Tudo posso naquele que me dá forças.",
   "semanas": "C25, A7",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Fp_4.json"
+  "arquivo": "c_Fp_4.json",
+  "pronta": false
  },
  {
   "ref": "Cl 3",
@@ -1941,7 +2183,8 @@
   "fala": "Vistam-se de bondade, de perdão e, acima de tudo, de amor.",
   "semanas": "A2",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Cl_3.json"
+  "arquivo": "c_Cl_3.json",
+  "pronta": false
  },
  {
   "ref": "1Ts 5",
@@ -1949,7 +2192,8 @@
   "fala": "Jesus vai voltar! Fiquem sempre alegres, orem sem parar e agradeçam por tudo.",
   "semanas": "C23, A25",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"trombeta\",\"v\":0.36,\"t\":0.9},{\"k\":\"coro\",\"v\":0.3,\"t\":0.7}]}",
-  "arquivo": "c_1Ts_5.json"
+  "arquivo": "c_1Ts_5.json",
+  "pronta": false
  },
  {
   "ref": "1Tm 4",
@@ -1957,7 +2201,8 @@
   "fala": "Ninguém despreze você por ser jovem. Seja exemplo no amor e na fé!",
   "semanas": "A26",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_1Tm_4.json"
+  "arquivo": "c_1Tm_4.json",
+  "pronta": false
  },
  {
   "ref": "1Tm 6",
@@ -1965,7 +2210,8 @@
   "fala": "O amor ao dinheiro é raiz de muitos males. Lute o bom combate da fé!",
   "semanas": "C25, A26",
   "sons": "{\"lugar\":[{\"k\":\"povo\",\"v\":0.24}],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_1Tm_6.json"
+  "arquivo": "c_1Tm_6.json",
+  "pronta": false
  },
  {
   "ref": "2Tm 1",
@@ -1973,7 +2219,8 @@
   "fala": "A fé de Timóteo começou em casa, com a avó Loide e a mãe Eunice.",
   "semanas": "A26",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_2Tm_1.json"
+  "arquivo": "c_2Tm_1.json",
+  "pronta": false
  },
  {
   "ref": "2Tm 4",
@@ -1981,7 +2228,8 @@
   "fala": "Combati o bom combate, terminei a corrida, guardei a fé.",
   "semanas": "C25, A26",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_2Tm_4.json"
+  "arquivo": "c_2Tm_4.json",
+  "pronta": false
  },
  {
   "ref": "Tt 2",
@@ -1989,7 +2237,8 @@
   "fala": "A graça de Deus apareceu para todos e nos ensina a viver fazendo o bem.",
   "semanas": "A26",
   "sons": "{\"lugar\":[{\"k\":\"mar\",\"v\":0.42}],\"toques\":[]}",
-  "arquivo": "c_Tt_2.json"
+  "arquivo": "c_Tt_2.json",
+  "pronta": false
  },
  {
   "ref": "Fm 1",
@@ -1997,7 +2246,8 @@
   "fala": "Onésimo fugiu como escravo e voltou como irmão querido. O evangelho muda tudo!",
   "semanas": "C25",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_Fm_1.json"
+  "arquivo": "c_Fm_1.json",
+  "pronta": false
  },
  {
   "ref": "Hb 4",
@@ -2005,7 +2255,8 @@
   "fala": "Jesus entende as nossas fraquezas. Podemos chegar perto de Deus com confiança!",
   "semanas": "C25, A9",
   "sons": "{\"lugar\":[{\"k\":\"povo\",\"v\":0.24}],\"toques\":[]}",
-  "arquivo": "c_Hb_4.json"
+  "arquivo": "c_Hb_4.json",
+  "pronta": false
  },
  {
   "ref": "Hb 11",
@@ -2013,7 +2264,8 @@
   "fala": "Pela fé, Noé construiu, Abraão partiu e Moisés atravessou o mar.",
   "semanas": "C25, A9",
   "sons": "{\"lugar\":[{\"k\":\"noite\",\"v\":0.34}],\"toques\":[{\"k\":\"brilho\",\"v\":0.36,\"t\":1.05}]}",
-  "arquivo": "c_Hb_11.json"
+  "arquivo": "c_Hb_11.json",
+  "pronta": false
  },
  {
   "ref": "Hb 12",
@@ -2021,7 +2273,8 @@
   "fala": "Vamos correr sem desistir, olhando firme para Jesus!",
   "semanas": "C25, A9",
   "sons": "{\"lugar\":[{\"k\":\"povo\",\"v\":0.24}],\"toques\":[]}",
-  "arquivo": "c_Hb_12.json"
+  "arquivo": "c_Hb_12.json",
+  "pronta": false
  },
  {
   "ref": "Tg 3",
@@ -2029,7 +2282,8 @@
   "fala": "A língua é pequena como uma faísca, mas pode incendiar uma floresta inteira.",
   "semanas": "A25",
   "sons": "{\"lugar\":[{\"k\":\"fogo\",\"v\":0.5}],\"toques\":[]}",
-  "arquivo": "c_Tg_3.json"
+  "arquivo": "c_Tg_3.json",
+  "pronta": false
  },
  {
   "ref": "1Pe 2",
@@ -2037,7 +2291,8 @@
   "fala": "Vocês são pedras vivas na casa de Deus, povo escolhido por Ele.",
   "semanas": "A18",
   "sons": "{\"lugar\":[{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
-  "arquivo": "c_1Pe_2.json"
+  "arquivo": "c_1Pe_2.json",
+  "pronta": false
  },
  {
   "ref": "1Pe 5",
@@ -2045,7 +2300,8 @@
   "fala": "Entreguem a Deus toda a preocupação, porque Ele cuida de vocês, escreveu Pedro.",
   "semanas": "C25, A18",
   "sons": "{\"lugar\":[{\"k\":\"ondas\",\"v\":0.5}],\"toques\":[]}",
-  "arquivo": "c_1Pe_5.json"
+  "arquivo": "c_1Pe_5.json",
+  "pronta": false
  },
  {
   "ref": "1Jo 4",
@@ -2053,7 +2309,8 @@
   "fala": "Deus é amor. Nós amamos porque Ele nos amou primeiro.",
   "semanas": "C26, A13",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"festa\",\"v\":0.3,\"t\":1.3},{\"k\":\"sino\",\"v\":0.16,\"t\":1.5}]}",
-  "arquivo": "c_1Jo_4.json"
+  "arquivo": "c_1Jo_4.json",
+  "pronta": false
  },
  {
   "ref": "Ap 1",
@@ -2061,7 +2318,8 @@
   "fala": "Na ilha de Patmos, João viu Jesus glorioso, que lhe disse: não tenha medo!",
   "semanas": "C26, A1",
   "sons": "{\"lugar\":[{\"k\":\"ondas\",\"v\":0.5}],\"toques\":[{\"k\":\"coro\",\"v\":0.3,\"t\":0.7}]}",
-  "arquivo": "c_Ap_1.json"
+  "arquivo": "c_Ap_1.json",
+  "pronta": false
  },
  {
   "ref": "Ap 3",
@@ -2069,7 +2327,8 @@
   "fala": "Estou à porta e bato, diz Jesus. Se alguém abrir, eu entro e janto com ele.",
   "semanas": "C26",
   "sons": "{\"lugar\":[],\"toques\":[]}",
-  "arquivo": "c_Ap_3.json"
+  "arquivo": "c_Ap_3.json",
+  "pronta": false
  },
  {
   "ref": "Ap 5",
@@ -2077,7 +2336,8 @@
   "fala": "No céu, todos cantavam: digno é o Cordeiro, que abriu o livro dos sete selos!",
   "semanas": "C26, A1",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"coro\",\"v\":0.3,\"t\":0.7}]}",
-  "arquivo": "c_Ap_5.json"
+  "arquivo": "c_Ap_5.json",
+  "pronta": false
  },
  {
   "ref": "Ap 11",
@@ -2085,7 +2345,8 @@
   "fala": "O sétimo anjo tocou a trombeta: agora o mundo inteiro é do nosso Senhor!",
   "semanas": "C26",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"trombeta\",\"v\":0.36,\"t\":0.9},{\"k\":\"coro\",\"v\":0.3,\"t\":0.7}]}",
-  "arquivo": "c_Ap_11.json"
+  "arquivo": "c_Ap_11.json",
+  "pronta": false
  },
  {
   "ref": "Ap 12",
@@ -2093,7 +2354,8 @@
   "fala": "Miguel e os anjos venceram o dragão. O mal já perdeu!",
   "semanas": "C26, A1",
   "sons": "{\"lugar\":[{\"k\":\"fogo\",\"v\":0.5}],\"toques\":[{\"k\":\"trovao\",\"v\":0.6,\"f\":0.245},{\"k\":\"trovao\",\"v\":0.42,\"f\":0.625}]}",
-  "arquivo": "c_Ap_12.json"
+  "arquivo": "c_Ap_12.json",
+  "pronta": false
  },
  {
   "ref": "Ap 19",
@@ -2101,7 +2363,8 @@
   "fala": "Num cavalo branco vem o Fiel e Verdadeiro, o Rei dos reis!",
   "semanas": "C26",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"coro\",\"v\":0.3,\"t\":0.7}]}",
-  "arquivo": "c_Ap_19.json"
+  "arquivo": "c_Ap_19.json",
+  "pronta": false
  },
  {
   "ref": "Ap 21",
@@ -2109,6 +2372,7 @@
   "fala": "Eis que faço novas todas as coisas! Não haverá mais choro, nem dor, nem morte.",
   "semanas": "C26, A1",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"trombeta\",\"v\":0.36,\"t\":0.9},{\"k\":\"coro\",\"v\":0.3,\"t\":0.7}]}",
-  "arquivo": "c_Ap_21.json"
+  "arquivo": "c_Ap_21.json",
+  "pronta": false
  }
 ]
