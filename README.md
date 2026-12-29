@@ -55,6 +55,12 @@ No n8n, crie um fluxo em branco, abra o menu `⋯` e escolha **Import from file*
 
 O repositório é público. Por isso, telefone, e-mail, grupos, instâncias e credenciais foram trocados por marcadores, como `ID_DO_GRUPO_1@g.us` e `instancia_1`. Depois de importar, preencha com os seus e escolha as credenciais em cada nó.
 
+Só no fluxo do vídeo (`3-video-da-semana.json`), falta mais isto:
+
+1. No nó **⚙️ Ajustes**, troque `ID_DA_PASTA_NO_GOOGLE_DRIVE` pelo código da sua pasta do Drive.
+2. Crie uma tabela de dados no n8n com as colunas de texto `quando`, `plano`, `titulo`, `arquivo`, `link`, `cenas` e `cenas_que_faltaram`, e as de número `semana`, `duracao_s`, `tamanho_mb`, `minutos_para_fazer` e `memoria_mb`. Escolha essa tabela nos dois nós **📒**.
+3. O fluxo precisa do nó da comunidade `n8n-nodes-browserless` e de um serviço de voz compatível com o edge-tts.
+
 ## Créditos
 
 - **Pinturas:** geradas com o modelo FLUX.2 [klein] 4B, da Black Forest Labs (Apache 2.0).

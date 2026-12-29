@@ -165,3 +165,4 @@ u_vasos_luz:u:182|vasos_luz=three simple brown clay jars side by side with small
 u_idolos:u:183|idolos=three carved stone and wooden idol statues side by side, stiff, with big empty eyes
 u_ossos:u:184|ossos=a small pile of dry white bones on the ground, soft and gentle cartoon
 p_soldado:p:31|soldado.armadura=one brave ancient Roman soldier standing, bronze helmet with a short red crest, shining breastplate over a red tunic, a big round golden shield on one arm and one single short sword held pointing down in the other hand, kind confident smile
+p_paulo_ora:p:33|paulo.ora={paulo}, kneeling on both knees with his hands pressed together in prayer, eyes closed, peaceful face looking up, just one adult man

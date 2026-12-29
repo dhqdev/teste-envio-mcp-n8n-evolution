@@ -43,5 +43,10 @@
   "pula": [
    "soldado.armadura"
   ]
+ },
+ "s_paulo": {
+  "pula": [
+   "paulo.ora"
+  ]
  }
 }
