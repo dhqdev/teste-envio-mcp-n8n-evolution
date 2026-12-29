@@ -94,7 +94,7 @@ candelabro|noite|a big golden lampstand with seven burning lamps between two oli
 monte_galileia|dia|a grassy hillside with wild flowers overlooking the blue lake of Galilee, small boats, sunny sky
 mercado|dia|an ancient market street with stalls of fruits, spices, fabrics and clay jars, colorful awnings
 entrada_jerusalem|dia|a road going up to the gate of ancient Jerusalem, palm trees on both sides, palm branches and colorful cloaks on the ground, sunny sky
-cenaculo|interior|an upper room at night with a long low wooden table with bread, a cup and small oil lamps, arched windows with stars
+cenaculo|interior|a simple ancient stone upper room at night with a long low wooden table holding loaves of flat round bread, one ancient silver goblet of red wine and small clay oil lamps, plain open arched stone windows with stars
 telhado|interior|inside a simple stone house with a big square hole opened in the straw roof, strong sun beam coming down, dust in the light
 tumulo|dourado|a garden tomb in the rock with the big round stone rolled away, bright golden light shining from inside, sunrise, white lilies
 estabulo|noite|inside a wooden stable at night with hay, a lantern with warm light, wooden beams, a window showing one very bright star

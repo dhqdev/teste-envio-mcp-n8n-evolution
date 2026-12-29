@@ -1995,7 +1995,7 @@
   "semanas": "C22, A1",
   "sons": "{\"lugar\":[{\"k\":\"fogo\",\"v\":0.5},{\"k\":\"vento\",\"v\":0.36}],\"toques\":[]}",
   "arquivo": "c_At_2.json",
-  "pronta": false
+  "pronta": true
  },
  {
   "ref": "At 7",
@@ -2013,7 +2013,7 @@
   "semanas": "C23, A1",
   "sons": "{\"lugar\":[],\"toques\":[]}",
   "arquivo": "c_At_9.json",
-  "pronta": false
+  "pronta": true
  },
  {
   "ref": "At 16",
@@ -2373,6 +2373,6 @@
   "semanas": "C26, A1",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"trombeta\",\"v\":0.36,\"t\":0.9},{\"k\":\"coro\",\"v\":0.3,\"t\":0.7}]}",
   "arquivo": "c_Ap_21.json",
-  "pronta": false
+  "pronta": true
  }
 ]
