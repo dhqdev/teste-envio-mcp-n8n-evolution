@@ -150,7 +150,7 @@
   "semanas": "C2, A11",
   "sons": "{\"lugar\":[{\"k\":\"vento\",\"v\":0.36}],\"toques\":[]}",
   "arquivo": "c_Job_8.json",
-  "pronta": false
+  "pronta": true
  },
  {
   "ref": "Jó 14",
@@ -2031,7 +2031,7 @@
   "semanas": "A1",
   "sons": "{\"lugar\":[{\"k\":\"povo\",\"v\":0.24}],\"toques\":[]}",
   "arquivo": "c_At_17.json",
-  "pronta": true
+  "pronta": false
  },
  {
   "ref": "At 20",

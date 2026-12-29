@@ -34,6 +34,7 @@ if 'pacotes' in sys.argv:
         if f or (so and r not in so): continue
         # refaz só se mudou alguma pintura, ajuste ou o texto
         c0=P.CENAS[r]; arqs=[P.IA+'fundo/%s.webp'%x for x in c0['fundo'].split('/')]+[P.IA+'fig/%s.png'%k for a in c0['atores'] for k in a.strip('/').split('>') if k]
+        arqs+=[P.IA+'meta/%s.json'%k for a in c0['atores'] for k in a.strip('/').split('>') if k]
         h=hashlib.md5(json.dumps([[os.path.getmtime(a) for a in arqs],c0['fala'],c0['atores'],c0['fx'],[P.AJ.get(k) for a in c0['atores'] for k in a.strip('/').split('>')],P.AJ.get('cena:'+r),os.path.getmtime(B+'motor/pacote.py'),os.path.getmtime(B+'motor/palco.py')],ensure_ascii=False).encode()).hexdigest()
         if E.get(r)==h and os.path.exists(O+c['arquivo']): continue
         p=P.cena(r); json.dump(p,open(O+c['arquivo'],'w',encoding='utf8'),ensure_ascii=False); E[r]=h; n+=1; json.dump(E,open(B+'montagem/feitos.json','w')); print(r,os.path.getsize(O+c['arquivo'])//1024,'KB',P.CUSTO.get(r),[(a['k'],a['x'],a['y'],a['alt']) for q in p['planos'] for a in q['atores']])

@@ -46,6 +46,21 @@ def pupilas(im,fx,fy,fw,fh,mod):
         pele=np.median(s,0).astype(int).tolist() if len(s)>6 else [214,160,122]
         sai.append([round(float(ex),1),round(float(ey),1),round(float(rx),1),round(float(ry),1),pele,round(float(c['n']),2)])
     return sai
+def segundo(im,fx,fy,fw,fh,e):
+    """achou um olho só: procura o outro, parecido com ele, do outro lado do rosto. Sem certeza, não pisca (melhor que piscar com um olho só)"""
+    ex,ey,rx,ry=e[:4]; h,w=im.shape[:2]; mx,my=max(4,rx*1.25),max(4,ry*1.25); cinza=cv2.cvtColor(im,cv2.COLOR_RGB2GRAY); T=cinza[max(0,int(ey-my)):int(ey+my)+1,max(0,int(ex-mx)):int(ex+mx)+1]; melhor=None
+    for lado in(-1,1):
+        xa,xb=sorted((ex+lado*fw*.17,ex+lado*fw*.6)); X0,X1=int(max(0,xa-mx,fx-fw*.56)),int(min(w,xb+mx,fx+fw*.56)); Y0,Y1=int(max(0,ey-fh*.13-my)),int(min(h,ey+fh*.13+my))
+        for esc in(1,.85,.7):
+            for vira in(0,1):
+                t=cv2.resize(T[:,::-1] if vira else T,None,fx=esc,fy=esc,interpolation=cv2.INTER_AREA)
+                if X1-X0<=t.shape[1] or Y1-Y0<=t.shape[0]: continue
+                r=cv2.matchTemplate(cinza[Y0:Y1,X0:X1],t,cv2.TM_CCOEFF_NORMED); _,v,_,q=cv2.minMaxLoc(r); v-=.04*(1-esc)
+                if melhor is None or v>melhor[0]: melhor=(v,X0+q[0]+t.shape[1]/2,Y0+q[1]+t.shape[0]/2,esc)
+    if melhor is None or melhor[0]<.58: return []
+    v,x,y,esc=melhor
+    if max(abs(x-fx),abs(ex-fx))>.36*fw or not .24<abs(x-ex)/fw<.52 or abs(y-ey)>.07*fh: return []
+    o=[round(float(x),1),round(float(y),1),round(rx*esc,1),round(ry*max(esc,.85),1),e[4],round(float(v),2)]; return sorted([e,o],key=lambda q:q[0])
 def analisa(ch):
     a=cv2.imread(f'{D}/fig/{ch}.png',cv2.IMREAD_UNCHANGED); h,w=a.shape[:2]; al=a[...,3:]/255; im=(a[...,:3]*al+235*(1-al)).astype(np.uint8)[...,::-1].copy(); ro=[]
     for x,y,ww,hh,c in sorted(det('rosto',im,.25),key=lambda t:-t[4]):
@@ -53,6 +68,7 @@ def analisa(ch):
         m=int(max(ww,hh)*.45); x0,y0,x1,y1=max(0,int(x-m)),max(0,int(y-m)),min(w,int(x+ww+m)),min(h,int(y+hh+m))
         ol=[(ex+x0,ey+y0,ew,eh,ec) for ex,ey,ew,eh,ec in det('olho',im[y0:y1,x0:x1],.2)]
         ro.append(dict(x=float(x+ww/2),y=float(y+hh/2),w=float(ww),h=float(hh),c=float(c),o=pupilas(im,x+ww/2,y+hh/2,ww,hh,ol)))
+        if len(ro[-1]['o'])==1: ro[-1]['o']=segundo(im,x+ww/2,y+hh/2,ww,hh,ro[-1]['o'][0])
     j=dict(k=ch,w=w,h=h,rostos=ro); json.dump(json.loads(json.dumps(j,default=float),parse_float=lambda s:round(float(s),2)),open(f'{D}/meta/{ch}.json','w')); return j,im
 if __name__=='__main__':
     al=[a for a in sys.argv[1:]] or [os.path.basename(f)[:-4] for f in sorted(glob.glob(D+'/fig/*.png'))]; vis=[]
