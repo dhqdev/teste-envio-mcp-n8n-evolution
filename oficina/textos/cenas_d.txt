@@ -1,0 +1,153 @@
+Mt 1|1|casa_noite|jose.dorme,anjo.normal|luz,estrelas|Um anjo falou com José num sonho: o nome do menino será Jesus, porque Ele salva.
+Mt 2|3|belem|magos,maria_jose_bebe|estrelas|Guiados por uma estrela, os magos vieram de longe para adorar o menino Jesus.
+Mt 3|2|jordao|jesus.batismo,pomba|luz,ondas|No rio Jordão, Jesus foi batizado, e uma voz do céu disse: este é o meu Filho amado.
+Mt 4|1|deserto|jesus.normal|vento,luz|No deserto, Jesus venceu a tentação com a Palavra de Deus.
+Mt 5|3|monte_galileia|jesus.ensina,multidao.sentada|luz|No monte, Jesus ensinou: felizes os humildes, felizes os que constroem a paz.
+Mt 6|2|campo|jesus.normal,pardal|passaros,borboletas|Olhem os passarinhos e as flores do campo: o Pai cuida deles, e cuida de vocês também!
+Mt 7|2|casa_rocha||chuva,raios|Quem ouve e pratica é como quem constrói a casa na rocha: vem a chuva, e ela não cai.
+Mt 8|1|aldeia|centuriao,jesus.normal|luz|Basta uma palavra tua, disse o centurião. E Jesus se admirou daquela fé.
+Mt 11|2|estrada|jesus.abraca,povo.cansado|luz|Venham a mim, todos os que estão cansados, e eu darei descanso a vocês.
+Mt 13|2|trigo|semeador|passaros|O semeador saiu a semear. No coração que é terra boa, a Palavra dá muito fruto!
+Mt 14|3|mar_tempestade|jesus.pedro_agua|ondas,vento|Pedro andou sobre as águas olhando para Jesus. Quando teve medo, Jesus o segurou.
+Mt 16|2|estrada|pedro.fala,jesus.normal|luz|Tu és o Cristo, o Filho do Deus vivo! disse Pedro.
+Mt 17|2|montes|jesus.brilha,discipulos.assombro|gloria|No alto do monte, o rosto de Jesus brilhou como o sol diante dos três amigos.
+Mt 18|2|pastos|jesus.ovelha,ovelhas|coracoes|O pastor deixa as noventa e nove e vai buscar a ovelha que se perdeu.
+Mt 19|3|aldeia|jesus.criancas|coracoes|Deixem vir a mim as crianças, porque o Reino dos céus é delas.
+Mt 21|3|entrada_jerusalem|jesus.jumentinho,povo.ramos|folhas|Hosana! Jesus entrou em Jerusalém montado num jumentinho, e o povo cantou.
+Mt 25|2|aldeia|homem.reparte|coracoes,luz|Tive fome, e vocês me deram de comer. Quem ajuda um pequenino ajuda a Jesus.
+Mt 26|3|cenaculo|jesus.ceia||Na última ceia, Jesus partiu o pão: isto é o meu corpo, dado por vocês.
+Mt 27|3|calvario|mulheres.choram|vento,luz|Na cruz, Jesus entregou a vida por amor, e o véu do templo se rasgou.
+Mt 28|3|monte_galileia|jesus.abraca,discipulos|luz|Ele ressuscitou! E disse: vão e façam discípulos. Eu estou com vocês todos os dias.
+Mc 1|2|galileia|jesus.chama,pescadores|ondas|Sigam-me, disse Jesus aos pescadores. E eles deixaram as redes na mesma hora.
+Mc 2|3|telhado|jesus.normal,amigos.maca|luz,po|Quatro amigos abriram o telhado para levar o paralítico até Jesus. Isso é amizade!
+Mc 4|3|mar_tempestade|jesus.barco|chuva,raios|Silêncio! Acalme-se! E até o vento e o mar obedeceram a Jesus.
+Mc 5|2|casa|jesus.menina|luz,coracoes|Menina, levante-se! E a filha de Jairo voltou a viver.
+Mc 6|3|monte_galileia|menino.paes,jesus.paes|brilhos|Cinco pães e dois peixes, nas mãos de Jesus, alimentaram uma multidão!
+Mc 9|1|estrada|pai_filho,jesus.normal|luz|Eu creio, Senhor, mas ajuda a minha pouca fé! pediu o pai do menino.
+Mc 10|2|estrada|bartimeu,jesus.chama|luz|Jesus, tem compaixão de mim! gritou Bartimeu. E o cego voltou a ver.
+Mc 12|2|templo|viuva.moedas,jesus.aponta|brilhos|A viúva deu só duas moedinhas, e Jesus disse: ela deu mais do que todos.
+Mc 14|2|casa|mulher.perfume|petalas|Ela derramou o seu perfume mais caro para Jesus. O amor não faz economia.
+Mc 15|2|calvario|centuriao|luz,vento|Ao ver Jesus na cruz, o soldado disse: este homem era mesmo o Filho de Deus!
+Mc 16|3|tumulo|mulheres.tumulo,anjo.normal|luz|A pedra foi tirada! O anjo disse às mulheres: Ele não está aqui, ressuscitou!
+Lc 1|3|casa|maria.surpresa,gabriel|luz|O anjo Gabriel anunciou a Maria: você vai ser a mãe do Filho do Altíssimo.
+Lc 2|3|estabulo|maria_jose_bebe,pastores,jumento|estrelas,luz|Numa manjedoura em Belém nasceu Jesus, e os anjos deram a notícia aos pastores.
+Lc 5|2|galileia|pedro.rede,jesus.normal|ondas|Porque Jesus pediu, Pedro jogou a rede mais uma vez, e ela veio cheia de peixes!
+Lc 7|1|aldeia|jesus.abraca,mulher.chora|coracoes|Não chore, disse Jesus à viúva de Naim. E devolveu o filho vivo à mãe.
+Lc 8|1|mercado|mulher.manto|brilhos|Ela só tocou na roupa de Jesus e foi curada. Filha, a sua fé salvou você!
+Lc 10|3|estrada|samaritano,jumento|coracoes|Outros passaram longe, mas o samaritano parou e cuidou do ferido. Vá e faça o mesmo!
+Lc 11|2|getsemani|jesus.ora,discipulos|estrelas|Senhor, ensina-nos a orar! E Jesus ensinou a oração do Pai Nosso.
+Lc 13|1|templo|mulher.louva,jesus.normal|luz|Fazia dezoito anos que ela andava curvada. Jesus a chamou, e ela se endireitou!
+Lc 14|1|banquete|povo.festa|confete|O dono da festa mandou chamar os pobres e os esquecidos. Ainda há lugar à mesa!
+Lc 15|3|estrada|pai_prodigo|coracoes|O filho voltou arrependido, e o pai correu para abraçá-lo. Que festa!
+Lc 17|2|estrada|leproso.grato,jesus.normal|luz|Dez doentes foram curados, mas só um voltou para dizer obrigado.
+Lc 18|1|templo|homem.ora|luz|Deus, tem pena de mim, que sou pecador! orou o cobrador de impostos, e foi perdoado.
+Lc 19|3|aldeia|zaqueu.arvore,jesus.chama|folhas|Zaqueu, desça depressa! Hoje eu vou ficar na sua casa.
+Lc 22|2|getsemani|jesus.ora_sozinho|luz,estrelas|No jardim, Jesus orou: Pai, não seja feita a minha vontade, mas a tua.
+Lc 23|2|calvario|mulheres.choram|luz|Pai, perdoa essa gente! disse Jesus. E prometeu o paraíso ao ladrão arrependido.
+Lc 24|3|estrada_luz|jesus.emaus|luz|No caminho de Emaús, o coração deles ardia enquanto Jesus explicava as Escrituras.
+Jo 1|2|jordao|joao_batista,jesus.normal|luz|O Verbo se fez carne e morou entre nós. João Batista disse: este é o Cordeiro de Deus!
+Jo 2|2|banquete|jesus.normal,noivos,jarros|brilhos,confete|Numa festa em Caná, Jesus transformou água em vinho. Foi o seu primeiro sinal.
+Jo 3|3|terraco_noite|jesus.senta,nicodemos|estrelas|Deus amou tanto o mundo que deu o seu Filho, para nos dar a vida eterna.
+Jo 4|3|poco|jesus.senta,samaritana|ondas|À beira do poço, Jesus ofereceu água viva à mulher samaritana.
+Jo 6|2|monte_galileia|jesus.paes,multidao.sentada|luz|Eu sou o pão da vida, disse Jesus. Quem vem a mim nunca mais terá fome.
+Jo 8|2|templo|jesus.levanta_mulher|luz|Quem nunca pecou atire a primeira pedra! E Jesus disse a ela: vá, e não peque mais.
+Jo 9|2|fonte|cego.curado,jesus.normal|luz,ondas|Eu era cego e agora vejo! contou o homem que lavou os olhos no tanque.
+Jo 10|3|pastos|jesus.ovelha,ovelhas|borboletas|Eu sou o bom pastor: conheço as minhas ovelhas e dou a vida por elas.
+Jo 11|3|tumulo_lazaro|lazaro,jesus.chama|luz|Lázaro, venha para fora! E o amigo de Jesus voltou a viver.
+Jo 13|3|cenaculo|jesus.lava_pes||O Mestre se ajoelhou e lavou os pés dos discípulos: façam o mesmo uns pelos outros.
+Jo 14|2|estrada_luz|jesus.abraca|luz|Não fiquem aflitos, disse Jesus. Eu sou o caminho, a verdade e a vida.
+Jo 15|2|vinha|jesus.uvas|luz|Eu sou a videira, vocês são os ramos. Quem fica em mim dá muito fruto.
+Jo 19|3|calvario|mulheres.choram,joao|vento,luz|Está consumado! Na cruz, Jesus completou a obra do amor de Deus.
+Jo 20|3|tumulo|madalena,jesus.abraca|luz,petalas|Maria! disse Jesus. E ela reconheceu a voz. Ele está vivo!
+Jo 21|2|galileia|jesus.fogueira,pedro.fala|ondas|Na praia, com peixe na brasa, Jesus perguntou três vezes: Pedro, você me ama?
+At 1|1|monte_galileia|discipulos.assombro|gloria|Jesus subiu ao céu e deixou a missão: vocês serão minhas testemunhas no mundo inteiro.
+At 2|3|cenaculo|discipulos.fogo|fogo,vento|Um vento forte, línguas de fogo, e todos ficaram cheios do Espírito Santo!
+At 3|2|templo|homem.salta,pedro.fala|luz|Não tenho prata nem ouro, disse Pedro. Mas em nome de Jesus, levante-se e ande!
+At 4|1|igreja_casa|irmaos.repartem|coracoes|Os primeiros cristãos repartiam tudo, e ninguém passava necessidade.
+At 7|2|portao|estevao|luz|Estêvão viu o céu aberto e, como Jesus, perdoou quem lhe fazia mal.
+At 8|2|estrada|etiope_filipe|luz|Numa carruagem, Filipe explicou a Palavra, e o etíope foi batizado com alegria.
+At 9|3|damasco|saulo.cai|luz|Uma luz do céu derrubou Saulo: por que você me persegue? E o perseguidor virou apóstolo.
+At 10|2|igreja_casa|pedro.fala,centuriao|luz|Na casa de Cornélio, Pedro entendeu: Deus recebe gente de todos os povos.
+At 12|2|prisao|anjo.pedro|luz|A igreja orava, e um anjo tirou Pedro da prisão, passando pelos guardas.
+At 13|1|porto|paulo.normal,barnabe|ondas,passaros|A igreja orou e enviou Paulo e Barnabé para levar a boa notícia ao mundo.
+At 16|3|prisao|paulo_silas|tremor,notas,luz|À meia-noite, presos, Paulo e Silas cantavam, e Deus abriu as portas da prisão!
+At 17|2|atenas|paulo.fala,gregos||Em Atenas, Paulo falou do Deus que eles não conheciam e que está perto de cada um.
+At 18|1|oficina|paulo_tendas||Paulo fazia tendas com Áquila e Priscila e, trabalhando, falava de Jesus.
+At 20|1|porto|paulo.abraco|coracoes|Paulo se despediu dos amigos com oração, abraços e muitas lágrimas.
+At 22|1|jerusalem|paulo.preso,soldado|luz|Paulo foi preso, e o Senhor lhe disse: coragem, você vai falar de mim em Roma!
+At 26|1|palacio|paulo.preso,agripa|luz|Diante do rei Agripa, Paulo contou como Jesus mudou a sua vida.
+At 27|3|mar_tempestade|barco.vela|chuva,raios|O navio se partiu na tempestade, mas todos chegaram vivos à praia, como Deus prometeu.
+At 28|1|roma|paulo.fala,povo.adora|luz|Em Roma, mesmo preso, Paulo recebia todo mundo e falava de Jesus sem medo.
+Rm 1|2|atenas|paulo.escreve|luz|Eu não me envergonho do evangelho, escreveu Paulo: é o poder de Deus que salva quem crê.
+Rm 5|2|calvario|povo.adora|luz,coracoes|Deus provou o seu amor: Cristo morreu por nós quando ainda éramos pecadores.
+Rm 8|3|montes|familia.festa|luz,coracoes|Nada, nada mesmo, pode nos separar do amor de Deus que está em Cristo Jesus!
+Rm 10|1|estrada|homem.corre|luz|Como é bonito ver chegar quem traz boas notícias!
+Rm 12|3|igreja_casa|irmaos.repartem|coracoes,luz|Ofereçam a vida inteira a Deus e sirvam uns aos outros com amor sincero.
+Rm 15|1|igreja_casa|irmaos.abraco|coracoes|Aceitem uns aos outros, como Cristo aceitou vocês.
+1Co 1|2|calvario|paulo.fala|luz|A mensagem da cruz parece loucura para muitos, mas para nós é o poder de Deus.
+1Co 3|1|campo|semeador|passaros|Um planta, outro rega, mas é Deus quem faz crescer.
+1Co 6|1|templo|moco.le|luz|O corpo de vocês é templo do Espírito Santo. Cuidem bem dele!
+1Co 9|2|estadio|corredores|po|Corram como atletas que querem o prêmio. A nossa coroa nunca vai murchar!
+1Co 12|3|igreja_casa|irmaos.abraco,avo_netos|coracoes|Somos um só corpo com muitas partes, e cada um é importante.
+1Co 13|3|campo|pai_filho,mae_bebe|coracoes|O amor é paciente, o amor é bondoso. Sem amor, nada disso vale.
+1Co 15|3|tumulo|anjo.trombeta|luz|Onde está, ó morte, a sua vitória? Cristo ressuscitou, e nós também vamos ressuscitar!
+2Co 1|1|casa|irmaos.abraco|coracoes|Deus nos consola nas dificuldades para que a gente possa consolar os outros.
+2Co 4|2|oleiro|vasos_luz|luz,brilhos|Temos um tesouro em vasos de barro: a força é de Deus, não nossa.
+2Co 5|2|primavera|jovem.corre|borboletas,petalas|Quem está em Cristo é nova criação. O que era velho passou, e tudo se fez novo!
+2Co 9|2|igreja_casa|povo.ofertas|brilhos|Deus ama quem dá com alegria.
+2Co 12|3|casa_noite|paulo.ora|luz|A minha graça é suficiente para você, disse o Senhor. O meu poder aparece na fraqueza.
+Gl 2|1|calvario|paulo.ora|luz|Já não sou eu quem vive, mas Cristo vive em mim, escreveu Paulo.
+Gl 5|3|jardim|frutas_cesto,criancas.brincam|borboletas,luz|O fruto do Espírito é amor, alegria, paz, paciência e bondade.
+Gl 6|2|estrada|amigos.carga|coracoes|Levem as cargas uns dos outros e não se cansem de fazer o bem.
+Ef 2|3|estrada_luz|homem.louva|luz,brilhos|Vocês são salvos pela graça, por meio da fé. É presente de Deus!
+Ef 4|1|casa|familia.mesa|coracoes|Sejam bondosos uns com os outros e perdoem, como Deus perdoou vocês.
+Ef 6|3|batalha|soldado.armadura|brilhos,vento|Vistam a armadura de Deus: o escudo da fé, o capacete da salvação e a espada do Espírito.
+Fp 2|1|cenaculo|jesus.lava_pes|luz|Jesus, sendo Deus, se fez servo. Tenham esse mesmo jeito de pensar.
+Fp 3|1|estadio|corredores|po|Deixo para trás o que passou e corro para o alvo!
+Fp 4|3|prisao|paulo.escreve|luz|Preso, Paulo escreveu: alegrem-se sempre no Senhor! Tudo posso naquele que me dá forças.
+Cl 1|1|cosmos||estrelas,luz|Tudo foi criado por meio de Jesus e para Ele, e nele tudo se mantém.
+Cl 3|2|igreja_casa|irmaos.abraco,familia.biblica|coracoes|Vistam-se de bondade, de perdão e, acima de tudo, de amor.
+1Ts 1|1|igreja_casa|irmaos.repartem|luz|A fé daquela igreja virou exemplo para muita gente.
+1Ts 5|3|ceu|anjo.trombeta|luz,gloria|Jesus vai voltar! Fiquem sempre alegres, orem sem parar e agradeçam por tudo.
+2Ts 3|2|oficina|paulo_tendas|luz|Não se cansem de fazer o bem. O Senhor é fiel e vai fortalecer vocês.
+1Tm 1|1|estrada_luz|paulo.fala|luz|Jesus veio salvar os pecadores, escreveu Paulo, e eu sou o primeiro da fila.
+1Tm 4|2|igreja_casa|paulo_timoteo|luz|Ninguém despreze você por ser jovem. Seja exemplo no amor e na fé!
+1Tm 6|2|mercado|comerciante,moco.le|brilhos|O amor ao dinheiro é raiz de muitos males. Lute o bom combate da fé!
+2Tm 1|2|casa|loide_eunice|coracoes|A fé de Timóteo começou em casa, com a avó Loide e a mãe Eunice.
+2Tm 3|1|livro_biblia|moco.le|luz,brilhos|Toda a Escritura vem de Deus e nos ensina a viver.
+2Tm 4|3|prisao|paulo.velho|luz|Combati o bom combate, terminei a corrida, guardei a fé.
+Tt 2|2|porto|paulo_timoteo|luz,passaros|A graça de Deus apareceu para todos e nos ensina a viver fazendo o bem.
+Fm 1|3|casa|filemom_onesimo|coracoes|Onésimo fugiu como escravo e voltou como irmão querido. O evangelho muda tudo!
+Hb 1|1|livro_biblia|profeta.aponta|luz|Deus falou muitas vezes pelos profetas, e agora falou conosco pelo seu Filho.
+Hb 4|2|templo_gloria|povo.adora|luz|Jesus entende as nossas fraquezas. Podemos chegar perto de Deus com confiança!
+Hb 6|1|porto|barco.vela|ondas|A nossa esperança é como âncora firme, que não deixa o barco se perder.
+Hb 9|1|lugar_santo|sacerdote.altar|gloria|Jesus entrou uma vez por todas e abriu para nós o caminho até Deus.
+Hb 11|3|campo_noite|noe.normal,abraao.normal,moises.cajado|estrelas,luz|Pela fé, Noé construiu, Abraão partiu e Moisés atravessou o mar.
+Hb 12|3|estadio|corredores|po,luz|Vamos correr sem desistir, olhando firme para Jesus!
+Hb 13|1|igreja_casa|irmaos.repartem|coracoes|Jesus Cristo é o mesmo ontem, hoje e para sempre.
+Tg 1|2|casa|homem.ora|luz|Falta sabedoria? Peça a Deus! E não só escute a Palavra: pratique.
+Tg 2|1|aldeia|homem.reparte|coracoes|A fé de verdade aparece naquilo que a gente faz.
+Tg 3|2|floresta_fogo|homem.assusta|fogo|A língua é pequena como uma faísca, mas pode incendiar uma floresta inteira.
+Tg 5|1|casa|irmaos.oram|luz|A oração de quem crê tem muita força. Orem uns pelos outros!
+1Pe 1|1|oficina|ourives|fogo,brilhos|A fé de vocês vale mais do que ouro provado no fogo.
+1Pe 2|2|templo_obras|construtores|luz|Vocês são pedras vivas na casa de Deus, povo escolhido por Ele.
+1Pe 5|3|galileia|pedro.velho|luz,ondas|Entreguem a Deus toda a preocupação, porque Ele cuida de vocês, escreveu Pedro.
+2Pe 3|2|montes|pedro.velho|luz|Para o Senhor, um dia é como mil anos. Ele não demora: espera por nós com paciência.
+1Jo 1|1|estrada_luz|joao.velho|luz|Deus é luz, e nele não existe nenhuma escuridão.
+1Jo 4|3|igreja_casa|joao.velho,criancas.brincam|coracoes|Deus é amor. Nós amamos porque Ele nos amou primeiro.
+2Jo 1|1|estrada|joao.velho,familia.biblica|coracoes|Andem na verdade e no amor, escreveu João a uma família querida.
+3Jo 1|1|casa|homem.reparte|coracoes|Gaio abria a casa para os viajantes. Receber bem também é servir a Deus!
+Jd 1|2|montes|povo.adora|gloria|Àquele que é poderoso para não deixar vocês tropeçarem, a Ele seja toda a glória!
+Ap 1|3|patmos|joao.velho|gloria,ondas|Na ilha de Patmos, João viu Jesus glorioso, que lhe disse: não tenha medo!
+Ap 3|2|porta_bate|jesus.bate|luz|Estou à porta e bato, diz Jesus. Se alguém abrir, eu entro e janto com ele.
+Ap 5|3|trono_ceu|cordeiro,anciaos.adoram|gloria|No céu, todos cantavam: digno é o Cordeiro, que abriu o livro dos sete selos!
+Ap 6|1|ceu_batalha|cavaleiros|vento|Quatro cavaleiros saíram pelo mundo. Guerra e fome não terão a última palavra.
+Ap 7|2|trono_ceu|multidao.palmas|gloria|Gente de todas as nações, vestida de branco, louvava com palmas nas mãos.
+Ap 11|2|ceu|anjo.trombeta|luz,gloria|O sétimo anjo tocou a trombeta: agora o mundo inteiro é do nosso Senhor!
+Ap 12|2|ceu_batalha|miguel,dragao|raios,fogo|Miguel e os anjos venceram o dragão. O mal já perdeu!
+Ap 14|1|ceu|anjo.normal|luz,brilhos|Um anjo voou pelo céu com a boa notícia eterna para todos os povos.
+Ap 15|1|trono_ceu|multidao.palmas|gloria|Grandes e maravilhosas são as tuas obras! cantavam os que venceram.
+Ap 18|1|jerusalem_fogo|joao.velho|fogo,po|A grande Babilônia, cheia de orgulho, caiu em uma só hora.
+Ap 19|3|ceu|jesus.cavalo|gloria|Num cavalo branco vem o Fiel e Verdadeiro, o Rei dos reis!
+Ap 21|3|nova_jerusalem|joao.velho|gloria|Eis que faço novas todas as coisas! Não haverá mais choro, nem dor, nem morte.
+Ap 22|2|rio_vida|familia.festa|luz,ondas|O rio da vida corre na cidade de Deus. Vem, Senhor Jesus!

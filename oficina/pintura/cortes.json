@@ -1,0 +1,47 @@
+{
+ "s_bichos2": {
+  "pula": [
+   "serpente"
+  ]
+ },
+ "s_jose2": {
+  "pula": [
+   "jose_irmaos.abraco",
+   "adao_eva.tristes"
+  ]
+ },
+ "s_efeitos1": {
+  "ordem": [
+   "fx.borboleta1",
+   "fx.borboleta2",
+   "fx.coracao",
+   "fx.nota",
+   "fx.estrela",
+   "fx.passaro"
+  ]
+ },
+ "s_adao": {
+  "pula": [
+   "adao_eva.felizes",
+   "adao_eva.tristes"
+  ]
+ },
+ "s_bichos3": {
+  "pula": [
+   "pomba",
+   "aguia.voa",
+   "aguia.filhotes",
+   "formigas"
+  ]
+ },
+ "s_abraao": {
+  "pula": [
+   "abraao_isaque.abraco"
+  ]
+ },
+ "s_cartas": {
+  "pula": [
+   "soldado.armadura"
+  ]
+ }
+}
