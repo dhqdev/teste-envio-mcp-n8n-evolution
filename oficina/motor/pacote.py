@@ -72,6 +72,7 @@ FIXAS={
 for _k,_v in FIXAS.items(): CENAS[_k]=dict(ref=_k,**{q:w for q,w in _v.items() if q not in('extra','toques','etiqueta')})
 from palco import palco,prepara as palco_prep
 CUSTO={}
+LARGO=set('arcoiris carro_fogo carmelo sinai nova_jerusalem trono_ceu patmos belem calvario candelabro mar_aberto vale_ossos palmeira arvore_familia estacoes'.split())
 def tipo_de(a):
     k=a['k']
     if k in BICHO: return 'pequeno' if a['alt']<300 and a['larg']<360 else 'grande'
@@ -160,6 +161,8 @@ def cena(ref,c=None):
             elif len(A)>1: toms.append(dict(anda(perto([a for a in A if a is not (ge or A)[0]][0],1.4),-s),plano=0,perto=True))
             else: toms.append(dict(de=dict(x=.5,y=.59,z=1.16),ate=dict(x=.5,y=.58,z=1.06),plano=0))
     else: toms.append(dict(de=dict(x=.42,y=.44,z=1.34),ate=dict(x=.56,y=.5,z=1.28),plano=0))
+    # cenário com algo importante no alto (arco-íris, trono, estrela...): termina mostrando a pintura toda
+    if len(pls)==1 and len(toms)>2 and fs[0] in LARGO: toms[-1]=dict(de=dict(x=.5,y=.57,z=1.1),ate=dict(x=.5,y=.44,z=1.03),plano=0)
     aj=AJ.get('cena:'+ref,{}); toms=aj.get('tomadas',toms)
     o=dict(ref=ref,etiqueta=nome(ref),fala=c['fala'],planos=pls,tomadas=toms,sons=sons_de(c))
     if ref in FIXAS: o['etiqueta']=FIXAS[ref]['etiqueta']; o['sons']=dict(lugar=[],toques=FIXAS[ref]['toques']); o.update(FIXAS[ref].get('extra',{}))

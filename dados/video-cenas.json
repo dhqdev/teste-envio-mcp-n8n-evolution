@@ -1707,7 +1707,7 @@
   "semanas": "C15, A1",
   "sons": "{\"lugar\":[{\"k\":\"ondas\",\"v\":0.5},{\"k\":\"passaros\",\"v\":0.26}],\"toques\":[]}",
   "arquivo": "c_Am_5.json",
-  "pronta": false
+  "pronta": true
  },
  {
   "ref": "Jn 1",
@@ -2319,7 +2319,7 @@
   "semanas": "C26, A1",
   "sons": "{\"lugar\":[{\"k\":\"ondas\",\"v\":0.5}],\"toques\":[{\"k\":\"coro\",\"v\":0.3,\"t\":0.7}]}",
   "arquivo": "c_Ap_1.json",
-  "pronta": false
+  "pronta": true
  },
  {
   "ref": "Ap 3",
@@ -2337,7 +2337,7 @@
   "semanas": "C26, A1",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"coro\",\"v\":0.3,\"t\":0.7}]}",
   "arquivo": "c_Ap_5.json",
-  "pronta": false
+  "pronta": true
  },
  {
   "ref": "Ap 11",
