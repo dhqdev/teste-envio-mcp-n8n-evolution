@@ -7,10 +7,12 @@ MUS={'cronologica':'jardim piano voo deserto heroi caminho coracao lago harpa ce
 def pontas(f):
     a,z=[x.strip() for x in f.split('…')]; i=a.split(';')[0].strip(); g=z.split(';')[-1].strip()
     li,ni=i.rsplit(' ',1); lg,ng=g.rsplit(' ',1); s=lambda l:l.replace('Salmos','Salmo'); return s(li)+' '+ni.split('–')[0],s(lg)+' '+ng.split('–')[-1]
+def lido(a,b): # como aparece escrito: "Salmos 45 a 90", "Jó 5 até Êxodo 7"
+    la,na=a.rsplit(' ',1); lb,nb=b.rsplit(' ',1); return la.replace('Salmo','Salmos')+' '+na+' a '+nb if la==lb else a+' até '+b
 sem=[]
 for s in sorted(U['semanas'],key=lambda s:(s['plano']!='cronologica',s['semana'])):
     de,ate=pontas(s['faixa']); tr=('do ' if de.startswith('Salmo') else 'de ')+de+' até '+('o ' if ate.startswith('Salmo') else '')+ate
-    sem.append(dict(plano=s['plano'],semana=s['semana'],dias='%d a %d'%tuple(s['dias']),de=de,ate=ate,trecho=tr,titulo=s['titulo'],cenas='; '.join(s['cenas']),licao=s['licao'],pergunta=s['pergunta'],musica=MUS[s['plano']][s['semana']-1]))
+    sem.append(dict(plano=s['plano'],semana=s['semana'],dias='%d a %d'%tuple(s['dias']),de=de,ate=ate,trecho=tr,lido=lido(de,ate),titulo=s['titulo'],cenas='; '.join(s['cenas']),licao=s['licao'],pergunta=s['pergunta'],musica=MUS[s['plano']][s['semana']-1]))
 def arq(r): r=r.replace('Jó ','Job '); return 'c_'+re.sub(r'[^A-Za-z0-9]+','_',unicodedata.normalize('NFD',r).encode('ascii','ignore').decode())+'.json'
 usos={}
 for s in sem:

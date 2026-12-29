@@ -2022,7 +2022,7 @@
   "semanas": "C23, A1",
   "sons": "{\"lugar\":[],\"toques\":[{\"k\":\"trovao\",\"v\":0.5,\"t\":0.9},{\"k\":\"harpa\",\"v\":0.3,\"t\":0.8}]}",
   "arquivo": "c_At_16.json",
-  "pronta": false
+  "pronta": true
  },
  {
   "ref": "At 17",

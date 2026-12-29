@@ -5,6 +5,13 @@ Este repositório guarda duas coisas:
 1. **Os fluxos do n8n** que enviam a leitura bíblica diária (arte, texto e áudio) para dois grupos de WhatsApp.
 2. **O vídeo da semana**: um fluxo separado que, todo sábado, cria um desenho animado relembrando o que cada grupo leu e convida para o debate.
 
+## Mapa das 52 semanas
+
+Para conferir semana por semana, com a capa, as cenas, as falas, a lição e a pergunta do debate:
+
+- [Ordem cronológica (26 semanas)](mapa/cronologica.md)
+- [Ordem alfabética (26 semanas)](mapa/alfabetica.md)
+
 ## O que tem em cada pasta
 
 | Pasta | O que tem |
@@ -14,8 +21,10 @@ Este repositório guarda duas coisas:
 | `dados/video-semanas.json` | As 52 semanas do vídeo (26 por plano): título, cenas, lição, pergunta e música |
 | `dados/video-cenas.json` | O texto que a voz fala em cada cena e os sons dela |
 | `video/cenas/` | As cenas prontas, uma por arquivo: pintura, personagens, posições e câmera |
+| `video/capas/` | A arte da capa de cada semana (o título entra na hora) |
 | `video/material/` | Papel, letras, motor da animação e sons |
 | `video/musicas/` | As trilhas de fundo |
+| `mapa/` | As 52 semanas para conferir, com miniaturas |
 | `pinturas/` | As pinturas soltas: cenários e personagens recortados, com fundo transparente |
 | `oficina/` | Os textos e programas que geraram tudo isso |
 
@@ -26,8 +35,9 @@ O n8n não desenha nada na hora. As pinturas já estão prontas aqui, e o fluxo 
 1. Descobre qual é a semana e lê a lista de cenas em `dados/`.
 2. Para cada cena, grava a voz e baixa a pintura.
 3. O Browserless abre uma página que anima a pintura (personagens que respiram e piscam, câmera, luz, chuva, página virando) e devolve o pedaço de vídeo.
-4. Mistura voz, música e sons do lugar numa trilha só.
-5. Cola os pedaços num MP4 e guarda no Google Drive.
+4. A primeira cena ganha a capa pintada da semana. É ela que aparece no WhatsApp antes de tocar.
+5. Mistura voz, música e sons do lugar numa trilha só.
+6. Cola os pedaços num MP4 e guarda no Google Drive.
 
 As cenas são feitas uma de cada vez, de propósito: assim o servidor nunca segura mais de uma na memória.
 
