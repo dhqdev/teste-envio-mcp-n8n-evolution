@@ -695,7 +695,7 @@
    "ref": "PERGUNTA",
    "fundo": "campo_seco",
    "etiqueta": "Pergunta da semana",
-   "roteiro": "[=habacuque@50.triste; =figueira_seca@18,-14x1.1; v:PENSA COMIGO] Pensa comigo: Habacuque faz as contas. [listax:FIGO/UVA/AZEITONA/OVELHA; item+] Figo? Nada. [item+] Uva? *Nada*. [item+; item+] Curral *vazio*... [limpa; habacuque.louvor; fx notas; !:MESMO ASSIM!] E ele: *mesmo assim*, eu vou me alegrar no Senhor! [cena sala; =papai@20.pensa; =menina_hoje@39.pensa; =vovo@60.pensa; =jovem_hoje@81.pensa; ~balao1@30,41; ~balao2@72,39; a:E VOCÊ?] Qual é o *mesmo assim* da sua vida?"
+   "roteiro": "[=habacuque@50.triste; =figueira_seca@18,-14x1.1; v:PENSA COMIGO] Pensa comigo: Habacuque faz as contas. [listax:FIGO/UVA/AZEITONA/OVELHA; item+] Figo? Nada. [item+] Uva? *Nada*. [item+; item+] Curral *vazio*... [limpa; habacuque.louvor; fx notas; !:MESMO ASSIM!] E ele: *mesmo assim*, eu vou me alegrar no Senhor! [cena sala; =papai@20.pensa; =menina_hoje@39.pensa; =vovo@60.pensa; =jovem_hoje@81.pensa; ~balao1@30,41; ~balao2@72,39; a:E VOCÊ?] Qual é o seu *mesmo assim*, hoje?"
   },
   "final": "FINAL 4"
  },

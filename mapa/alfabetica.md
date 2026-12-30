@@ -161,10 +161,10 @@ Leituras dos dias 37 a 43: Êxodo 2–8 · Êxodo 9–15 · Êxodo 16–22 · Ê
 <details><summary>O que é falado</summary>
 
 - **Abertura**: Imagina um bebê escondido num cestinho, rã por todo lado e parede feita de mar! Tudo isso a gente leu nesta semana! E hoje o grupo vai ser aberto pra gente conversar. Bora lembrar?
-- **Êxodo 2**: Imagina colocar o seu bebê num cestinho, no meio do rio! E quem encontra? Logo a filha do Faraó! A irmã, esperta, oferece ajuda... e chama a própria mãe dele pra cuidar!
+- **Êxodo 2**: Imagina colocar o seu bebê num cestinho, na beira do rio! E quem encontra? Logo a filha do Faraó! A irmã, esperta, oferece ajuda... e chama a própria mãe dele pra cuidar!
 - **Êxodo 3**: Moisés vê um arbusto em chamas que não se queima! Chega perto, e ouve o próprio nome. Tire as sandálias: este chão é santo! E Deus manda ele voltar pro Egito, pra libertar o povo.
 - **Êxodo 8**: Imagina acordar com rã na cama, rã no forno, rã em cima de você! O Faraó promete soltar o povo... mas as rãs somem, e ele muda de ideia.
-- **Êxodo 12**: A casa com a marca do cordeiro na porta seria poupada. Todos comem de pé, sandália no pé e cajado na mão. E, depois de quatrocentos e trinta anos, o povo sai do Egito!
+- **Êxodo 12**: A casa com a marca do cordeiro na porta seria poupada. Todos comem com pressa, de sandália no pé e cajado na mão. E, depois de quatrocentos e trinta anos, o povo sai do Egito!
 - **Êxodo 14**: Na frente, o mar. Atrás, o exército do Faraó! E agora? Moisés estende a mão, e o mar se abre! O povo passa a pé, com parede de água dos dois lados!
 - **Êxodo 16**: No deserto, acabou a comida. De manhã, o chão aparece coberto de pão! O povo pergunta: o que é isso? E o nome fica maná. Teve maná por quarenta anos!
 - **Êxodo 32**: Moisés demora no monte, e o povo perde a paciência. Juntam os brincos de ouro e fazem um bezerro pra adorar! Moisés desce, vê aquilo e quebra as tábuas da lei!
@@ -191,7 +191,7 @@ Leituras dos dias 44 a 50: Ezequiel 11–17 · Ezequiel 18–24 · Ezequiel 25�
 - **Ezequiel 47**: Um fiozinho de água sai do templo... bate no tornozelo, no joelho, na cintura... e vira um rio que ninguém atravessa! Onde ele passa tudo vive: árvore, fruta, peixe!
 - **Filemom 1**: Onésimo fugiu do patrão. Aí conhece Paulo, na prisão, e vira cristão. Paulo manda ele de volta, com uma carta: receba ele não como escravo... mas como irmão! E, se ele te deve alguma coisa, põe na minha conta!
 - **Filipenses 4**: Adivinha de onde Paulo escreve? Da cadeia! E ele diz: alegrem-se sempre! Não fiquem ansiosos: contem tudo pra Deus... e a paz dele guarda o coração. Com fome ou de barriga cheia, tudo posso naquele que me dá força!
-- **Gálatas 5**: O Espírito dá fruto. Quer ver? Amor, alegria, paz, paciência, bondade... fidelidade, mansidão e domínio próprio! E contra isso, diz Paulo, não tem lei nenhuma!
+- **Gálatas 5**: O Espírito dá fruto. Quer ver? Amor, alegria, paz, paciência, amabilidade, bondade... fidelidade, mansidão e domínio próprio! E contra isso, diz Paulo, não tem lei nenhuma!
 - **Pergunta**: Pensa comigo: Deus mostra um vale de ossos secos e pergunta: será que eles podem viver? E Ezequiel: Senhor, tu é que sabes! O que parece seco na sua vida, e você ainda está perguntando?
 - **Final**: Pronto, o grupo está aberto! Agora é com você: escreve ou manda um áudio, e bora conversar!
 
@@ -239,7 +239,7 @@ Leituras dos dias 58 a 64: Gênesis 50; Habacuque 1–3; Hebreus 1–3 · Hebreu
 - **Isaías 6**: Imagina ver a glória de Deus no templo! Anjos de seis asas cantam: santo, santo, santo! Um deles encosta uma brasa na boca de Isaías: perdoado! Quem eu vou mandar? E ele: eu! Me manda!
 - **Isaías 9**: Um povo inteiro andando no escuro... vê uma grande luz: um menino nos nasceu! E olha o nome dele: maravilhoso conselheiro, Deus forte, Pai da eternidade, Príncipe da paz!
 - **Isaías 11**: De um toco cortado nasce um broto. E aí, imagina: o lobo morando com o cordeiro, o leopardo deitado com o cabrito, o leão comendo palha igual boi... e quem guia todo mundo é uma criança!
-- **Pergunta**: Pensa comigo: Habacuque faz as contas. Figo? Nada. Uva? Nada. Curral vazio... E ele: mesmo assim, eu vou me alegrar no Senhor! Qual é o mesmo assim da sua vida?
+- **Pergunta**: Pensa comigo: Habacuque faz as contas. Figo? Nada. Uva? Nada. Curral vazio... E ele: mesmo assim, eu vou me alegrar no Senhor! Qual é o seu mesmo assim, hoje?
 - **Final**: O grupo está aberto, e todo mundo pode falar! Qual dessas histórias você quer comentar primeiro?
 
 </details>
@@ -469,7 +469,7 @@ Leituras dos dias 128 a 134: Provérbios 29–31; Salmos 1–3 · Salmos 4–9 �
 - **Provérbios 30**: Quatro bichinhos pequenos, mas muito sábios: a formiga guarda comida no verão, o coelho mora na pedra, o gafanhoto não tem rei e marcha junto, e a lagartixa... entra até no palácio!
 - **Provérbios 31**: Quem é essa, que vale mais que pedra preciosa? Acorda quando ainda está escuro, compra um campo, planta uma vinha, ajuda o pobre... e ri, sem medo do dia de amanhã!
 - **Salmo 1**: Imagina uma árvore plantada na beira do rio. Dá fruto na hora certa, e a folha nem murcha! Assim é quem pensa na palavra de Deus dia e noite. E o mau? É palha: o vento leva.
-- **Salmo 8**: Davi olha pro céu: a lua, as estrelas... e pergunta: se tu fizeste tudo isso, quem sou eu pra você lembrar de mim? Mas Deus dá honra pra gente, e deixa tudo nas nossas mãos: ovelha, boi, passarinho!
+- **Salmo 8**: Davi olha pro céu: a lua, as estrelas... e pergunta: se tu fizeste tudo isso, quem sou eu, pra te lembrares de mim? Mas Deus dá honra pra gente, e deixa tudo nas nossas mãos: ovelha, boi, passarinho!
 - **Salmo 19**: O céu fala... sem dizer uma palavra! O sol sai feliz, como um atleta, e corre de uma ponta à outra. E a palavra de Deus? É mais doce que o mel, e vale mais que muito ouro!
 - **Salmo 23**: Davi, que cuidava de ovelhas, se imagina uma ovelha: o Senhor é o meu pastor! Me leva pra água tranquila... e, no vale escuro, não tenho medo: tu estás comigo! Ainda prepara uma mesa, com o copo transbordando!
 - **Salmo 27**: O Senhor é a minha luz: vou ter medo de quem? Nem se um exército me cercar! Só um pedido: morar na casa do Senhor todo dia. E, se até pai e mãe me deixarem, ele me acolhe!
@@ -541,7 +541,7 @@ Leituras dos dias 149 a 155: Salmos 124–129 · Salmos 130–135 · Salmos 136�
 - **Salmo 139**: Deus sabe quando eu sento, quando eu levanto, e até a palavra que eu ainda não falei! Se eu subir ao céu, tu estás lá. E no fundo do mar? Também! Tu me formaste na barriga da minha mãe!
 - **Salmo 150**: O último salmo é só festa! Trombeta, harpa, tambor e dança! E ele termina assim: tudo que respira... louve ao Senhor!
 - **1 Reis 3**: Num sonho, Deus diz pra Salomão: peça o que quiser! Riqueza? Não: sabedoria! E já precisa usar: duas mães brigando por um bebê! A verdadeira é a que abre mão dele, pra ele viver.
-- **1 Reis 10**: A rainha de Sabá vem de longe, com camelos cheios de ouro e perfume. Ela traz só perguntas difíceis... e Salomão responde todas! E ela diz: não me contaram nem a metade!
+- **1 Reis 10**: A rainha de Sabá vem de longe, com camelos cheios de ouro e perfume. E traz também perguntas difíceis... e Salomão responde todas! E ela diz: não me contaram nem a metade!
 - **Pergunta**: Pensa comigo: longe de casa, o povo pendura a harpa: como cantar aqui? Na volta, a boca se enche de riso, e parece até sonho! E hoje, a sua harpa está pendurada ou tocando?
 - **Final**: O grupo está aberto! Conta pra gente: qual parte mais te chamou a atenção?
 

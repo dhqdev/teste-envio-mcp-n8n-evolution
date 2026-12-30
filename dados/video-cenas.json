@@ -207,7 +207,7 @@
   "peso": 3,
   "fundo": "nilo",
   "etiqueta": "Êxodo 2",
-  "roteiro": "[=mae@16.triste; =miria_menina@34; *cestinho_bebe@58,36x1.15; v:UM BEBÊ NO RIO] Imagina colocar o seu *bebê* num cestinho, no meio do *rio*! [-mae<; _arbusto@32,18x1.25; >princesa@80.susto; !:UM BEBÊ!; som boing] E quem encontra? Logo a *filha do Faraó*! [-cestinho_bebe; princesa.segura:bebe; -arbusto; miria_menina@52.fala; fala miria_menina:Quer que eu chame alguém?; limpa; g:MOISÉS] A irmã, esperta, oferece ajuda... e chama a própria *mãe* dele pra cuidar!"
+  "roteiro": "[=mae@16.triste; =miria_menina@34; *cestinho_bebe@58,36x1.15; v:UM BEBÊ NO RIO] Imagina colocar o seu *bebê* num cestinho, na beira do *rio*! [-mae<; _arbusto@32,18x1.25; >princesa@80.susto; !:UM BEBÊ!; som boing] E quem encontra? Logo a *filha do Faraó*! [-cestinho_bebe; princesa.segura:bebe; -arbusto; miria_menina@52.fala; fala miria_menina:Quer que eu chame alguém?; limpa; g:MOISÉS] A irmã, esperta, oferece ajuda... e chama a própria *mãe* dele pra cuidar!"
  },
  {
   "ref": "Êx 3",
@@ -235,7 +235,7 @@
   "peso": 3,
   "fundo": "noite",
   "etiqueta": "Êxodo 12",
-  "roteiro": "[*porta_marcada@70,-4x1.25; <moises@28.mostra; v:A ÚLTIMA NOITE] A casa com a *marca* do cordeiro na porta seria *poupada*. [cena casa_noite; =homem@20.come:pao_chato; =menino@38.come:pao_chato; =mulher@62.come:pao_chato; =miria@80.cajado; =sandalias@50,26; b:COM PRESSA!] Todos comem de *pé*, sandália no pé e cajado na mão. [cena egito; <moises@80.cajado; <multidao@38x.88.festa; g:LIVRES!; !:430 ANOS!] E, depois de *quatrocentos e trinta* anos, o povo sai do *Egito*!"
+  "roteiro": "[*porta_marcada@70,-4x1.25; <moises@28.mostra; v:A ÚLTIMA NOITE] A casa com a *marca* do cordeiro na porta seria *poupada*. [cena casa_noite; =homem@20.come:pao_chato; =menino@38.come:pao_chato; =mulher@62.come:pao_chato; =miria@80.cajado; =sandalias@50,26; b:COM PRESSA!] Todos comem com *pressa*, de sandália no pé e cajado na mão. [cena egito; <moises@80.cajado; <multidao@38x.88.festa; g:LIVRES!; !:430 ANOS!] E, depois de *quatrocentos e trinta* anos, o povo sai do *Egito*!"
  },
  {
   "ref": "Êx 14",
@@ -522,7 +522,7 @@
   "peso": 2,
   "fundo": "palacio",
   "etiqueta": "1 Reis 10",
-  "roteiro": "[=salomao@80; <rainha_saba@46; <camelo&2@18,-20x.72; v:VEIO DE MUITO LONGE] A rainha de *Sabá* vem de longe, com camelos cheios de ouro e *perfume*. [*interroga@46,40x.8; *interroga#2@30,37x.6; limpa; a:SÓ PERGUNTA DIFÍCIL] Ela traz só perguntas *difíceis*... [salomao.fala; -interroga; -interroga#2; rainha_saba.susto; !:ACERTOU TODAS!] e Salomão responde *todas*! [rainha_saba.festa; fx brilhos; limpa; g:NEM A METADE!] E ela diz: não me contaram nem a *metade*!"
+  "roteiro": "[=salomao@80; <rainha_saba@46; <camelo&2@18,-20x.72; v:VEIO DE MUITO LONGE] A rainha de *Sabá* vem de longe, com camelos cheios de ouro e *perfume*. [*interroga@46,40x.8; *interroga#2@30,37x.6; limpa; a:PERGUNTA DIFÍCIL] E traz também perguntas *difíceis*... [salomao.fala; -interroga; -interroga#2; rainha_saba.susto; !:ACERTOU TODAS!] e Salomão responde *todas*! [rainha_saba.festa; fx brilhos; limpa; g:NEM A METADE!] E ela diz: não me contaram nem a *metade*!"
  },
  {
   "ref": "1Rs 17",
@@ -704,7 +704,7 @@
   "peso": 2,
   "fundo": "noite",
   "etiqueta": "Salmo 8",
-  "roteiro": "[=davi@30.cima; fx estrelas; v:QUEM SOU EU?] Davi olha pro céu: a *lua*, as estrelas... [*planeta@18,31x.42; *planeta#2@52,36x.26; davi.confuso; limpa; a:TÃO PEQUENO!] e pergunta: se tu fizeste tudo *isso*, quem sou eu pra você lembrar de mim? [davi.carrega:coroa; <ovelha@56; >boi@80,-8; ~passaro@62,44; fx brilhos davi; limpa; g:COROADO DE HONRA] Mas Deus dá *honra* pra gente, e deixa tudo nas nossas mãos: ovelha, boi, *passarinho*!"
+  "roteiro": "[=davi@30.cima; fx estrelas; v:QUEM SOU EU?] Davi olha pro céu: a *lua*, as estrelas... [*planeta@48,33x.42; davi.confuso; limpa; a:TÃO PEQUENO!] e pergunta: se tu fizeste tudo *isso*, quem sou eu, pra te *lembrares* de mim? [davi.carrega:coroa; <ovelha@56; >boi@80,-8; ~passaro@62,44; fx brilhos davi; limpa; g:COROADO DE HONRA] Mas Deus dá *honra* pra gente, e deixa tudo nas nossas mãos: ovelha, boi, *passarinho*!"
  },
  {
   "ref": "Sl 19",
@@ -1502,7 +1502,7 @@
   "peso": 2,
   "fundo": "jardim",
   "etiqueta": "Gálatas 5",
-  "roteiro": "[=arvore_fruto@50,-14x1.5; =menina@22; v:O FRUTO DO ESPÍRITO] O Espírito dá *fruto*. Quer ver? [menina.festa; lista:AMOR/ALEGRIA/PAZ/PACIÊNCIA/BONDADE; item+] Amor, [item+] *alegria*, [item+] paz, [item+; item+] paciência, *bondade*... [limpa; lista:FIDELIDADE/MANSIDÃO/DOMÍNIO PRÓPRIO; item+; >menino@80.festa] *fidelidade*, [item+] mansidão [item+] e domínio *próprio*! [fx brilhos arvore_fruto; fx confete; limpa; g:CONTRA ISSO NÃO TEM LEI] E contra isso, diz Paulo, não tem *lei* nenhuma!"
+  "roteiro": "[=arvore_fruto@50,-14x1.5; =menina@22; v:O FRUTO DO ESPÍRITO] O Espírito dá *fruto*. Quer ver? [menina.festa; lista:AMOR/ALEGRIA/PAZ/PACIÊNCIA/AMABILIDADE/BONDADE; item+] Amor, [item+] *alegria*, [item+] paz, [item+] paciência, [item+] amabilidade, [item+] *bondade*... [limpa; lista:FIDELIDADE/MANSIDÃO/DOMÍNIO PRÓPRIO; item+; >menino@80.festa] *fidelidade*, [item+] mansidão [item+] e domínio *próprio*! [fx brilhos arvore_fruto; fx confete; limpa; g:CONTRA ISSO NÃO TEM LEI] E contra isso, diz Paulo, não tem *lei* nenhuma!"
  },
  {
   "ref": "Ef 6",

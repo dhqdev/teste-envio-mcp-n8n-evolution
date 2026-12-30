@@ -32,7 +32,7 @@ P: palacio_egito | [=jose_egito@66.chora; =irmaos_jose@26x.8.medo; v:PENSA COMIG
 
 # a 9 | VIVER / PELA FÉ | voo | Gn 50; Hc 3; Hb 11; Hb 12; Is 6; Is 9; Is 11
 A: campo_seco | [=habacuque@50.louvor; =figueira_seca@18,-14x1.1; =cerca@82,-6; fx notas] Imagina *cantar* com o curral vazio, [cena templo; =isaias@30.medo; =serafim@54,-50x.85.oferece:brasa; som fogo .5; !:TSSS!] uma *brasa* encostando na boca [cena jardim; =leao@26; =menino@50.festa; =cordeiro@74,10; fx coracoes] e uma criança *guiando* um leão!
-P: campo_seco | [=habacuque@50.triste; =figueira_seca@18,-14x1.1; v:PENSA COMIGO] Pensa comigo: Habacuque faz as contas. [listax:FIGO/UVA/AZEITONA/OVELHA; item+] Figo? Nada. [item+] Uva? *Nada*. [item+; item+] Curral *vazio*... [limpa; habacuque.louvor; fx notas; !:MESMO ASSIM!] E ele: *mesmo assim*, eu vou me alegrar no Senhor! [@@; a:E VOCÊ?] Qual é o *mesmo assim* da sua vida?
+P: campo_seco | [=habacuque@50.triste; =figueira_seca@18,-14x1.1; v:PENSA COMIGO] Pensa comigo: Habacuque faz as contas. [listax:FIGO/UVA/AZEITONA/OVELHA; item+] Figo? Nada. [item+] Uva? *Nada*. [item+; item+] Curral *vazio*... [limpa; habacuque.louvor; fx notas; !:MESMO ASSIM!] E ele: *mesmo assim*, eu vou me alegrar no Senhor! [@@; a:E VOCÊ?] Qual é o seu *mesmo assim*, hoje?
 
 # a 10 | NÃO / TENHA MEDO | esperanca | Is 35; Is 40; Is 43; Is 49; Is 53; Is 55; Jr 1
 A: deserto | [=cacto@86,-14; *flor_verm@16,8x1.4; *flor@34,-6x1.2; *lirio@50,14x1.1; *flor_azul@68,-4x1.3; fx petalas] Imagina um *deserto* virando jardim, [cena campo; =homem@50.anda; fx fogo; som fogo .6] passar pelo *fogo* sem se queimar [cena mercado; =mesa_farta@64,14x1.2; =povo@26x.8.festa; !:DE GRAÇA!] e comida boa, de *graça*!

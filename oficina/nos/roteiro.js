@@ -4,9 +4,10 @@ const semanas = $('📚 Ler as semanas').all().map(i => i.json);
 const cenas = Object.fromEntries($('🖼️ Ler as cenas').all().map(i => [i.json.ref, i.json]));
 // só o que é falado: tira as deixas entre [colchetes] e os *asteriscos* das palavras em destaque
 const falado = t => t.replace(/\[[^\]]*\]/g, ' ').replace(/[*{}]/g, '').replace(/\s+/g, ' ').replace(/ ([,.!?;:])/g, '$1').trim();
-const feitos = $('📒 Ler o que já foi feito').all().map(i => i.json), saida = [];
+const feitos = $('📒 Ler o que já foi feito').all().map(i => i.json), hoje = $now.setZone('America/Sao_Paulo').toFormat('dd/MM/yyyy'), saida = [];
 for (const { json: p } of $('📅 Qual é a semana?').all()) {
-  if (!p.testando && feitos.some(f => f.plano === p.plano && Number(f.semana) === p.semana && f.link)) continue; // já foi feito hoje mais cedo
+  // às 10h10 pula o plano que já ficou pronto às 8h10 (os testes não contam)
+  if (!p.testando && feitos.some(f => f.plano === p.plano && Number(f.semana) === p.semana && f.link && String(f.quando).startsWith(hoje) && !/teste/.test(f.quando))) continue;
   const s = semanas.find(x => x.plano === p.plano && Number(x.semana) === p.semana);
   if (!s) throw new Error(`Não achei a semana ${p.semana} do plano ${p.plano} em dados/video-semanas.json`);
   const refs = String(s.cenas).split(';').map(x => x.trim()).filter(Boolean), faltam = refs.filter(r => !cenas[r]);

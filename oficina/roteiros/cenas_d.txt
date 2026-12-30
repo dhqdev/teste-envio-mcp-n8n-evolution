@@ -2,7 +2,7 @@
 [*broto@34,-6x2.2; _homem@72; v:NA BEIRA DO RIO] Imagina uma *árvore* plantada na beira do rio. [-broto; *arvore_fruto@34,-14x1.4; fx brilhos arvore_fruto; som vupt; limpa; a:FRUTO NA HORA CERTA] Dá *fruto* na hora certa, e a folha nem murcha! [homem.le; b:DE DIA E DE NOITE] Assim é quem pensa na palavra de Deus dia e *noite*. [fx vento; fx folhas; limpa; y:O MAU? VIRA PALHA] E o mau? É *palha*: o vento leva.
 
 # Sl 8 | 2 | noite
-[=davi@30.cima; fx estrelas; v:QUEM SOU EU?] Davi olha pro céu: a *lua*, as estrelas... [*planeta@18,31x.42; *planeta#2@52,36x.26; davi.confuso; limpa; a:TÃO PEQUENO!] e pergunta: se tu fizeste tudo *isso*, quem sou eu pra você lembrar de mim? [davi.carrega:coroa; <ovelha@56; >boi@80,-8; ~passaro@62,44; fx brilhos davi; limpa; g:COROADO DE HONRA] Mas Deus dá *honra* pra gente, e deixa tudo nas nossas mãos: ovelha, boi, *passarinho*!
+[=davi@30.cima; fx estrelas; v:QUEM SOU EU?] Davi olha pro céu: a *lua*, as estrelas... [*planeta@48,33x.42; davi.confuso; limpa; a:TÃO PEQUENO!] e pergunta: se tu fizeste tudo *isso*, quem sou eu, pra te *lembrares* de mim? [davi.carrega:coroa; <ovelha@56; >boi@80,-8; ~passaro@62,44; fx brilhos davi; limpa; g:COROADO DE HONRA] Mas Deus dá *honra* pra gente, e deixa tudo nas nossas mãos: ovelha, boi, *passarinho*!
 
 # Sl 19 | 2 | campo
 [*sol@22,34x1.2; =davi@50.cima; v:O CÉU FALA!] O céu *fala*... sem dizer uma palavra! [sol@84,30; ~nuvem@30,30; limpa; a:O SOL CORRE!] O *sol* sai feliz, como um atleta, e corre de uma ponta à outra. [davi@34.mostra:rolo; *mel@62,2x1.2; ~abelha@76,52; limpa; b:MAIS DOCE QUE MEL] E a palavra de Deus? É mais *doce* que o mel, [*bau@86,2x.9; fx brilhos bau; g:MELHOR QUE OURO] e vale mais que muito *ouro*!

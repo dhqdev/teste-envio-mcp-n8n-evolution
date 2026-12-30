@@ -71,7 +71,7 @@ Leituras dos dias 9 a 15: Jó 5–10 · Jó 11–16 · Jó 17–23 · Jó 24–3
 - **Jó 38**: Do meio da tempestade, Deus responde Jó. E com perguntas! Onde você estava quando eu criei a terra? Você amarra as estrelas? Dá comida pra leoa e pro corvo?
 - **Jó 42**: No fim, Jó ora pelos amigos que acusaram ele. E Deus dá o dobro de tudo o que ele tinha! Mais dez filhos, e vida longa pra ver os netos e os bisnetos!
 - **Êxodo 1**: A família de setenta pessoas virou uma multidão! Com medo deles, o novo Faraó faz todos de escravos. E manda matar os meninos! Mas duas parteiras desobedecem e salvam os bebês.
-- **Êxodo 2**: Imagina colocar o seu bebê num cestinho, no meio do rio! E quem encontra? Logo a filha do Faraó! A irmã, esperta, oferece ajuda... e chama a própria mãe dele pra cuidar!
+- **Êxodo 2**: Imagina colocar o seu bebê num cestinho, na beira do rio! E quem encontra? Logo a filha do Faraó! A irmã, esperta, oferece ajuda... e chama a própria mãe dele pra cuidar!
 - **Êxodo 3**: Moisés vê um arbusto em chamas que não se queima! Chega perto, e ouve o próprio nome. Tire as sandálias: este chão é santo! E Deus manda ele voltar pro Egito, pra libertar o povo.
 - **Êxodo 7**: Na frente do Faraó, Arão joga a vara no chão... e ela vira uma serpente! Os magos do rei fazem igual... mas a de Arão engole todas as outras!
 - **Pergunta**: Pensa comigo: Jó perdeu tudo e encheu Deus de perguntas. E Deus respondeu com... mais perguntas! No fim, Jó diz: agora os meus olhos te viram. E você, o que perguntaria pra Deus?
@@ -91,7 +91,7 @@ Leituras dos dias 16 a 22: Êxodo 8–14 · Êxodo 15–21 · Êxodo 22–28 · 
 
 - **Abertura**: Imagina rã pulando até na cama do rei, um mar que vira corredor e pão caindo do céu! Isso tudo está na leitura desta semana! E hoje o grupo vai ser aberto pra falar sobre ela. Vamos relembrar?
 - **Êxodo 8**: Imagina acordar com rã na cama, rã no forno, rã em cima de você! O Faraó promete soltar o povo... mas as rãs somem, e ele muda de ideia.
-- **Êxodo 12**: A casa com a marca do cordeiro na porta seria poupada. Todos comem de pé, sandália no pé e cajado na mão. E, depois de quatrocentos e trinta anos, o povo sai do Egito!
+- **Êxodo 12**: A casa com a marca do cordeiro na porta seria poupada. Todos comem com pressa, de sandália no pé e cajado na mão. E, depois de quatrocentos e trinta anos, o povo sai do Egito!
 - **Êxodo 14**: Na frente, o mar. Atrás, o exército do Faraó! E agora? Moisés estende a mão, e o mar se abre! O povo passa a pé, com parede de água dos dois lados!
 - **Êxodo 16**: No deserto, acabou a comida. De manhã, o chão aparece coberto de pão! O povo pergunta: o que é isso? E o nome fica maná. Teve maná por quarenta anos!
 - **Êxodo 17**: Com as mãos de Moisés levantadas, Israel vence a batalha. Mas ele cansa, abaixa os braços, e o povo começa a perder! Aí Arão e Hur seguram os braços dele até o pôr do sol.
@@ -211,7 +211,7 @@ Leituras dos dias 51 a 57: 2 Samuel 22–24; Salmos 1–4 · Salmos 5–11 · Sa
 - **Abertura**: Imagina uma árvore que nunca murcha, um céu que fala sem usar palavra e uma mesa pronta na frente do inimigo! Tudo isso a gente leu nesta semana! E hoje o grupo vai ser aberto pra gente conversar. Bora lembrar?
 - **2 Samuel 22**: Depois de tanta guerra, Davi canta: o Senhor é a minha rocha, o meu escudo, a luz no meio da minha escuridão! Com o meu Deus, eu até pulo muralhas!
 - **Salmo 1**: Imagina uma árvore plantada na beira do rio. Dá fruto na hora certa, e a folha nem murcha! Assim é quem pensa na palavra de Deus dia e noite. E o mau? É palha: o vento leva.
-- **Salmo 8**: Davi olha pro céu: a lua, as estrelas... e pergunta: se tu fizeste tudo isso, quem sou eu pra você lembrar de mim? Mas Deus dá honra pra gente, e deixa tudo nas nossas mãos: ovelha, boi, passarinho!
+- **Salmo 8**: Davi olha pro céu: a lua, as estrelas... e pergunta: se tu fizeste tudo isso, quem sou eu, pra te lembrares de mim? Mas Deus dá honra pra gente, e deixa tudo nas nossas mãos: ovelha, boi, passarinho!
 - **Salmo 19**: O céu fala... sem dizer uma palavra! O sol sai feliz, como um atleta, e corre de uma ponta à outra. E a palavra de Deus? É mais doce que o mel, e vale mais que muito ouro!
 - **Salmo 23**: Davi, que cuidava de ovelhas, se imagina uma ovelha: o Senhor é o meu pastor! Me leva pra água tranquila... e, no vale escuro, não tenho medo: tu estás comigo! Ainda prepara uma mesa, com o copo transbordando!
 - **Salmo 27**: O Senhor é a minha luz: vou ter medo de quem? Nem se um exército me cercar! Só um pedido: morar na casa do Senhor todo dia. E, se até pai e mãe me deixarem, ele me acolhe!
@@ -281,7 +281,7 @@ Leituras dos dias 72 a 78: Salmos 137–143 · Salmos 144–150 · 1 Reis 1–6 
 - **Salmo 139**: Deus sabe quando eu sento, quando eu levanto, e até a palavra que eu ainda não falei! Se eu subir ao céu, tu estás lá. E no fundo do mar? Também! Tu me formaste na barriga da minha mãe!
 - **Salmo 150**: O último salmo é só festa! Trombeta, harpa, tambor e dança! E ele termina assim: tudo que respira... louve ao Senhor!
 - **1 Reis 3**: Num sonho, Deus diz pra Salomão: peça o que quiser! Riqueza? Não: sabedoria! E já precisa usar: duas mães brigando por um bebê! A verdadeira é a que abre mão dele, pra ele viver.
-- **1 Reis 10**: A rainha de Sabá vem de longe, com camelos cheios de ouro e perfume. Ela traz só perguntas difíceis... e Salomão responde todas! E ela diz: não me contaram nem a metade!
+- **1 Reis 10**: A rainha de Sabá vem de longe, com camelos cheios de ouro e perfume. E traz também perguntas difíceis... e Salomão responde todas! E ela diz: não me contaram nem a metade!
 - **1 Reis 17**: Na seca, quem leva pão e carne pro profeta Elias? Corvos! De manhã e de tarde! Depois, uma viúva divide com ele o último punhado de farinha... e a farinha não acaba mais!
 - **1 Reis 18**: De um lado, quatrocentos e cinquenta profetas de Baal. Do outro, só Elias! Eles gritam e dançam o dia inteiro... e nada acontece. Elias ainda molha a lenha três vezes, ora, e desce fogo do céu!
 - **1 Reis 19**: Elias foge e se esconde numa caverna. Vem um vento que racha pedra, um terremoto, um fogo... e Deus não estava em nenhum deles. Aí vem uma voz bem baixinha. E era Deus!
@@ -569,7 +569,7 @@ Leituras dos dias 156 a 162: Atos 6–12 · Atos 13–19 · Atos 20–26 · Atos
 - **Atos 27**: Catorze dias de tempestade, sem ver sol nem estrela. E Paulo: coragem! Um anjo me disse que ninguém vai morrer! O navio se arrebenta... e os duzentos e setenta e seis chegam vivos na praia!
 - **Atos 28**: Na praia, Paulo pega lenha pro fogo, e uma cobra gruda na mão dele! Ele sacode no fogo, e nada acontece. Depois cura os doentes da ilha. E, preso em Roma, continua falando de Jesus, sem ninguém impedir!
 - **Tiago 3**: Um freio pequeno vira um cavalo inteiro. Um leme pequeno vira um navio. Uma faísca, e queima a floresta toda! Assim é a língua: pequenininha, mas dela sai bênção... e sai maldição.
-- **Gálatas 5**: O Espírito dá fruto. Quer ver? Amor, alegria, paz, paciência, bondade... fidelidade, mansidão e domínio próprio! E contra isso, diz Paulo, não tem lei nenhuma!
+- **Gálatas 5**: O Espírito dá fruto. Quer ver? Amor, alegria, paz, paciência, amabilidade, bondade... fidelidade, mansidão e domínio próprio! E contra isso, diz Paulo, não tem lei nenhuma!
 - **Pergunta**: Pensa comigo: meia-noite, costas machucadas, pés presos... e Paulo e Silas cantando! E a Bíblia conta um detalhe: os outros presos estavam ouvindo. Quem está ouvindo você, nos dias difíceis?
 - **Final**: O grupo está aberto, e todo mundo pode falar! Qual dessas histórias você quer comentar primeiro?
 
