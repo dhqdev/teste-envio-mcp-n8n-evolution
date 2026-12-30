@@ -1,0 +1,103 @@
+# a 1 | DE AGEU / ATÉ ATOS | sol | Ag 1; Am 5; Ap 1; Ap 5; Ap 21; At 2; At 9; At 12
+A: aldeia | [=homem@42.oferece:saco; *moeda@53,62; *moeda#2@55,70x.8; som tic] Imagina guardar dinheiro em saco *furado*, [cena sala; =discipulos@50.susto; *chama@30,46x.7; *chama#2@44,43x.7; *chama#3@58,46x.7; *chama#4@71,44x.7; fx vento; som vento .6] *fogo* pousando na cabeça de gente [cena nova_jerusalem; =joao_velho@22.susto; fx luz; fx brilhos; som brilho; !:UAU!] e uma cidade *descendo* do céu!
+P: obras | [=templo_ruina@72,-20x1.1; =ageu@26.fala; v:PENSA COMIGO] Pensa comigo: o povo morava em casa *bonita*, e a casa de Deus estava em *ruínas*. [ageu.aponta; fala ageu:Pensem bem!] E Ageu avisa: pensem bem no *caminho* de vocês! [@@; a:E VOCÊ?] Na *sua* vida, o que está sempre ficando pra depois?
+
+# a 2 | O MAIOR / É O AMOR | jardim | At 27; At 28; Ct 8; 1Co 9; 1Co 12; 1Co 13; 1Co 15; 2Co 4
+A: praia | [=barco@88,-60x.7; =marinheiro@26.festa; =paulo@48.festa; =soldado@70.festa; fx ondas; !:276 VIVOS!] Imagina um navio *quebrado* e todo mundo vivo, [cena rio; =noivo@40.abraca; =noiva@56.abracae; fx coracoes; som riacho .4] um amor que nem o *rio* apaga [cena papel; ~pe@34,48x1.4; ~mao@68,44x1.4; som pop] e um *pé* reclamando que não é mão!
+P: papel | [=olho@32,44x1.3; =mao@68,44x1.3; v:PENSA COMIGO] Pensa comigo: o olho não pode falar pra *mão*: não preciso de você! [~orelha@50,61x1.1; som pop] E a parte que parece mais *fraca*? Paulo diz que ela é *necessária*. [@@; a:E VOCÊ?] Quem é a parte do corpo que quase ninguém *vê*, mas faz muita falta?
+
+# a 3 | REIS, HERÓIS / E CANÇÕES | viola | 1Cr 4; 1Cr 11; 1Cr 16; 1Cr 21; 1Cr 29; 2Cr 5; 2Cr 10; 2Cr 20
+A: campo | [=jabez@50.ora; fx luz jabez] Imagina uma oração *curtinha* que entrou pra história, [cena caverna; =davi@50.oferece:jarro_agua; =homem@20.susto; =homem2@82.susto; !:DERRAMOU!] um rei que *derrama* a água que pediu [cena campo; =cantores@50.louvor; =soldados@86,-30x.7; fx notas; som coro .5] e cantores na *frente* do exército!
+P: palacio | [=anciaos@18x.8; =roboao@50.pensa; =moco@78; =homem2@92,-10; v:PENSA COMIGO] Pensa comigo: Roboão vira rei e pede *conselho*. [anciaos.fala] Os mais velhos: seja *gentil*. [moco.bravo; homem2.bravo] Os amigos: seja *duro*! [roboao.bravo; anciaos.triste; fx treme; som trovao .5; !:RACHOU!] Ele ouve os amigos... e o reino *racha*. [@@; a:E VOCÊ?] De quem *você* ouve conselho?
+
+# a 4 | FIÉIS / LONGE DE CASA | heroi | 2Cr 34; Dn 1; Dn 2; Dn 3; Dn 5; Dn 6; Dt 6
+A: templo | [=sacerdote@50.mostra:rolo; fx poeira; fx brilhos sacerdote] Imagina achar um livro *perdido* dentro do templo, [cena palacio_babilonia; =belsazar@20.susto; *escrita@50,40x.85; som magia .5] uma mão escrevendo na *parede* [cena fornalha; =tres_jovens@36.anda; =anjo@78; fx luz; som fogo .5; !:4?!] e *quatro* no fogo, onde entraram três!
+P: casa | [=daniel@28.ora; =soldado@80.bravo; v:PENSA COMIGO] Pensa comigo: Daniel sabia que orar podia custar a *vida*. [lista:DE MANHÃ/DE TARDE/DE NOITE; item+; item+; item+; fx luz daniel; soldado.susto] E foi pra janela orar, três vezes por dia, como *sempre* fazia. [@@; a:E VOCÊ?] O que você faz todo dia, e *nada* faz você parar?
+
+# a 5 | TEMPO / DE ESCOLHER | leve | Dt 30; Ec 3; Ef 6; Ed 3; Et 2; Et 4; Et 5; Et 6
+A: batalha | [=soldado@50.espada; fx brilhos soldado] Imagina vestir a *armadura* de Deus, [cena obras; =criancas@24.festa; =anciaos@76.chora; fx confete; som festa .4] uma festa com gente rindo e *chorando* junto [cena casa_noite; =assuero@50.cansado; ~estrelas@50,40; !:SEM SONO!] e um rei que perde o *sono*!
+P: palacio | [=assuero@40.le; =hama@82,-6.mau; v:PENSA COMIGO] Pensa comigo: numa noite, o rei perde o sono, manda ler um livro e acha o nome de *Mardoqueu*. [hama.bravo; som trovao .4] Justo na noite em que Hamã planejava *matar* ele! [@@; *interroga@50,37x.9; a:COINCIDÊNCIA?] O livro de Ester nem *fala* o nome de Deus. Foi *coincidência*?
+
+# a 6 | DO CESTINHO / AO MAR ABERTO | praia | Êx 2; Êx 3; Êx 8; Êx 12; Êx 14; Êx 16; Êx 32; Ez 4
+A: nilo | [=cestinho_bebe@52,34x2; =miria_menina@18,-6.susto; som ondas .4] Imagina um bebê escondido num *cestinho*, [cena palacio_egito; =farao@50.susto; =ra&3@20,20; ^ra#2&3@80,24; som boing .5; !:CROAC!] *rã* por todo lado [cena praia; =mar_aberto@54,-10x1.02; =moises@16.cajadoalto; som ondas .6; !:ABRIU!] e *parede* feita de mar!
+P: praia | [=povo@46.medo; =moises@80; <egipcios@14,-40x.75.corre; v:PENSA COMIGO] Pensa comigo: na frente, o *mar*. Atrás, o *exército*. [moises.cajadoalto; fala moises:Não tenham medo!] E Moisés diz: não tenham medo, fiquem *firmes*! [cena praia; =mar_aberto@54,-10x1.02; =moises@16.cajadoalto; <multidao@58,18x.7; som ondas .6] Aí o mar *abre*. [@@; a:E VOCÊ?] Qual é o *mar* na sua frente, hoje?
+
+# a 7 | DO OSSO SECO / À ALEGRIA | natural | Ez 11; Ez 34; Ez 37; Ez 47; Fm 1; Fp 4; Gl 5
+A: campo_seco | [=ossos@28,-10x1.2.treme; =ossos#2!@74,14x1.3.treme; =ezequiel@50,-24.susto; som tic; !:CLEC CLEC!] Imagina um vale de *ossos* que se levantam, [cena rio; =ezequiel@36.festa; ~peixe@66,62; fx ondas; som riacho .5] um rio que faz tudo *viver* [cena casa; =filemom@68.le:carta; =onesimo@36.medo] e uma carta que muda a vida de um *fugitivo*!
+P: campo_seco | [=ossos@24,-10x1.1; =ossos#2!@78,14x1.2; =ezequiel@50,-20.pensa; v:PENSA COMIGO] Pensa comigo: Deus mostra um vale de ossos *secos* e pergunta: será que eles podem *viver*? [ezequiel.cima; fala ezequiel:Tu é que sabes!] E Ezequiel: Senhor, *tu* é que sabes! [@@; a:E VOCÊ?] O que parece *seco* na sua vida, e você ainda está perguntando?
+
+# a 8 | A FAMÍLIA / DA PROMESSA | ukulele | Gn 1; Gn 3; Gn 7; Gn 22; Gn 28; Gn 37; Gn 41; Gn 45
+A: mar | [=arca@50,20x1.25; ~pomba_ramo@84,40; som ondas .4] Imagina um *zoológico* dentro de um barco, [cena nilo; =vaca_magra@30x1.2; =vaca!@72x1.1.susto; !:NHAC!] vaca magra *engolindo* vaca gorda [cena palacio_egito; =jose_egito@62.festa; =irmaos_jose@26x.8.susto; !:SOU EU!] e um irmão sumido que virou *governador*!
+P: palacio_egito | [=jose_egito@66.chora; =irmaos_jose@26x.8.medo; v:PENSA COMIGO] Pensa comigo: José foi *vendido* pelos irmãos. Anos depois, eles aparecem com *fome*. [jose_egito.abencoa; irmaos_jose.festa; fx coracoes] E ele diz: foi Deus que me mandou na frente, pra *salvar* vidas. [@@; a:E VOCÊ?] Que coisa *ruim* da sua história acabou virando caminho?
+
+# a 9 | VIVER / PELA FÉ | voo | Gn 50; Hc 3; Hb 11; Hb 12; Is 6; Is 9; Is 11
+A: campo_seco | [=habacuque@50.louvor; =figueira_seca@18,-14x1.1; =cerca@82,-6; fx notas] Imagina *cantar* com o curral vazio, [cena templo; =isaias@30.medo; =serafim@54,-50x.85.oferece:brasa; som fogo .5; !:TSSS!] uma *brasa* encostando na boca [cena jardim; =leao@26; =menino@50.festa; =cordeiro@74,10; fx coracoes] e uma criança *guiando* um leão!
+P: campo_seco | [=habacuque@50.triste; =figueira_seca@18,-14x1.1; v:PENSA COMIGO] Pensa comigo: Habacuque faz as contas. [listax:FIGO/UVA/AZEITONA/OVELHA; item+] Figo? Nada. [item+] Uva? *Nada*. [item+; item+] Curral *vazio*... [limpa; habacuque.louvor; fx notas; !:MESMO ASSIM!] E ele: *mesmo assim*, eu vou me alegrar no Senhor! [@@; a:E VOCÊ?] Qual é o *mesmo assim* da sua vida?
+
+# a 10 | NÃO / TENHA MEDO | esperanca | Is 35; Is 40; Is 43; Is 49; Is 53; Is 55; Jr 1
+A: deserto | [=cacto@86,-14; *flor_verm@16,8x1.4; *flor@34,-6x1.2; *lirio@50,14x1.1; *flor_azul@68,-4x1.3; fx petalas] Imagina um *deserto* virando jardim, [cena campo; =homem@50.anda; fx fogo; som fogo .6] passar pelo *fogo* sem se queimar [cena mercado; =mesa_farta@64,14x1.2; =povo@26x.8.festa; !:DE GRAÇA!] e comida boa, de *graça*!
+P: aldeia | [=moco@50.medo; fx luz; v:PENSA COMIGO] Pensa comigo: Deus chama Jeremias, e ele diz: não sei *falar*, eu sou só um *menino*! [moco.susto; fx brilhos moco; g:EU ESTOU COM VOCÊ] E Deus responde: não diga isso, eu estou *com você*! [@@; a:EU SOU SÓ...] E você, como termina essa frase: ah, mas eu sou *só*...
+
+# a 11 | ESPERANÇA / NO APERTO | caminho | Jr 18; Jr 29; Jr 32; Jr 36; Jr 38; Jó 1; Jó 2
+A: cisterna | [=jeremias@50.cima; =lama@50,22x1.2; =corda@58,60] Imagina ser puxado da *lama* com corda e pano velho, [cena casa; =baruque@50.escreve; fx brilhos baruque; !:DE NOVO!] um livro queimado, escrito *de novo* [cena campo_seco; =jo@24.triste; =amigos_jo@66.triste; !:SHHH...] e três amigos *calados* por sete dias!
+P: palacio | [=rei@78; =ebede@34.fala; v:PENSA COMIGO] Pensa comigo: Jeremias afundando na lama, e *quem* vai falar com o rei? Ebede-Meleque, um *estrangeiro*. [cena cisterna; =jeremias@50.cima; =lama@50,22x1.2; ~corda@58,60; g:CORDA E PANO] Ele leva corda e até *pano*, pra não machucar. [@@; a:E VOCÊ?] Quem já foi um Ebede-Meleque pra *você*?
+
+# a 12 | DO LIVRO DE JÓ / AO DE JOÃO | graca | Jó 19; Jó 38; Jó 42; Jo 3; Jo 4; Jo 9; Jo 11; Jo 13
+A: campo | [=jo@50.susto; fx vento; som vento .6] Imagina Deus perguntando quem *trancou* o mar, [cena aldeia; =jesus@38.lava; =lama@50,24x.6; =bartimeu@62; som pop; !:LAMA?!] *lama* no olho pra voltar a ver [cena sala; =jesus@30.lava; =bacia@48,10; =pedro@66.susto; =joao@84,-12] e o Mestre lavando *pé*!
+P: campo_seco | [=poco@76,-10; =jarro@56,10x1.1; =samaritana@28.corre; v:PENSA COMIGO] Pensa comigo: a samaritana larga o *jarro* e corre pra contar: venham *ver*! [cena aldeia; =bartimeu@50.festa; fx luz] O cego só sabe dizer *uma* coisa: eu era cego, e agora eu vejo! [@@; a:E VOCÊ?] Se você tivesse uma frase *só* pra contar o que Jesus fez, qual seria?
+
+# a 13 | CORAGEM, / DEUS VAI JUNTO | brinca | Jo 20; Jo 21; Jn 1; Jn 2; Js 6; Js 10; Jz 4; Jz 7
+A: praia | [=jesus_vivo@26; =pedro@66.festa; =fogueira@46,14; =peixe@46,57x.8] Imagina *café da manhã* de peixe com Jesus, [cena deserto; =muralha_caindo@50,-70x1.45; =povo@50,18.festa; fx treme; fx poeira muralha_caindo; som trovao .6; !:CAIU!] uma muralha que cai no *grito* [cena campo; =palmeira@40,-24x1.3; =debora@48.fala; =povo@82x.75] e uma *juíza* debaixo da palmeira!
+P: acampamento_noite | [=gideao@20.susto; =multidao@66x.85; v:PENSA COMIGO] Pensa comigo: Gideão junta *trinta e dois mil* homens, e Deus diz: é gente *demais*! [-multidao>; <trezentos@64.segura:tocha; gideao.confuso; !:SÓ 300!] Sobram *trezentos*, com trombeta, jarro e tocha. [@@; a:POR QUE MENOS?] Por que será que Deus quis *menos*?
+
+# a 14 | DE SANSÃO / ATÉ BELÉM | filhote | Jz 14; Jz 16; Lm 3; Lv 16; Lv 19; Lc 1; Lc 2
+A: vinha | [=sansao@28.susto; =mel@64x1.4; ~abelha@52,50; ~abelha#2@80,46x.9] Imagina *mel* dentro de um leão, [cena noite; =pastores@28.susto; =anjos@58,-240x.9; fx estrelas; fx notas; som coro .5] um céu cheio de anjos *cantando* [cena estabulo; =maria@34.feliz; =jose_nt@68; =berco@50,10; =bebe/berco; fx coracoes] e um Rei dormindo numa *manjedoura*!
+P: campo | [=moises@50.fala; v:PENSA COMIGO] Pensa comigo: Levítico manda amar o próximo como a você *mesmo*. E mostra como: [lista:ESPIGA PRO POBRE/RESPEITO AO IDOSO/AMOR AO DE FORA; item+] deixe *espiga* pro pobre, [item+] respeite os *mais velhos*, [item+] ame o *estrangeiro*. [@@; a:E VOCÊ?] Qual desses três está mais perto de você *hoje*?
+
+# a 15 | JESUS PARA / E CUIDA | alegre | Lc 10; Lc 15; Lc 19; Mc 2; Mc 4; Mc 6; Mt 2; Mt 7
+A: telhado | [=homem@30.martela; =homem2@56,-10.martela; som baque .5; fx poeira] Imagina abrir um *telhado* por causa de um amigo, [cena campo; =jesus@14.oferece:pao; =multidao@68,-10x.85.festa; =menino@33,22.oferece:cesto; !:5 MIL!] cinco pães pra *cinco mil* homens [cena festa; =pai@42.abraca; =filho@58.abracae; fx confete; som festa .4] e uma *festa* pro filho que voltou!
+P: telhado | [=homem@30.martela; =homem2@56,-10.martela; fx poeira; som baque .4; v:PENSA COMIGO] Pensa comigo: quatro amigos *quebram* o telhado, [cena casa; =jesus@24; ^esteira@54,8; ^paralitico/esteira; som vupt] só pra deixar um homem na frente de *Jesus*. [jesus.fala; -esteira; paralitico@58.pula; fx confete] E ele sai *andando*! [@@; a:E VOCÊ?] Quem já *carregou* você até Jesus?
+
+# a 16 | ELE VIVE, / E O MURO SOBE | emocao | Mt 14; Mt 19; Mt 21; Mt 26; Mt 27; Mt 28; Ne 4; Ne 8
+A: tempestade | [=jesus@50.anda; fx ondas; fx vento; som ondas .5] Imagina andar por cima da *onda*, [cena templo; =cortina_azul@36,-580x1.2; =cortina_azul#2@64,-580x1.2; cortina_azul@12; cortina_azul#2@88; fx treme; som trovao .5; !:RASGOU!] uma cortina que *rasga* sozinha [cena obras; =neemias@24.espada; =construtores@64.martela; som baque .4] e um muro subindo com a *espada* do lado!
+P: obras | [=neemias@24.martela; =construtores@54.martela; >raposa@86; fala raposa:Até eu derrubo!; v:PENSA COMIGO] Pensa comigo: riram do muro de Neemias: até uma *raposa* derruba! [-raposa>; neemias.ora] Ele *ora*, e continua construindo. [neemias.festa; construtores.festa; fx confete; g:52 DIAS!] Em cinquenta e dois dias, *pronto*! [@@; a:E VOCÊ?] O que *você* está construindo, mesmo com gente rindo?
+
+# a 17 | OLHE / PRA CIMA | fazenda | Nm 6; Nm 13; Nm 17; Nm 20; Nm 21; Nm 22; Os 2
+A: deserto | [=moises@24.cajado; =rocha_agua@64,4x1.1; som riacho .6] Imagina água saindo da *pedra*, [cena tabernaculo; =arao@28.susto; *vara_florida@62,6x1.25; fx petalas; som brilho .6; !:BROTOU!] um pau seco que dá *flor* [cena estrada; =balaao@22.susto; =jumento!@64; fala jumento:Ei!; som boing] e uma jumenta que *reclama* do dono!
+P: deserto | [=povo@50.susto; <serpente@16,24; >serpente#2@88,28x.8; v:PENSA COMIGO] Pensa comigo: cobra pra todo lado, e Deus manda fazer uma de *bronze*, bem no alto. [-serpente<; -serpente#2>; povo@24.cima; *serpente_bronze@64,-10x1.15; fx luz serpente_bronze; g:OLHOU, VIVEU!] Quem foi mordido só precisava *olhar*. Só isso! [@@; a:SÓ OLHAR?] Por que será que era tão *simples*?
+
+# a 18 | PASSOS / DE SABEDORIA | rosa | Os 11; 1Pe 5; Pv 3; Pv 6; Pv 15; Pv 17; Pv 22
+A: campo | [=papai@36; =menino@56.anda; fx coracoes] Imagina um pai ensinando o filho a *andar*, [cena campo; =formiga@58x2.4; =moco@22.dorme; !:ACORDA!] uma *formiga* dando aula [cena casa; =homem@28.bravo; =mulher@70.abencoa; homem.feliz; fx coracoes] e uma palavra calma que *apaga* a raiva!
+P: casa | [=homem@56.triste; v:PENSA COMIGO] Pensa comigo: Provérbios diz que o *amigo* ama o tempo todo, [<homem2@40.abraca; homem.abracae; fx coracoes] e que, na hora do *aperto*, nasce um irmão. [homem.rindo; homem2.rindo; fx notas; !:BOM REMÉDIO!] E coração alegre é um bom *remédio*! [@@; a:E VOCÊ?] Pra quem *você* foi remédio nesta semana?
+
+# a 19 | O SENHOR / É MEU PASTOR | harpa | Pv 30; Pv 31; Sl 1; Sl 8; Sl 19; Sl 23; Sl 27
+A: palacio | [=trono@44,-10; =lagartixa@70,16x1.9; !:OI, REI!] Imagina *lagartixa* morando em palácio, [cena noite; =davi@50.cima; fx estrelas; som magia .4] estrelas feitas com a *ponta dos dedos* [cena campo; =filisteus@84,-60x.62.bravo; =mesa_farta@54,16x1.2; =davi@20.festa; !:BORA COMER!] e uma mesa pronta na frente do *inimigo*!
+P: noite | [=davi@50.cima; fx estrelas; v:PENSA COMIGO] Pensa comigo: Davi olha a lua, as estrelas, e pergunta: quem é a *gente*, pra Deus se lembrar de nós? [cena campo; =pastor1@24.cajado; =ovelha@56; fx coracoes; g:O MEU PASTOR] E depois diz: o Senhor é o *meu* pastor. [@@; a:E VOCÊ?] Quando foi que *você* sentiu esse cuidado?
+
+# a 20 | SEDE / DE DEUS | lago | Sl 40; Sl 42; Sl 46; Sl 51; Sl 57; Sl 63; Sl 73
+A: cisterna | [=davi@50.festa; =lama@50,22x1.2; fx notas] Imagina sair de um poço de *lama* cantando, [cena mar; =monte@60,60x1.1; monte@60,120; fx ondas; fx treme; som trovao .5; !:TCHIBUM!] montanha caindo no *mar* [cena caverna; =davi@50.toca; fx notas; som harpa .5] e *louvor* dentro da caverna!
+P: campo_seco | [=homem@50.triste; v:PENSA COMIGO] Pensa comigo: no Salmo quarenta e dois, a pessoa conversa com a própria *alma*: [homem.fala; fala homem:Alma, por que essa tristeza?] por que você está tão *triste*? [homem.cima; fx luz; g:ESPERA EM DEUS!] *Espera* em Deus! [@@; a:E VOCÊ?] Se você falasse com a *sua* alma hoje, o que diria pra ela?
+
+# a 21 | DEBAIXO / DAS ASAS | piano | Sl 84; Sl 90; Sl 91; Sl 103; Sl 107; Sl 119; Sl 121
+A: templo | [=ninho@50,-6x1.7; ~passaro@50,58; som passaros .5] Imagina um *passarinho* morando na casa de Deus, [cena papel; ~calendario@34,44x1.4; ~relogio@70,44x1.5; som tic] mil anos passando feito *um dia* [cena noite; =homem@46.anda:lampada; fx luz homem] e uma *lâmpada* só pro seu pé!
+P: deserto | [=viajante@50.cansado; v:PENSA COMIGO] Pensa comigo: o Salmo cento e sete conta quatro *histórias*: [lista:PERDIDOS/PRESOS/DOENTES/NA TEMPESTADE; item+] gente perdida, [item+] *presa*, [item+] doente [item+] e na *tempestade*. [limpa; viajante.cima; fx luz; !:DEUS OUVIU!] Os quatro gritam pra Deus, e os quatro são *ouvidos*. [@@; a:E VOCÊ?] Qual dessas quatro parece a *sua*?
+
+# a 22 | TUDO O QUE / RESPIRA LOUVE | sol | Sl 126; Sl 133; Sl 137; Sl 139; Sl 150; 1Rs 3; 1Rs 10
+A: babilonia | [=povo@26x.88.triste; =arvore@76,-130x1.7; =harpa@66,-96x1.15; =harpa#2@86,-90x1.05] Imagina *harpa* pendurada em árvore, [cena palacio; =salomao@80; =rainha_saba@46; =camelo@16,-20x.8; *interroga@46,39x.9] uma rainha que viaja só pra fazer *pergunta* [cena campo; =povo@50.louvor; =leao@13,14x.8; =ovelha@88,14; ~passaro@24,42; ~passaro2@78,40; fx notas; som coro .5] e tudo o que respira *cantando*!
+P: babilonia | [=povo@26x.88.triste; =arvore@76,-130x1.7; =harpa@66,-96x1.15; =harpa#2@86,-90x1.05; v:PENSA COMIGO] Pensa comigo: longe de casa, o povo pendura a *harpa*: como *cantar* aqui? [cena jerusalem; =povo@50.rindo; fx confete; fx notas; som festa .4] Na volta, a boca se enche de *riso*, e parece até sonho! [@@; a:E VOCÊ?] E hoje, a *sua* harpa está pendurada ou tocando?
+
+# a 23 | ELIAS / E ELISEU | travessa | 1Rs 17; 1Rs 18; 1Rs 19; 2Rs 2; 2Rs 4; 2Rs 5; 2Rs 6; Rm 8
+A: rio | [=elias@28.senta; ~corvo_pao@64,43x1.4] Imagina *corvo* trazendo o almoço, [cena jordao; =naama@50,-6.lava; fx ondas; som ondas .5; !:7 VEZES!] um general mergulhando *sete vezes* [cena rio; =eliseu@24.festa; *machado@62,40x1.3; som pop; !:BOIOU!] e um machado que *boia*!
+P: caverna | [=elias@50.medo; fx vento; som vento .6; v:PENSA COMIGO] Pensa comigo: passa um *vento* forte, [fx treme; som trovao .5] um terremoto, [fx fogo] um *fogo*... e Deus não estava neles. [fx -fogo; fx -vento; elias.cima; fx luz; g:VOZ BAIXINHA] Depois, uma voz bem *baixinha*. [@@; a:E VOCÊ?] No meio de tanto *barulho*, como você faz pra ouvir Deus?
+
+# a 24 | DEUS OLHA / O CORAÇÃO | natural | Rm 12; Rt 2; 1Sm 1; 1Sm 3; 1Sm 10; 1Sm 16; 1Sm 17; 1Sm 24
+A: tabernaculo | [=samuel_menino@50.susto; fx luz samuel_menino; !:SAMUEL!] Imagina uma voz chamando no *escuro*, [cena acampamento; =saul@51,4.medo; =saco@36,20x1.4; =saco#2@64,16x1.5; !:SUMIU!] um rei escondido na *bagagem* [cena batalha; =davi@24.gira; =golias@72; som vupt; !:ZUM!] e um menino contra um *gigante*!
+P: belem | [=samuel@20.pensa; =homem@58x1.12; =homem2@78,-10; v:PENSA COMIGO] Pensa comigo: Samuel olha pro irmão *mais alto* de Davi e pensa: é esse! [samuel.confuso; fx luz; !:NÃO É ELE!] E Deus diz: vocês olham a *aparência*. Eu olho o *coração*. [@@; *coracao@57,37x.9; a:E VOCÊ?] Olhando pro *seu* coração agora, o que Deus vê?
+
+# a 25 | UM LUGAR / NA MESA DO REI | jardim | 2Sm 6; 2Sm 9; 2Sm 12; 2Sm 18; Sf 3; 1Ts 5; Tg 3
+A: jerusalem | [=davi_rei@56.danca; =povo@18x.72.festa; fx notas; fx confete; som festa .4] Imagina um rei *dançando* na rua, [cena floresta; =carvalho@56,-110x1.75; =absalao@56,-96.susto; som boing; !:PRESO!] um príncipe pendurado na *árvore* [cena floresta; =brasa@50,8x1.4; fx fogo; fx incendio; som fogo .8; !:PEGOU FOGO!] e uma faísca que queima a *floresta* toda!
+P: palacio | [=davi_rei@24.fala; =mefibosete@70.medo; v:PENSA COMIGO] Pensa comigo: Mefibosete não podia *andar*, e se chamava de cachorro *morto*. [cena palacio; =mesa_farta@50,14x1.25; =davi_rei@20.festa; =mefibosete@80.festa; fx coracoes] E o rei Davi diz: você vai comer na *minha mesa*, todo dia! [@@; a:E VOCÊ?] Quem *você* podia chamar pra sua mesa nesta semana?
+
+# a 26 | ATÉ A LINHA / DE CHEGADA | alegre | 1Tm 4; 1Tm 6; 2Tm 1; 2Tm 4; Zc 3; Zc 4; Zc 9
+A: igreja | [=idoso@22.cruza; =timoteo@50.medo; =idosa@80.cruza] Imagina um jovem líder no meio dos *mais velhos*, [cena templo; =anjo@24; =sacerdote@56.festa; fx brilhos sacerdote; som brilho .6; !:TROCOU!] roupa suja trocada por roupa de *festa* [cena jerusalem; =jumento@44; =jesus/jumento.acena; =povo@82x.8.festa; fx folhas] e um Rei num *jumentinho*!
+P: obras | [=zorobabel@34.martela; =pedra&3@66,12; v:PENSA COMIGO] Pensa comigo: Zacarias fala do dia das *coisas pequenas*. [cena festa; =turma@50,-6.festa; fx confete; som festa .5; !:CHEGAMOS!] E olha só: um *pouquinho* por dia, e a gente chegou ao fim da *Bíblia inteira*! [@@; a:E VOCÊ?] De tudo o que você leu, qual história vai *levar* pra vida?

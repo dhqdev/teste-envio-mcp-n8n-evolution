@@ -10,9 +10,16 @@ const ABRE = [
   "[cena sala; =vovo@22.acena; =menino_hoje@40; =papai@60.acena; =menina_hoje@80; *celular@50,39x.85; g:HOJE O GRUPO ABRE] Foi isso que a gente *leu* nesta semana! E hoje o grupo vai ser *aberto*, pra todo mundo conversar. [vovo.festa; papai.festa; menino_hoje.festa; menina_hoje.festa; ~balao1@20,41x.85; ~balao2@80,39x.85] *Bora* lá?",
   "[cena festa; =vovozinho@20.acena; =moca_hoje@40.acena; =jovem_hoje@60.acena; =mamae@80.acena; *biblia_aberta@50,-330x1.2; g:HOJE O GRUPO ABRE] Isso tudo está na leitura desta *semana*! E hoje o grupo vai ser *aberto* pra falar sobre ela. [vovozinho.festa; moca_hoje.festa; jovem_hoje.festa; mamae.festa; ~balao1@18,40x.85; ~balao2@84,38x.85; !:SE PREPARA!] Vamos *relembrar*?"
 ];
+// quem aparece pensando na hora da pergunta: no roteiro da semana isso é escrito como @@
+const QUEM = [
+  "cena sala; =turma@50,-6.pensa; ~balao1@20,41; ~balao3@80,39",
+  "cena casa; =vovo@20.pensa; =menino_hoje@40.pensa; =mamae@60.pensa; =papai@81.pensa; ~balao2@28,41; ~balao1@74,39",
+  "cena campo; =jovem_hoje@24.pensa; =moca_hoje@46.pensa; =vovozinho@70.pensa; =menina_hoje@88.pensa; ~balao3@34,41; ~balao2@80,39",
+  "cena sala; =papai@20.pensa; =menina_hoje@39.pensa; =vovo@60.pensa; =jovem_hoje@81.pensa; ~balao1@30,41; ~balao2@72,39"
+];
 const cenas = {}; for (const f of arqs('cenas_')) for (const { cab: [ref, peso, fundo], corpo } of blocos(f)) { if (cenas[ref]) console.error('repetida:', ref); cenas[ref] = { ref, peso: +peso, fundo, etiqueta: etiqueta(ref), roteiro: corpo.join(' ') }; }
 const semanas = []; for (const f of arqs('semanas_')) for (const { cab: [id, titulo, musica, lista], corpo } of blocos(f)) { const [pl, n] = id.split(' '), T = titulo.split('/').map(q => q.trim()), pega = k => { const l = corpo.find(q => q.startsWith(k + ':')); if (!l) { console.error(id, 'sem', k); return { fundo: 'campo', roteiro: '' }; } const m = l.slice(2).match(/^\s*(\w+)\s*\|\s*(.*)$/); return { fundo: m[1], roteiro: m[2] }; };
   const A = pega('A'), Pq = pega('P'), i = +n + (pl === 'a' ? 2 : 0), cart = `v:${T[0]}; ${T[1] ? 'a:' + T[1] : ''}`.replace(/; $/, '');
-  semanas.push({ plano: pl === 'c' ? 'cronologica' : 'alfabetica', semana: +n, titulo: T.join(' '), musica, cenas: lista.split(';').map(q => q.trim()).filter(Boolean), abertura: { ref: 'ABERTURA', fundo: A.fundo, etiqueta: 'Resumo da semana ' + n, roteiro: A.roteiro.replace('[', `[${cart}; `) + ' ' + ABRE[i % 4] }, pergunta: { ref: 'PERGUNTA', fundo: Pq.fundo, etiqueta: 'Pergunta da semana', roteiro: Pq.roteiro }, final: 'FINAL ' + (i % 4 + 1) }); }
+  const gancho = A.roteiro.replace('[', `[${cart}; `); semanas.push({ gancho, plano: pl === 'c' ? 'cronologica' : 'alfabetica', semana: +n, titulo: T.join(' '), musica, cenas: lista.split(';').map(q => q.trim()).filter(Boolean), abertura: { ref: 'ABERTURA', fundo: A.fundo, etiqueta: 'Resumo da semana ' + n, roteiro: gancho + ' ' + ABRE[i % 4] }, pergunta: { ref: 'PERGUNTA', fundo: Pq.fundo, etiqueta: 'Pergunta da semana', roteiro: Pq.roteiro.replace('@@', QUEM[i % 4]) }, final: 'FINAL ' + (i % 4 + 1) }); }
 const lista = s => [s.abertura, ...s.cenas.map(r => cenas[r] || (console.error('FALTA', r, 'na semana', s.plano, s.semana), null)).filter(Boolean), s.pergunta, cenas[s.final] || cenas['FINAL 1']];
 module.exports = { cenas, semanas, lista, blocos, arqs, etiqueta, LIVRO, P };

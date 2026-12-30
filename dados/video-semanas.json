@@ -1,5 +1,6 @@
 [
  {
+  "gancho": "[v:DO COMEÇO DE TUDO; a:ATÉ JOSÉ; =noe@17.acena; =abraao@39,-22.acena; =jose@62.acena; =jo@84,-22.acena] Imagina um *barco gigante*, [*arca@20,-318x.46] uma escada até o *céu* [*escada@51,-300x.36] e um irmão vendido por *vinte moedas*! [*moedas@82,-330x1.25; fx brilhos; jose.susto]",
   "plano": "cronologica",
   "semana": 1,
   "titulo": "DO COMEÇO DE TUDO ATÉ JOSÉ",
@@ -18,5 +19,1076 @@
    "roteiro": "[=jose_egito@50; =irmao1@20; =irmao2@80; v:PENSA COMIGO] Agora pensa comigo: [jose_egito.triste; irmao1.bravo; irmao2.bravo; ^moedas@50,30x1.1] José foi *vendido* pelos irmãos, [-moedas; jose_egito.oferece:pao; irmao1.festa; irmao2.festa; *cesto@34,20x.9; *cesto#2@66,20x.9] e depois salvou todos eles da *fome*. [jose_egito.pensa; irmao1.pensa; irmao2.pensa; ~balao3@22,42; ~balao3#2@78,40; a:E VOCÊ?] No lugar dele, o que *você* faria?"
   },
   "final": "FINAL 2"
+ },
+ {
+  "gancho": "[v:JÓ PERGUNTA; a:DEUS RESPONDE; =jo@50.susto; fx vento; som vento .6] Imagina Deus falando do meio de um *redemoinho*, [cena nilo; =cestinho_bebe@52,34x2; =miria_menina@18,-6.susto; som ondas .4; !:BOIANDO!] um bebê boiando num *cestinho* [cena montes; =sarca@68,4x1.3; =moises@28.susto; fx brilhos sarca; som fogo .6; !:NÃO QUEIMA!] e um arbusto que pega fogo e *não queima*!",
+  "plano": "cronologica",
+  "semana": 2,
+  "titulo": "JÓ PERGUNTA DEUS RESPONDE",
+  "musica": "natural",
+  "cenas": "Jó 19; Jó 38; Jó 42; Êx 1; Êx 2; Êx 3; Êx 7",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "campo",
+   "etiqueta": "Resumo da semana 2",
+   "roteiro": "[v:JÓ PERGUNTA; a:DEUS RESPONDE; =jo@50.susto; fx vento; som vento .6] Imagina Deus falando do meio de um *redemoinho*, [cena nilo; =cestinho_bebe@52,34x2; =miria_menina@18,-6.susto; som ondas .4; !:BOIANDO!] um bebê boiando num *cestinho* [cena montes; =sarca@68,4x1.3; =moises@28.susto; fx brilhos sarca; som fogo .6; !:NÃO QUEIMA!] e um arbusto que pega fogo e *não queima*! [cena sala; =vovo@22.acena; =menino_hoje@40; =papai@60.acena; =menina_hoje@80; *celular@50,39x.85; g:HOJE O GRUPO ABRE] Foi isso que a gente *leu* nesta semana! E hoje o grupo vai ser *aberto*, pra todo mundo conversar. [vovo.festa; papai.festa; menino_hoje.festa; menina_hoje.festa; ~balao1@20,41x.85; ~balao2@80,39x.85] *Bora* lá?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "campo_seco",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=jo@50.triste; v:PENSA COMIGO] Pensa comigo: Jó perdeu *tudo* e encheu Deus de perguntas. [fx vento; jo.susto; *interroga@22,42x.9; *interroga#2@78,40] E Deus respondeu com... mais *perguntas*! [fx -vento; -interroga; -interroga#2; jo.adora; fx luz] No fim, Jó diz: agora os meus olhos te *viram*. [cena campo; =jovem_hoje@24.pensa; =moca_hoje@46.pensa; =vovozinho@70.pensa; =menina_hoje@88.pensa; ~balao3@34,41; ~balao2@80,39; a:E VOCÊ?] E você, o que *perguntaria* pra Deus?"
+  },
+  "final": "FINAL 3"
+ },
+ {
+  "gancho": "[v:DO EGITO; a:PRO DESERTO; =farao@50.susto; =ra&3@20,20; ^ra#2&3@80,24; som boing .5] Imagina *rã* pulando até na cama do rei, [cena praia; =mar_aberto@54,-10x1.02; =moises@16.cajadoalto; som ondas .5; !:ABRIU!] um mar que vira *corredor* [cena acampamento; =povo@50.susto; fx mana; som magia .4; !:É PÃO!] e pão caindo do *céu*!",
+  "plano": "cronologica",
+  "semana": 3,
+  "titulo": "DO EGITO PRO DESERTO",
+  "musica": "praia",
+  "cenas": "Êx 8; Êx 12; Êx 14; Êx 16; Êx 17; Êx 20; Êx 32; Êx 40",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "palacio_egito",
+   "etiqueta": "Resumo da semana 3",
+   "roteiro": "[v:DO EGITO; a:PRO DESERTO; =farao@50.susto; =ra&3@20,20; ^ra#2&3@80,24; som boing .5] Imagina *rã* pulando até na cama do rei, [cena praia; =mar_aberto@54,-10x1.02; =moises@16.cajadoalto; som ondas .5; !:ABRIU!] um mar que vira *corredor* [cena acampamento; =povo@50.susto; fx mana; som magia .4; !:É PÃO!] e pão caindo do *céu*! [cena festa; =vovozinho@20.acena; =moca_hoje@40.acena; =jovem_hoje@60.acena; =mamae@80.acena; *biblia_aberta@50,-330x1.2; g:HOJE O GRUPO ABRE] Isso tudo está na leitura desta *semana*! E hoje o grupo vai ser *aberto* pra falar sobre ela. [vovozinho.festa; moca_hoje.festa; jovem_hoje.festa; mamae.festa; ~balao1@18,40x.85; ~balao2@84,38x.85; !:SE PREPARA!] Vamos *relembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "montes",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=moises@50,-30.louvor; =soldados@16,34x.75; =filisteus@86,34x.75; v:PENSA COMIGO] Pensa comigo: até Moisés *cansou*. [moises.cansado; soldados.medo; filisteus.festa] Ele abaixava os braços, e o povo *perdia*. [<arao@34,-24.louvor; >hur@66,-24.louvor; moises.louvor; soldados.festa; filisteus.medo] Aí Arão e Hur ficaram do lado dele, *segurando*, até o sol se pôr. [cena sala; =papai@20.pensa; =menina_hoje@39.pensa; =vovo@60.pensa; =jovem_hoje@81.pensa; ~balao1@30,41; ~balao2@72,39; a:E VOCÊ?] Quando *você* cansa, quem segura os seus braços?"
+  },
+  "final": "FINAL 4"
+ },
+ {
+  "gancho": "[v:NO DESERTO; a:COM DEUS; <espia1@20; <espia2@82; =cacho@51,-30x1.9] Imagina uma uva que precisa de *dois homens* pra carregar, [cena tabernaculo; =arao@28.susto; *vara_florida@62,6x1.25; fx petalas; som brilho .6; !:BROTOU!] um pedaço de pau que dá *flor* [cena estrada; =balaao@22.susto; =jumento!@64; fala jumento:Ei!; som boing] e uma jumenta que *fala*!",
+  "plano": "cronologica",
+  "semana": 4,
+  "titulo": "NO DESERTO COM DEUS",
+  "musica": "fazenda",
+  "cenas": "Lv 16; Lv 19; Nm 13; Nm 17; Nm 20; Nm 21; Nm 22",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "vinha",
+   "etiqueta": "Resumo da semana 4",
+   "roteiro": "[v:NO DESERTO; a:COM DEUS; <espia1@20; <espia2@82; =cacho@51,-30x1.9] Imagina uma uva que precisa de *dois homens* pra carregar, [cena tabernaculo; =arao@28.susto; *vara_florida@62,6x1.25; fx petalas; som brilho .6; !:BROTOU!] um pedaço de pau que dá *flor* [cena estrada; =balaao@22.susto; =jumento!@64; fala jumento:Ei!; som boing] e uma jumenta que *fala*! [cena sala; =turma@50,-6; *celular@50,40x.9; ~balao1@20,37x.9; ~balao2@80,35x.9; g:HOJE O GRUPO ABRE] Tudo isso a gente *leu* nesta semana! E hoje o grupo vai ser *aberto* pra gente conversar. [turma.festa; !:BORA LEMBRAR?] Bora *lembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "montes",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=espias@26.medo; =golias@78x.92; v:PENSA COMIGO] Pensa comigo: doze homens viram a *mesma* terra. Dez disseram: tem *gigante*! [-golias>; <josue@56.festa; <calebe@78.festa; fx luz] Dois disseram: a gente *consegue*! [cena sala; =turma@50,-6.pensa; ~balao1@20,41; ~balao3@80,39; a:GIGANTE OU UVA?] Mesma terra, duas histórias. E você, o que enxerga *primeiro*?"
+  },
+  "final": "FINAL 1"
+ },
+ {
+  "gancho": "[v:ATRAVESSANDO; a:O JORDÃO; =raabe@62.medo; =espias@24,-10x.9.medo; !:SHHH!] Imagina espiões escondidos no *terraço*, [cena jordao; =sacerdote@28; =arca_alianca@50; =sacerdote#2@72; fx ondas; som ondas .5; !:PAROU!] um rio que *para* de correr [cena deserto; =muralha_caindo@50,-70x1.45; =povo@50,18.festa; fx treme; fx poeira muralha_caindo; som trovao .6; !:CAIU!] e uma muralha que cai com um *grito*!",
+  "plano": "cronologica",
+  "semana": 5,
+  "titulo": "ATRAVESSANDO O JORDÃO",
+  "musica": "leve",
+  "cenas": "Nm 35; Dt 6; Dt 30; Dt 34; Js 2; Js 3; Js 6; Js 9",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "casa_noite",
+   "etiqueta": "Resumo da semana 5",
+   "roteiro": "[v:ATRAVESSANDO; a:O JORDÃO; =raabe@62.medo; =espias@24,-10x.9.medo; !:SHHH!] Imagina espiões escondidos no *terraço*, [cena jordao; =sacerdote@28; =arca_alianca@50; =sacerdote#2@72; fx ondas; som ondas .5; !:PAROU!] um rio que *para* de correr [cena deserto; =muralha_caindo@50,-70x1.45; =povo@50,18.festa; fx treme; fx poeira muralha_caindo; som trovao .6; !:CAIU!] e uma muralha que cai com um *grito*! [cena festa; =turma@50,-6.acena; *calendario@50,39.5x1.05; g:HOJE O GRUPO ABRE] Tudo isso estava na nossa *leitura*! E, como hoje é sábado, o grupo vai ser *aberto* pra conversa. [turma.festa; ~balao1@18,44x.8; ~balao2@84,42x.8; !:VEM VER!] Vem *relembrar* comigo!"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "campo",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=moises@50.fala; v:PENSA COMIGO] Pensa comigo: Moisés disse pro povo: na sua frente estão a *vida* e a morte. [moises.cima; fx luz; !:ESCOLHA A VIDA!] *Escolha* a vida! [cena casa_noite; =raabe@60.medo; =espias@24,-10x.9.medo] E Raabe *arriscou* tudo pra esconder dois espias. [cena casa; =vovo@20.pensa; =menino_hoje@40.pensa; =mamae@60.pensa; =papai@81.pensa; ~balao2@28,41; ~balao1@74,39; a:E VOCÊ?] Qual foi a escolha mais *corajosa* que você já fez?"
+  },
+  "final": "FINAL 2"
+ },
+ {
+  "gancho": "[v:JUÍZES, RUTE; a:E SAMUEL; =josue@24.apontae; =soldados@62x.85.susto; *sol@76,40x.95] Imagina o *sol* parado no meio do céu, [cena acampamento_noite; =gideao@18.sopra; =trezentos@62.segura:tocha; *cacos@44,34x1.3; som baque .6; !:CRÁS!] trezentos homens quebrando *jarro* [cena tabernaculo; =samuel_menino@50.susto; fx luz samuel_menino; !:SAMUEL!] e uma voz chamando um menino de *noite*!",
+  "plano": "cronologica",
+  "semana": 6,
+  "titulo": "JUÍZES, RUTE E SAMUEL",
+  "musica": "brinca",
+  "cenas": "Js 10; Jz 4; Jz 7; Jz 14; Jz 16; Rt 2; 1Sm 1; 1Sm 3",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "batalha",
+   "etiqueta": "Resumo da semana 6",
+   "roteiro": "[v:JUÍZES, RUTE; a:E SAMUEL; =josue@24.apontae; =soldados@62x.85.susto; *sol@76,40x.95] Imagina o *sol* parado no meio do céu, [cena acampamento_noite; =gideao@18.sopra; =trezentos@62.segura:tocha; *cacos@44,34x1.3; som baque .6; !:CRÁS!] trezentos homens quebrando *jarro* [cena tabernaculo; =samuel_menino@50.susto; fx luz samuel_menino; !:SAMUEL!] e uma voz chamando um menino de *noite*! [cena sala; =vovo@22.acena; =menino_hoje@40; =papai@60.acena; =menina_hoje@80; *celular@50,39x.85; g:HOJE O GRUPO ABRE] Foi isso que a gente *leu* nesta semana! E hoje o grupo vai ser *aberto*, pra todo mundo conversar. [vovo.festa; papai.festa; menino_hoje.festa; menina_hoje.festa; ~balao1@20,41x.85; ~balao2@80,39x.85] *Bora* lá?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "campo",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=gideao@20.confuso; v:PENSA COMIGO] Pensa comigo: *Gideão* era o menor da casa dele. [_rute@50.carrega:feixe; som pop] *Rute*, uma estrangeira catando espiga. [_samuel_menino@80.ora; som pop] *Samuel*, só um menino. [gideao.festa; rute.festa; samuel_menino.festa; fx luz; fx confete; g:DEUS USOU OS TRÊS] E Deus *usou* os três! [cena campo; =jovem_hoje@24.pensa; =moca_hoje@46.pensa; =vovozinho@70.pensa; =menina_hoje@88.pensa; ~balao3@34,41; ~balao2@80,39; a:E VOCÊ?] Com qual deles *você* se parece hoje?"
+  },
+  "final": "FINAL 3"
+ },
+ {
+  "gancho": "[v:DE SAUL; a:ATÉ DAVI; =saul@51,4.medo; =saco@36,20x1.4; =saco#2@64,16x1.5] Imagina um rei escondido no meio da *bagagem*, [cena batalha; =davi@24.gira; =golias@72; som vupt; !:ZUM!] um gigante contra *uma pedrinha* [cena jerusalem; =davi_rei@56.danca; =povo@18x.72.festa; fx notas; fx confete; som festa .4] e um rei *dançando* no meio da rua!",
+  "plano": "cronologica",
+  "semana": 7,
+  "titulo": "DE SAUL ATÉ DAVI",
+  "musica": "heroi",
+  "cenas": "1Sm 10; 1Sm 16; 1Sm 17; 1Sm 24; 2Sm 6; 2Sm 9; 2Sm 12; 2Sm 18",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "acampamento",
+   "etiqueta": "Resumo da semana 7",
+   "roteiro": "[v:DE SAUL; a:ATÉ DAVI; =saul@51,4.medo; =saco@36,20x1.4; =saco#2@64,16x1.5] Imagina um rei escondido no meio da *bagagem*, [cena batalha; =davi@24.gira; =golias@72; som vupt; !:ZUM!] um gigante contra *uma pedrinha* [cena jerusalem; =davi_rei@56.danca; =povo@18x.72.festa; fx notas; fx confete; som festa .4] e um rei *dançando* no meio da rua! [cena festa; =vovozinho@20.acena; =moca_hoje@40.acena; =jovem_hoje@60.acena; =mamae@80.acena; *biblia_aberta@50,-330x1.2; g:HOJE O GRUPO ABRE] Isso tudo está na leitura desta *semana*! E hoje o grupo vai ser *aberto* pra falar sobre ela. [vovozinho.festa; moca_hoje.festa; jovem_hoje.festa; mamae.festa; ~balao1@18,40x.85; ~balao2@84,38x.85; !:SE PREPARA!] Vamos *relembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "caverna",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=saul@74; =davi@22.medo; v:PENSA COMIGO] Pensa comigo: o rei Saul queria *matar* Davi. E entra sozinho, bem na caverna onde Davi está *escondido*! [davi@56.pega; som tic; !:SHHH!] Davi chega perto... e corta só um *pedaço* da capa. [davi@38.pensa; saul@120; ~balao1@38,40; a:E VOCÊ?] No lugar dele, com o *inimigo* na mão, o que você faria?"
+  },
+  "final": "FINAL 4"
+ },
+ {
+  "gancho": "[v:CANTANDO; a:COM DAVI; =arvore_fruto@50,-14x1.6; fx brilhos] Imagina uma árvore que *nunca* murcha, [cena campo; =davi@50.cima; *sol@22,40x1.1; som brilho .5] um céu que *fala* sem usar palavra [cena campo; =filisteus@84,-60x.62.bravo; =mesa_farta@54,16x1.2; =davi@20.festa; !:BORA COMER!] e uma mesa pronta na frente do *inimigo*!",
+  "plano": "cronologica",
+  "semana": 8,
+  "titulo": "CANTANDO COM DAVI",
+  "musica": "harpa",
+  "cenas": "2Sm 22; Sl 1; Sl 8; Sl 19; Sl 23; Sl 27; Sl 42",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "rio",
+   "etiqueta": "Resumo da semana 8",
+   "roteiro": "[v:CANTANDO; a:COM DAVI; =arvore_fruto@50,-14x1.6; fx brilhos] Imagina uma árvore que *nunca* murcha, [cena campo; =davi@50.cima; *sol@22,40x1.1; som brilho .5] um céu que *fala* sem usar palavra [cena campo; =filisteus@84,-60x.62.bravo; =mesa_farta@54,16x1.2; =davi@20.festa; !:BORA COMER!] e uma mesa pronta na frente do *inimigo*! [cena sala; =turma@50,-6; *celular@50,40x.9; ~balao1@20,37x.9; ~balao2@80,35x.9; g:HOJE O GRUPO ABRE] Tudo isso a gente *leu* nesta semana! E hoje o grupo vai ser *aberto* pra gente conversar. [turma.festa; !:BORA LEMBRAR?] Bora *lembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "trevas",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=pastor1@30.cajadoalto; =ovelha@56; v:PENSA COMIGO] Pensa comigo: no Salmo vinte e três, Davi passa pelo vale *escuro* sem medo, porque não está *sozinho*. [cena rio; =corca@30; =homem@72.cima] No quarenta e dois, a alma tem *sede* de Deus, feito corça atrás de água. [cena sala; =turma@50,-6.pensa; ~balao1@20,41; ~balao3@80,39; a:E VOCÊ?] Qual desses salmos parece *seu*, hoje?"
+  },
+  "final": "FINAL 1"
+ },
+ {
+  "gancho": "[v:SALMOS; a:PRA TODA HORA; =davi@50.toca; fx notas; som harpa .5] Já pensou em *cantar* escondido numa caverna, [cena templo; =homem@50.festa; *calendario@80,50x.85; !:1 VALE 1000!] trocar mil dias por *um só* [cena campo; =davi_rei@50.ora; *coracao@50,38x1.3; fx coracoes] e pedir pra Deus um *coração* novo?",
+  "plano": "cronologica",
+  "semana": 9,
+  "titulo": "SALMOS PRA TODA HORA",
+  "musica": "graca",
+  "cenas": "Sl 46; Sl 51; Sl 57; Sl 63; Sl 73; Sl 84; Sl 90",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "caverna",
+   "etiqueta": "Resumo da semana 9",
+   "roteiro": "[v:SALMOS; a:PRA TODA HORA; =davi@50.toca; fx notas; som harpa .5] Já pensou em *cantar* escondido numa caverna, [cena templo; =homem@50.festa; *calendario@80,50x.85; !:1 VALE 1000!] trocar mil dias por *um só* [cena campo; =davi_rei@50.ora; *coracao@50,38x1.3; fx coracoes] e pedir pra Deus um *coração* novo? [cena festa; =turma@50,-6.acena; *calendario@50,39.5x1.05; g:HOJE O GRUPO ABRE] Tudo isso estava na nossa *leitura*! E, como hoje é sábado, o grupo vai ser *aberto* pra conversa. [turma.festa; ~balao1@18,44x.8; ~balao2@84,42x.8; !:VEM VER!] Vem *relembrar* comigo!"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "campo",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=homem@26.pensa; =rico@74.festa; =moedas@88,20; v:PENSA COMIGO] Pensa comigo: no Salmo setenta e três, Asafe vê gente má se dando *bem* e quase tropeça: por quê? [cena templo; =homem@50.cima; fx luz; som brilho .5] Aí ele entra na casa de Deus... e *entende*. [cena casa; =vovo@20.pensa; =menino_hoje@40.pensa; =mamae@60.pensa; =papai@81.pensa; ~balao2@28,41; ~balao1@74,39; a:E VOCÊ?] O que já fez *você* perguntar: por quê, Senhor?"
+  },
+  "final": "FINAL 2"
+ },
+ {
+  "gancho": "[v:DE ONDE VEM; a:O SOCORRO; =homem@50.feliz; =aguia@50,47x1.6] Já se imaginou embaixo de *asas* enormes, [cena montes; =homem@50.festa; =nuvem_escura@50,40x1.3; nuvem_escura@130,36; som vupt] com os erros jogados pra *longe* [cena deserto_noite; =viajante@46.dorme; =fogueira@78,6; fx estrelas] e com alguém que *nunca* cochila cuidando de você?",
+  "plano": "cronologica",
+  "semana": 10,
+  "titulo": "DE ONDE VEM O SOCORRO",
+  "musica": "esperanca",
+  "cenas": "Sl 91; Sl 103; Sl 107; Sl 119; Sl 121; Sl 126; Sl 133",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "noite",
+   "etiqueta": "Resumo da semana 10",
+   "roteiro": "[v:DE ONDE VEM; a:O SOCORRO; =homem@50.feliz; =aguia@50,47x1.6] Já se imaginou embaixo de *asas* enormes, [cena montes; =homem@50.festa; =nuvem_escura@50,40x1.3; nuvem_escura@130,36; som vupt] com os erros jogados pra *longe* [cena deserto_noite; =viajante@46.dorme; =fogueira@78,6; fx estrelas] e com alguém que *nunca* cochila cuidando de você? [cena sala; =vovo@22.acena; =menino_hoje@40; =papai@60.acena; =menina_hoje@80; *celular@50,39x.85; g:HOJE O GRUPO ABRE] Foi isso que a gente *leu* nesta semana! E hoje o grupo vai ser *aberto*, pra todo mundo conversar. [vovo.festa; papai.festa; menino_hoje.festa; menina_hoje.festa; ~balao1@20,41x.85; ~balao2@80,39x.85] *Bora* lá?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "campo_seco",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[<homem@30.anda+chora:semente; v:PENSA COMIGO] Pensa comigo: no Salmo cento e vinte e seis, a pessoa planta *chorando*. [cena trigal; =homem@50.carrega:feixe; fx confete; g:VOLTA CANTANDO!] E volta *cantando*, com os braços cheios! [cena campo; =jovem_hoje@24.pensa; =moca_hoje@46.pensa; =vovozinho@70.pensa; =menina_hoje@88.pensa; ~balao3@34,41; ~balao2@80,39; a:E VOCÊ?] O que *você* está plantando agora, mesmo com lágrima no olho?"
+  },
+  "final": "FINAL 3"
+ },
+ {
+  "gancho": "[v:SALOMÃO; a:E ELIAS; =elias@28.senta; ~corvo_pao@64,43x1.4] Imagina *corvo* entregando comida, [cena montes; =elias@18.cima; =altar_pedra@58,-4x1.3; fx fogo altar_pedra; fx raio; som trovao .6; !:FOGO!] fogo do céu num altar *molhado* [cena campo; =formiga@58x2.4; =moco@22.dorme; !:ACORDA!] e uma formiga dando *aula*!",
+  "plano": "cronologica",
+  "semana": 11,
+  "titulo": "SALOMÃO E ELIAS",
+  "musica": "travessa",
+  "cenas": "Sl 139; Sl 150; 1Rs 3; 1Rs 10; 1Rs 17; 1Rs 18; 1Rs 19; Pv 6",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "rio",
+   "etiqueta": "Resumo da semana 11",
+   "roteiro": "[v:SALOMÃO; a:E ELIAS; =elias@28.senta; ~corvo_pao@64,43x1.4] Imagina *corvo* entregando comida, [cena montes; =elias@18.cima; =altar_pedra@58,-4x1.3; fx fogo altar_pedra; fx raio; som trovao .6; !:FOGO!] fogo do céu num altar *molhado* [cena campo; =formiga@58x2.4; =moco@22.dorme; !:ACORDA!] e uma formiga dando *aula*! [cena festa; =vovozinho@20.acena; =moca_hoje@40.acena; =jovem_hoje@60.acena; =mamae@80.acena; *biblia_aberta@50,-330x1.2; g:HOJE O GRUPO ABRE] Isso tudo está na leitura desta *semana*! E hoje o grupo vai ser *aberto* pra falar sobre ela. [vovozinho.festa; moca_hoje.festa; jovem_hoje.festa; mamae.festa; ~balao1@18,40x.85; ~balao2@84,38x.85; !:SE PREPARA!] Vamos *relembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "palacio",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=salomao@50.dorme; fx estrelas; v:PENSA COMIGO] Pensa comigo: num sonho, Deus diz pra Salomão: *pede* o que você quiser! [salomao.susto; *moedas@20,20x1.3; *coroa@82,10x1.4; som brilho .5] Dava pra pedir dinheiro, fama, vida *longa*... [-moedas; -coroa; salomao.ora; *coracao@50,38x1.2; fx luz] e ele pede um coração que saiba *ouvir*. [cena sala; =papai@20.pensa; =menina_hoje@39.pensa; =vovo@60.pensa; =jovem_hoje@81.pensa; ~balao1@30,41; ~balao2@72,39; a:E VOCÊ?] E você, o que *pediria*?"
+  },
+  "final": "FINAL 4"
+ },
+ {
+  "gancho": "[v:SABEDORIA; a:DE TODO DIA; =homem@28.bravo; =mulher@70.abencoa; homem.feliz; fx coracoes] Já viu palavra calma *apagar* a raiva, [cena palacio; =trono@44,-10; =lagartixa@70,16x1.9; !:OI, REI!] *lagartixa* em palácio [cena festa; =povo@50.danca; fx notas; som festa .4] e hora marcada até pra *dançar*?",
+  "plano": "cronologica",
+  "semana": 12,
+  "titulo": "SABEDORIA DE TODO DIA",
+  "musica": "rosa",
+  "cenas": "Pv 15; Pv 22; Pv 30; Pv 31; Ec 3; Ct 8; 1Cr 4",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "casa",
+   "etiqueta": "Resumo da semana 12",
+   "roteiro": "[v:SABEDORIA; a:DE TODO DIA; =homem@28.bravo; =mulher@70.abencoa; homem.feliz; fx coracoes] Já viu palavra calma *apagar* a raiva, [cena palacio; =trono@44,-10; =lagartixa@70,16x1.9; !:OI, REI!] *lagartixa* em palácio [cena festa; =povo@50.danca; fx notas; som festa .4] e hora marcada até pra *dançar*? [cena sala; =turma@50,-6; *celular@50,40x.9; ~balao1@20,37x.9; ~balao2@80,35x.9; g:HOJE O GRUPO ABRE] Tudo isso a gente *leu* nesta semana! E hoje o grupo vai ser *aberto* pra gente conversar. [turma.festa; !:BORA LEMBRAR?] Bora *lembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "campo",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=jabez@50.ora; v:PENSA COMIGO] Pensa comigo: Jabez fez uma oração *curtinha*: [lista:ME ABENÇOA/MAIS ESPAÇO/FICA COMIGO/ME LIVRA DO MAL; item+] me abençoa, [item+] aumenta o meu espaço, [item+] fica *comigo* [item+] e me livra do mal. [limpa; jabez.festa; fx luz; fx confete; !:ATENDIDO!] E Deus *atendeu*! [cena sala; =turma@50,-6.pensa; ~balao1@20,41; ~balao3@80,39; a:E A SUA?] Se a *sua* oração coubesse numa frase só, qual seria?"
+  },
+  "final": "FINAL 1"
+ },
+ {
+  "gancho": "[v:REIS, TEMPLO; a:E LOUVOR; =davi@50.susto; <homem@20.oferece:jarro_agua; >homem2@80.festa] Imagina arriscar a *vida* por um gole de água, [cena templo; =sacerdotes@50.adora; *nuvem_ouro@50,43x2.4; *nuvem_ouro#2@20,47x1.6; fx luz; !:ENCHEU TUDO!] uma nuvem que *enche* o templo [cena batalha; =cantores@50.louvor; fx notas; som coro .5] e um exército que vai pra guerra *cantando*!",
+  "plano": "cronologica",
+  "semana": 13,
+  "titulo": "REIS, TEMPLO E LOUVOR",
+  "musica": "alegre",
+  "cenas": "1Cr 11; 1Cr 16; 1Cr 21; 1Cr 29; 2Cr 5; 2Cr 10; 2Cr 14; 2Cr 20",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "caverna",
+   "etiqueta": "Resumo da semana 13",
+   "roteiro": "[v:REIS, TEMPLO; a:E LOUVOR; =davi@50.susto; <homem@20.oferece:jarro_agua; >homem2@80.festa] Imagina arriscar a *vida* por um gole de água, [cena templo; =sacerdotes@50.adora; *nuvem_ouro@50,43x2.4; *nuvem_ouro#2@20,47x1.6; fx luz; !:ENCHEU TUDO!] uma nuvem que *enche* o templo [cena batalha; =cantores@50.louvor; fx notas; som coro .5] e um exército que vai pra guerra *cantando*! [cena festa; =turma@50,-6.acena; *calendario@50,39.5x1.05; g:HOJE O GRUPO ABRE] Tudo isso estava na nossa *leitura*! E, como hoje é sábado, o grupo vai ser *aberto* pra conversa. [turma.festa; ~balao1@18,44x.8; ~balao2@84,42x.8; !:VEM VER!] Vem *relembrar* comigo!"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "campo",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=josafa@50.medo; =soldados@84,-20x.75.medo; v:PENSA COMIGO] Pensa comigo: três exércitos vindo, e o rei Josafá *ora*: a gente não sabe o que fazer, mas os nossos olhos estão em *ti*. [_cantores@20x.8.louvor; fx notas; josafa.festa] Aí ele põe os *cantores* na frente! [cena casa; =vovo@20.pensa; =menino_hoje@40.pensa; =mamae@60.pensa; =papai@81.pensa; ~balao2@28,41; ~balao1@74,39; a:E VOCÊ?] Quando você não sabe o que fazer, pra onde *olha* primeiro?"
+  },
+  "final": "FINAL 2"
+ },
+ {
+  "gancho": "[v:DE ELISEU; a:ATÉ JONAS; =eliseu@22.susto; =carro_fogo@62,-60x1.1; =cavalo_fogo@86,-64x.9; fx vento; som fogo .5] Imagina um *carro de fogo* no céu, [cena rio; =eliseu@24.festa; *machado@62,40x1.3; som pop; !:BOIOU!] um machado *boiando* no rio [cena trevas; =jonas@50.ora; fx bolhas; ~peixinhos@22,42] e alguém orando na barriga de um *peixe*!",
+  "plano": "cronologica",
+  "semana": 14,
+  "titulo": "DE ELISEU ATÉ JONAS",
+  "musica": "filhote",
+  "cenas": "2Cr 34; 2Rs 2; 2Rs 4; 2Rs 5; 2Rs 6; Jn 1; Jn 2; Jn 4",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "deserto",
+   "etiqueta": "Resumo da semana 14",
+   "roteiro": "[v:DE ELISEU; a:ATÉ JONAS; =eliseu@22.susto; =carro_fogo@62,-60x1.1; =cavalo_fogo@86,-64x.9; fx vento; som fogo .5] Imagina um *carro de fogo* no céu, [cena rio; =eliseu@24.festa; *machado@62,40x1.3; som pop; !:BOIOU!] um machado *boiando* no rio [cena trevas; =jonas@50.ora; fx bolhas; ~peixinhos@22,42] e alguém orando na barriga de um *peixe*! [cena sala; =vovo@22.acena; =menino_hoje@40; =papai@60.acena; =menina_hoje@80; *celular@50,39x.85; g:HOJE O GRUPO ABRE] Foi isso que a gente *leu* nesta semana! E hoje o grupo vai ser *aberto*, pra todo mundo conversar. [vovo.festa; papai.festa; menino_hoje.festa; menina_hoje.festa; ~balao1@20,41x.85; ~balao2@80,39x.85] *Bora* lá?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "praia",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=placa@72,4x1.1; =jonas@40.susto; v:PENSA COMIGO] Pensa comigo: Deus manda Jonas pra *Nínive*, [jonas@122.corre; som vupt; !:FUGIU!] e ele vai... pro lado *contrário*! [cena jerusalem; =jonas@22.bravo; =povo@68x.92.festa] Depois, Deus perdoa a cidade, e ele fica *bravo*! [cena campo; =jovem_hoje@24.pensa; =moca_hoje@46.pensa; =vovozinho@70.pensa; =menina_hoje@88.pensa; ~balao3@34,41; ~balao2@80,39; a:E VOCÊ?] E você, já *fugiu* de alguma coisa que sabia que tinha que fazer?"
+  },
+  "final": "FINAL 3"
+ },
+ {
+  "gancho": "[v:OS PROFETAS; a:FALAM; =amos@50.fala; fx ondas; som riacho .5] Imagina a justiça correndo feito *rio*, [cena templo; =isaias@18.susto; =serafim@50,-110.voa; =serafim#2@78,-150x.9.voa; fx luz; !:UAU!] anjos com *seis asas* [cena jardim; =lobo@34,-4; =cordeiro@62,12; fx coracoes] e um lobo morando com o *cordeiro*!",
+  "plano": "cronologica",
+  "semana": 15,
+  "titulo": "OS PROFETAS FALAM",
+  "musica": "voo",
+  "cenas": "Am 5; Am 7; Os 2; Os 11; Is 6; Is 9; Is 11",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "rio",
+   "etiqueta": "Resumo da semana 15",
+   "roteiro": "[v:OS PROFETAS; a:FALAM; =amos@50.fala; fx ondas; som riacho .5] Imagina a justiça correndo feito *rio*, [cena templo; =isaias@18.susto; =serafim@50,-110.voa; =serafim#2@78,-150x.9.voa; fx luz; !:UAU!] anjos com *seis asas* [cena jardim; =lobo@34,-4; =cordeiro@62,12; fx coracoes] e um lobo morando com o *cordeiro*! [cena festa; =vovozinho@20.acena; =moca_hoje@40.acena; =jovem_hoje@60.acena; =mamae@80.acena; *biblia_aberta@50,-330x1.2; g:HOJE O GRUPO ABRE] Isso tudo está na leitura desta *semana*! E hoje o grupo vai ser *aberto* pra falar sobre ela. [vovozinho.festa; moca_hoje.festa; jovem_hoje.festa; mamae.festa; ~balao1@18,40x.85; ~balao2@84,38x.85; !:SE PREPARA!] Vamos *relembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "templo",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=isaias@50.susto; fx luz; v:PENSA COMIGO] Pensa comigo: Isaías vê a glória de Deus e só consegue dizer: *ai de mim*! [isaias.confuso; *interroga@22,42x.9] Aí Deus pergunta: quem eu vou *mandar*? [-interroga; isaias.festa; fala isaias:Eu! Me manda!] E ele levanta a *mão*! [cena sala; =papai@20.pensa; =menina_hoje@39.pensa; =vovo@60.pensa; =jovem_hoje@81.pensa; ~balao1@30,41; ~balao2@72,39; a:E VOCÊ?] Se a pergunta fosse pra *você*, hoje, o que ia responder?"
+  },
+  "final": "FINAL 4"
+ },
+ {
+  "gancho": "[v:ISAÍAS; a:E A ESPERANÇA; =cacto@86,-14; *flor_verm@16,8x1.4; *flor@34,-6x1.2; *lirio@50,14x1.1; *flor_azul@68,-4x1.3; fx petalas] Imagina um *deserto* todo florido, [cena montes; =moco@38.festa; ~aguia@66,40x1.5; fx vento; som vento .3] gente cansada voando feito *águia* [cena manha; =familia@50.festa; fx luz; fx coracoes] e um povo gravado na *palma da mão* de Deus!",
+  "plano": "cronologica",
+  "semana": 16,
+  "titulo": "ISAÍAS E A ESPERANÇA",
+  "musica": "ceu",
+  "cenas": "Is 35; Is 40; Is 43; Is 49; Is 53; Is 55; Is 58",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "deserto",
+   "etiqueta": "Resumo da semana 16",
+   "roteiro": "[v:ISAÍAS; a:E A ESPERANÇA; =cacto@86,-14; *flor_verm@16,8x1.4; *flor@34,-6x1.2; *lirio@50,14x1.1; *flor_azul@68,-4x1.3; fx petalas] Imagina um *deserto* todo florido, [cena montes; =moco@38.festa; ~aguia@66,40x1.5; fx vento; som vento .3] gente cansada voando feito *águia* [cena manha; =familia@50.festa; fx luz; fx coracoes] e um povo gravado na *palma da mão* de Deus! [cena sala; =turma@50,-6; *celular@50,40x.9; ~balao1@20,37x.9; ~balao2@80,35x.9; g:HOJE O GRUPO ABRE] Tudo isso a gente *leu* nesta semana! E hoje o grupo vai ser *aberto* pra gente conversar. [turma.festa; !:BORA LEMBRAR?] Bora *lembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "montes",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=moco@50.cansado; v:PENSA COMIGO] Pensa comigo: Isaías diz que até o *jovem* cansa, e até o forte tropeça. [~aguia@74,40x1.4; moco.festa; fx vento; g:ASAS DE ÁGUIA] Mas quem *espera* no Senhor corre, e não se cansa! [cena sala; =turma@50,-6.pensa; ~balao1@20,41; ~balao3@80,39; a:E VOCÊ?] O que está *cansando* você hoje? E o que você está *esperando* de Deus?"
+  },
+  "final": "FINAL 1"
+ },
+ {
+  "gancho": "[v:NAS MÃOS; a:DO OLEIRO; =oleiro@24; =barro@52x1.4; =vaso_barro@80x1.1] Imagina um vaso que estraga e vira *outro*, [cena festa; =povo@50.festa; fx notas; som coro .5] Deus *cantando* de alegria [cena prisao; =jeremias@34.festa; =moedas@62,12x1.5; som tic; !:COMPROU!] e alguém preso comprando um *terreno*!",
+  "plano": "cronologica",
+  "semana": 17,
+  "titulo": "NAS MÃOS DO OLEIRO",
+  "musica": "viola",
+  "cenas": "Mq 6; Sf 3; Hc 3; Jr 1; Jr 18; Jr 29; Jr 32",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "oficina",
+   "etiqueta": "Resumo da semana 17",
+   "roteiro": "[v:NAS MÃOS; a:DO OLEIRO; =oleiro@24; =barro@52x1.4; =vaso_barro@80x1.1] Imagina um vaso que estraga e vira *outro*, [cena festa; =povo@50.festa; fx notas; som coro .5] Deus *cantando* de alegria [cena prisao; =jeremias@34.festa; =moedas@62,12x1.5; som tic; !:COMPROU!] e alguém preso comprando um *terreno*! [cena festa; =turma@50,-6.acena; *calendario@50,39.5x1.05; g:HOJE O GRUPO ABRE] Tudo isso estava na nossa *leitura*! E, como hoje é sábado, o grupo vai ser *aberto* pra conversa. [turma.festa; ~balao1@18,44x.8; ~balao2@84,42x.8; !:VEM VER!] Vem *relembrar* comigo!"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "prisao",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=jeremias@50.pensa; =grade@84,-6; v:PENSA COMIGO] Pensa comigo: cidade cercada, Jeremias *preso*, e Deus manda ele... comprar um *terreno*! [jeremias.festa; *moedas@22,14x1.2; som tic] Ele *compra*. [cena vinha; =casa2@28,-20; =casa3@74,-26; =familia@50,14x.9.festa; fx brilhos] Era um sinal: ainda vai ter *casa* e plantação aqui! [cena casa; =vovo@20.pensa; =menino_hoje@40.pensa; =mamae@60.pensa; =papai@81.pensa; ~balao2@28,41; ~balao1@74,39; a:E VOCÊ?] Já acreditou numa coisa que *ninguém* mais acreditava?"
+  },
+  "final": "FINAL 2"
+ },
+ {
+  "gancho": "[v:JEREMIAS; a:E EZEQUIEL; =rei@32.lanca:rolinho; =fogueira@68,6x1.2; fx fogo fogueira; som fogo .6] Imagina um rei *queimando* um livro, [cena cisterna; =jeremias@50.triste; =lama@50,22x1.3; !:PLOFT!] um profeta afundando na *lama* [cena aldeia; =ezequiel@46.come:rolinho; *mel@76,6x1.2; som pop; !:NHAC!] e outro *comendo* um rolo com gosto de mel!",
+  "plano": "cronologica",
+  "semana": 18,
+  "titulo": "JEREMIAS E EZEQUIEL",
+  "musica": "coracao",
+  "cenas": "Jr 36; Jr 38; Jr 51; Lm 3; Ez 1; Ez 3; Ez 4; Ez 11",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "palacio",
+   "etiqueta": "Resumo da semana 18",
+   "roteiro": "[v:JEREMIAS; a:E EZEQUIEL; =rei@32.lanca:rolinho; =fogueira@68,6x1.2; fx fogo fogueira; som fogo .6] Imagina um rei *queimando* um livro, [cena cisterna; =jeremias@50.triste; =lama@50,22x1.3; !:PLOFT!] um profeta afundando na *lama* [cena aldeia; =ezequiel@46.come:rolinho; *mel@76,6x1.2; som pop; !:NHAC!] e outro *comendo* um rolo com gosto de mel! [cena sala; =vovo@22.acena; =menino_hoje@40; =papai@60.acena; =menina_hoje@80; *celular@50,39x.85; g:HOJE O GRUPO ABRE] Foi isso que a gente *leu* nesta semana! E hoje o grupo vai ser *aberto*, pra todo mundo conversar. [vovo.festa; papai.festa; menino_hoje.festa; menina_hoje.festa; ~balao1@20,41x.85; ~balao2@80,39x.85] *Bora* lá?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "ruinas",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=jeremias@50.chora; v:PENSA COMIGO] Pensa comigo: Lamentações é um livro de *choro*. E, bem no meio, alguém diz: quero *lembrar* do que me dá esperança. [cena manha; =jeremias@50.louvor; fx luz; g:NOVA TODA MANHÃ] A misericórdia de Deus é *nova* toda manhã! [cena campo; =jovem_hoje@24.pensa; =moca_hoje@46.pensa; =vovozinho@70.pensa; =menina_hoje@88.pensa; ~balao3@34,41; ~balao2@80,39; a:E VOCÊ?] Quando tudo fica *escuro*, do que você se lembra?"
+  },
+  "final": "FINAL 3"
+ },
+ {
+  "gancho": "[v:DO OSSO SECO; a:À COVA DOS LEÕES; =ossos@28,-10x1.2.treme; =ossos#2!@74,14x1.3.treme; =ezequiel@50,-24.susto; som tic; !:CLEC CLEC!] Imagina *ossos* levantando e virando gente, [cena fornalha; =tres_jovens@50.anda; fx luz; som fogo .5] três amigos *passeando* no fogo [cena caverna; =daniel@50.feliz; =leao@18.dorme; =leoa!@84,-6.dorme] e leões famintos de boca *fechada*!",
+  "plano": "cronologica",
+  "semana": 19,
+  "titulo": "DO OSSO SECO À COVA DOS LEÕES",
+  "musica": "sol",
+  "cenas": "Ez 34; Ez 37; Ez 47; Dn 2; Dn 3; Dn 5; Dn 6; Ed 3",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "campo_seco",
+   "etiqueta": "Resumo da semana 19",
+   "roteiro": "[v:DO OSSO SECO; a:À COVA DOS LEÕES; =ossos@28,-10x1.2.treme; =ossos#2!@74,14x1.3.treme; =ezequiel@50,-24.susto; som tic; !:CLEC CLEC!] Imagina *ossos* levantando e virando gente, [cena fornalha; =tres_jovens@50.anda; fx luz; som fogo .5] três amigos *passeando* no fogo [cena caverna; =daniel@50.feliz; =leao@18.dorme; =leoa!@84,-6.dorme] e leões famintos de boca *fechada*! [cena festa; =vovozinho@20.acena; =moca_hoje@40.acena; =jovem_hoje@60.acena; =mamae@80.acena; *biblia_aberta@50,-330x1.2; g:HOJE O GRUPO ABRE] Isso tudo está na leitura desta *semana*! E hoje o grupo vai ser *aberto* pra falar sobre ela. [vovozinho.festa; moca_hoje.festa; jovem_hoje.festa; mamae.festa; ~balao1@18,40x.85; ~balao2@84,38x.85; !:SE PREPARA!] Vamos *relembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "babilonia",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=idolo@80,-10x1.7; =tres_jovens@36.cruza; v:PENSA COMIGO] Pensa comigo: três amigos dizem pro rei: o nosso Deus *pode* livrar a gente do fogo. [tres_jovens.apontae; !:E SE NÃO?] E, se *não* livrar... a gente não se ajoelha do *mesmo* jeito! [cena sala; =papai@20.pensa; =menina_hoje@39.pensa; =vovo@60.pensa; =jovem_hoje@81.pensa; ~balao1@30,41; ~balao2@72,39; a:E VOCÊ?] E você, o que *não troca* por nada?"
+  },
+  "final": "FINAL 4"
+ },
+ {
+  "gancho": "[v:DE ESTER; a:ATÉ BELÉM; =ester@50.festa; =coroa@50,-330; fx brilhos ester; som brilho] Imagina uma *órfã* virando rainha, [cena obras; =neemias@26.espada; =construtores@66.martela; som baque .4] um muro subindo com a *espada* do lado [cena deserto_noite; =magos@42; *estrela_belem@78,38; som magia .4] e uma *estrela* mostrando o caminho!",
+  "plano": "cronologica",
+  "semana": 20,
+  "titulo": "DE ESTER ATÉ BELÉM",
+  "musica": "jardim",
+  "cenas": "Zc 4; Et 2; Et 4; Et 5; Et 6; Ne 4; Ne 8; Mt 2",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "palacio",
+   "etiqueta": "Resumo da semana 20",
+   "roteiro": "[v:DE ESTER; a:ATÉ BELÉM; =ester@50.festa; =coroa@50,-330; fx brilhos ester; som brilho] Imagina uma *órfã* virando rainha, [cena obras; =neemias@26.espada; =construtores@66.martela; som baque .4] um muro subindo com a *espada* do lado [cena deserto_noite; =magos@42; *estrela_belem@78,38; som magia .4] e uma *estrela* mostrando o caminho! [cena sala; =turma@50,-6; *celular@50,40x.9; ~balao1@20,37x.9; ~balao2@80,35x.9; g:HOJE O GRUPO ABRE] Tudo isso a gente *leu* nesta semana! E hoje o grupo vai ser *aberto* pra gente conversar. [turma.festa; !:BORA LEMBRAR?] Bora *lembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "palacio",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=ester@46.medo; =assuero@80,-14; v:PENSA COMIGO] Pensa comigo: entrar na sala do rei sem ser chamada podia custar a *vida*. [cena aldeia; =mardoqueu@34.fala; =ester@66.pensa] E Mardoqueu pergunta pra Ester: quem sabe não foi pra uma hora *assim* que você chegou aí? [cena sala; =turma@50,-6.pensa; ~balao1@20,41; ~balao3@80,39; a:E VOCÊ?] Por que será que *você* está onde está, hoje?"
+  },
+  "final": "FINAL 1"
+ },
+ {
+  "gancho": "[v:JESUS; a:ESTÁ VIVO!; =barco@78,-6x1.1; =pedro/barco.0.susto; =joao/barco.1.susto; =jesus@32.anda; fx vento] Imagina alguém *andando* em cima do mar, [cena casa; =jesus@22.susto; =povo@86,-14x.8.susto; ^esteira@54,8; ^paralitico/esteira; som vupt; !:DESCE!] um homem descendo pelo *telhado* [cena manha; =tumulo@54x1.25; tumulo.abre; fx luz; som baque .5; !:VAZIO!] e um túmulo *vazio*!",
+  "plano": "cronologica",
+  "semana": 21,
+  "titulo": "JESUS ESTÁ VIVO!",
+  "musica": "emocao",
+  "cenas": "Mt 14; Mt 19; Mt 21; Mt 26; Mt 27; Mc 2; Mc 4; Mc 16",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "tempestade",
+   "etiqueta": "Resumo da semana 21",
+   "roteiro": "[v:JESUS; a:ESTÁ VIVO!; =barco@78,-6x1.1; =pedro/barco.0.susto; =joao/barco.1.susto; =jesus@32.anda; fx vento] Imagina alguém *andando* em cima do mar, [cena casa; =jesus@22.susto; =povo@86,-14x.8.susto; ^esteira@54,8; ^paralitico/esteira; som vupt; !:DESCE!] um homem descendo pelo *telhado* [cena manha; =tumulo@54x1.25; tumulo.abre; fx luz; som baque .5; !:VAZIO!] e um túmulo *vazio*! [cena festa; =turma@50,-6.acena; *calendario@50,39.5x1.05; g:HOJE O GRUPO ABRE] Tudo isso estava na nossa *leitura*! E, como hoje é sábado, o grupo vai ser *aberto* pra conversa. [turma.festa; ~balao1@18,44x.8; ~balao2@84,42x.8; !:VEM VER!] Vem *relembrar* comigo!"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "tempestade",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=pedro@50.anda; fx ondas; v:PENSA COMIGO] Pensa comigo: Pedro andou em cima da *água*. [cena belem; =pedro@44.chora; =galo@78x1.3; som pop; !:3 VEZES!] E foi o mesmo Pedro que disse *três vezes*: não conheço Jesus! [cena manha; =madalena@14.susto; =anjo@38.fala; =tumulo@78; tumulo.abre; g:E PRO PEDRO!] No domingo, o anjo manda avisar os discípulos... e *Pedro*. [cena casa; =vovo@20.pensa; =menino_hoje@40.pensa; =mamae@60.pensa; =papai@81.pensa; ~balao2@28,41; ~balao1@74,39; a:POR QUE ELE?] Por que será que o nome *dele* foi falado?"
+  },
+  "final": "FINAL 2"
+ },
+ {
+  "gancho": "[v:O AMOR; a:VEM AO ENCONTRO; =sicomoro@64; =zaqueu/sicomoro.acena; =povo@24x.8] Imagina um homem rico em cima da *árvore*, [cena estrada; =filho@74.triste; <pai@46.corre; !:VEM CÁ!] um pai *correndo* pela estrada [cena cemiterio; =tumulo@68x1.1; tumulo.abre; _lazaro@46,12.festa; fx luz; !:4 DIAS!] e alguém saindo do túmulo depois de *quatro* dias!",
+  "plano": "cronologica",
+  "semana": 22,
+  "titulo": "O AMOR VEM AO ENCONTRO",
+  "musica": "caminho",
+  "cenas": "Lc 10; Lc 15; Lc 19; Jo 4; Jo 11; Jo 13; Jo 20; At 2",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "aldeia",
+   "etiqueta": "Resumo da semana 22",
+   "roteiro": "[v:O AMOR; a:VEM AO ENCONTRO; =sicomoro@64; =zaqueu/sicomoro.acena; =povo@24x.8] Imagina um homem rico em cima da *árvore*, [cena estrada; =filho@74.triste; <pai@46.corre; !:VEM CÁ!] um pai *correndo* pela estrada [cena cemiterio; =tumulo@68x1.1; tumulo.abre; _lazaro@46,12.festa; fx luz; !:4 DIAS!] e alguém saindo do túmulo depois de *quatro* dias! [cena sala; =vovo@22.acena; =menino_hoje@40; =papai@60.acena; =menina_hoje@80; *celular@50,39x.85; g:HOJE O GRUPO ABRE] Foi isso que a gente *leu* nesta semana! E hoje o grupo vai ser *aberto*, pra todo mundo conversar. [vovo.festa; papai.festa; menino_hoje.festa; menina_hoje.festa; ~balao1@20,41x.85; ~balao2@80,39x.85] *Bora* lá?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "estrada",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=viajante@52.caido; =sacerdote@18; v:PENSA COMIGO] Pensa comigo: um homem *caído* na estrada, e dois passam direto. [sacerdote@124; <samaritano@34.susto; !:PAROU!] Quem para? Um *samaritano*, do povo que eles evitavam. [samaritano.oferece:jarro; viajante.senta; fx coracoes] Jesus pergunta: qual deles foi o *próximo*? [cena campo; =jovem_hoje@24.pensa; =moca_hoje@46.pensa; =vovozinho@70.pensa; =menina_hoje@88.pensa; ~balao3@34,41; ~balao2@80,39; a:E VOCÊ?] E hoje, quem está caído no *seu* caminho?"
+  },
+  "final": "FINAL 3"
+ },
+ {
+  "gancho": "[v:A NOTÍCIA; a:SE ESPALHA; =pedro@38.susto; =porta@72,-8x1.1; porta.abre; fx luz; !:ABRIU!] Imagina uma prisão que abre *sozinha*, [cena praia; =paulo@38.susto; =serpente@58,-24x.8; =fogueira@82,10; !:SAI!] uma cobra *grudada* na mão [cena deserto; =saulo@50.susto; fx luz; som brilho] e um perseguidor que vira *pregador*!",
+  "plano": "cronologica",
+  "semana": 23,
+  "titulo": "A NOTÍCIA SE ESPALHA",
+  "musica": "ukulele",
+  "cenas": "At 8; At 9; At 12; At 16; At 27; At 28; Tg 3; Gl 5",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "prisao",
+   "etiqueta": "Resumo da semana 23",
+   "roteiro": "[v:A NOTÍCIA; a:SE ESPALHA; =pedro@38.susto; =porta@72,-8x1.1; porta.abre; fx luz; !:ABRIU!] Imagina uma prisão que abre *sozinha*, [cena praia; =paulo@38.susto; =serpente@58,-24x.8; =fogueira@82,10; !:SAI!] uma cobra *grudada* na mão [cena deserto; =saulo@50.susto; fx luz; som brilho] e um perseguidor que vira *pregador*! [cena festa; =vovozinho@20.acena; =moca_hoje@40.acena; =jovem_hoje@60.acena; =mamae@80.acena; *biblia_aberta@50,-330x1.2; g:HOJE O GRUPO ABRE] Isso tudo está na leitura desta *semana*! E hoje o grupo vai ser *aberto* pra falar sobre ela. [vovozinho.festa; moca_hoje.festa; jovem_hoje.festa; mamae.festa; ~balao1@18,40x.85; ~balao2@84,38x.85; !:SE PREPARA!] Vamos *relembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "prisao",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=paulo@30.louvor; =silas@56.louvor; fx notas; v:PENSA COMIGO] Pensa comigo: meia-noite, costas *machucadas*, pés presos... e Paulo e Silas *cantando*! [>pobre@86.susto] E a Bíblia conta um detalhe: os outros presos estavam *ouvindo*. [cena sala; =papai@20.pensa; =menina_hoje@39.pensa; =vovo@60.pensa; =jovem_hoje@81.pensa; ~balao1@30,41; ~balao2@72,39; a:E VOCÊ?] Quem está *ouvindo* você, nos dias difíceis?"
+  },
+  "final": "FINAL 4"
+ },
+ {
+  "gancho": "[v:NADA; a:NOS SEPARA; =pe@34,48x1.4; =mao@68,44x1.4] Imagina um *pé* reclamando que não é mão, [cena oficina; =vaso_barro@50x1.9; *moedas@50,-215x1.1; fx brilhos vaso_barro; fx luz; som brilho .6] um tesouro num vaso de *barro* [cena batalha; =soldado@50.espada; fx brilhos soldado; som baque .4] e gente vestindo a *armadura* de Deus!",
+  "plano": "cronologica",
+  "semana": 24,
+  "titulo": "NADA NOS SEPARA",
+  "musica": "leve",
+  "cenas": "1Co 9; 1Co 12; 1Co 13; 1Co 15; 2Co 4; Rm 8; Ef 6",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "papel",
+   "etiqueta": "Resumo da semana 24",
+   "roteiro": "[v:NADA; a:NOS SEPARA; =pe@34,48x1.4; =mao@68,44x1.4] Imagina um *pé* reclamando que não é mão, [cena oficina; =vaso_barro@50x1.9; *moedas@50,-215x1.1; fx brilhos vaso_barro; fx luz; som brilho .6] um tesouro num vaso de *barro* [cena batalha; =soldado@50.espada; fx brilhos soldado; som baque .4] e gente vestindo a *armadura* de Deus! [cena sala; =turma@50,-6; *celular@50,40x.9; ~balao1@20,37x.9; ~balao2@80,35x.9; g:HOJE O GRUPO ABRE] Tudo isso a gente *leu* nesta semana! E hoje o grupo vai ser *aberto* pra gente conversar. [turma.festa; !:BORA LEMBRAR?] Bora *lembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "casa",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=homem@40.abraca; =mulher@56.abracae; fx coracoes; v:PENSA COMIGO] Pensa comigo: sem amor, até a língua dos *anjos* vira barulho. [lista:PACIENTE/BONDOSO/SEM INVEJA/SEM RANCOR; item+] O amor é *paciente*, [item+] bondoso, [item+] não tem inveja, [item+] não guarda *mágoa*... [cena sala; =turma@50,-6.pensa; ~balao1@20,41; ~balao3@80,39; a:E VOCÊ?] Dessa lista, qual é a parte mais *difícil* pra você?"
+  },
+  "final": "FINAL 1"
+ },
+ {
+  "gancho": "[v:CORRA; a:ATÉ O FIM; =paulo@50.escreve; fx notas] Imagina uma carta *alegre* escrita na cadeia, [cena casa; =onesimo@40.abraca; =filemom@56.abracae; fx coracoes; !:IRMÃO!] um fugitivo que volta como *irmão* [cena estadio; =atleta@34.corre; =multidao@72,-60x.75.festa; fx confete; som povo .5] e uma *torcida* de gente que já correu!",
+  "plano": "cronologica",
+  "semana": 25,
+  "titulo": "CORRA ATÉ O FIM",
+  "musica": "heroi",
+  "cenas": "Fp 4; Fm 1; 1Tm 6; 1Pe 5; 2Tm 4; Hb 11; Hb 12",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "prisao",
+   "etiqueta": "Resumo da semana 25",
+   "roteiro": "[v:CORRA; a:ATÉ O FIM; =paulo@50.escreve; fx notas] Imagina uma carta *alegre* escrita na cadeia, [cena casa; =onesimo@40.abraca; =filemom@56.abracae; fx coracoes; !:IRMÃO!] um fugitivo que volta como *irmão* [cena estadio; =atleta@34.corre; =multidao@72,-60x.75.festa; fx confete; som povo .5] e uma *torcida* de gente que já correu! [cena festa; =turma@50,-6.acena; *calendario@50,39.5x1.05; g:HOJE O GRUPO ABRE] Tudo isso estava na nossa *leitura*! E, como hoje é sábado, o grupo vai ser *aberto* pra conversa. [turma.festa; ~balao1@18,44x.8; ~balao2@84,42x.8; !:VEM VER!] Vem *relembrar* comigo!"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "prisao",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=paulo_velho@50.escreve; =manto@22,8; v:PENSA COMIGO] Pensa comigo: Paulo, preso e com *frio*, escreve a última carta. [cena estadio; =paulo_velho@50.festa; fx confete; g:GUARDEI A FÉ!] E diz: terminei a *corrida*, guardei a fé! [cena casa; =vovo@20.pensa; =menino_hoje@40.pensa; =mamae@60.pensa; =papai@81.pensa; ~balao2@28,41; ~balao1@74,39; a:E VOCÊ?] Agora imagina *você*, lá na frente, olhando pra trás. O que queria poder *dizer*?"
+  },
+  "final": "FINAL 2"
+ },
+ {
+  "gancho": "[v:TUDO; a:NOVO!; =porta@64,-6x1.15; =homem@26.susto; som baque .5; !:TOC, TOC!] Imagina alguém batendo na sua *porta*, [cena ceu; =miguel@26.espada; =dragao@74; som trovao .5] uma *guerra* lá no céu [cena nova_jerusalem; =joao_velho@16.susto; =povo@62.festa; fx brilhos; fx confete] e uma cidade com rua de *ouro*!",
+  "plano": "cronologica",
+  "semana": 26,
+  "titulo": "TUDO NOVO!",
+  "musica": "voo",
+  "cenas": "1Jo 4; Ap 1; Ap 3; Ap 5; Ap 12; Ap 19; Ap 21",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "casa_noite",
+   "etiqueta": "Resumo da semana 26",
+   "roteiro": "[v:TUDO; a:NOVO!; =porta@64,-6x1.15; =homem@26.susto; som baque .5; !:TOC, TOC!] Imagina alguém batendo na sua *porta*, [cena ceu; =miguel@26.espada; =dragao@74; som trovao .5] uma *guerra* lá no céu [cena nova_jerusalem; =joao_velho@16.susto; =povo@62.festa; fx brilhos; fx confete] e uma cidade com rua de *ouro*! [cena sala; =vovo@22.acena; =menino_hoje@40; =papai@60.acena; =menina_hoje@80; *celular@50,39x.85; g:HOJE O GRUPO ABRE] Foi isso que a gente *leu* nesta semana! E hoje o grupo vai ser *aberto*, pra todo mundo conversar. [vovo.festa; papai.festa; menino_hoje.festa; menina_hoje.festa; ~balao1@20,41x.85; ~balao2@80,39x.85] *Bora* lá?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "jardim",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=adao@34; =eva@58; =arvore_fruto@86,-24x1.1; v:PENSA COMIGO] Pensa comigo: a Bíblia começa num *jardim*... [cena nova_jerusalem; =povo@50.festa; fx luz; g:SEM MAIS LÁGRIMAS] e termina numa *cidade* onde ninguém mais chora. [cena festa; =turma@50,-6.festa; fx confete; som festa .5; !:CHEGAMOS!] E a gente chegou até o *fim*! [cena campo; =jovem_hoje@24.pensa; =moca_hoje@46.pensa; =vovozinho@70.pensa; =menina_hoje@88.pensa; ~balao3@34,41; ~balao2@80,39; a:E VOCÊ?] De tudo o que a gente leu, qual história *ficou* em você?"
+  },
+  "final": "FINAL 3"
+ },
+ {
+  "gancho": "[v:DE AGEU; a:ATÉ ATOS; =homem@42.oferece:saco; *moeda@53,62; *moeda#2@55,70x.8; som tic] Imagina guardar dinheiro em saco *furado*, [cena sala; =discipulos@50.susto; *chama@30,46x.7; *chama#2@44,43x.7; *chama#3@58,46x.7; *chama#4@71,44x.7; fx vento; som vento .6] *fogo* pousando na cabeça de gente [cena nova_jerusalem; =joao_velho@22.susto; fx luz; fx brilhos; som brilho; !:UAU!] e uma cidade *descendo* do céu!",
+  "plano": "alfabetica",
+  "semana": 1,
+  "titulo": "DE AGEU ATÉ ATOS",
+  "musica": "sol",
+  "cenas": "Ag 1; Am 5; Ap 1; Ap 5; Ap 21; At 2; At 9; At 12",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "aldeia",
+   "etiqueta": "Resumo da semana 1",
+   "roteiro": "[v:DE AGEU; a:ATÉ ATOS; =homem@42.oferece:saco; *moeda@53,62; *moeda#2@55,70x.8; som tic] Imagina guardar dinheiro em saco *furado*, [cena sala; =discipulos@50.susto; *chama@30,46x.7; *chama#2@44,43x.7; *chama#3@58,46x.7; *chama#4@71,44x.7; fx vento; som vento .6] *fogo* pousando na cabeça de gente [cena nova_jerusalem; =joao_velho@22.susto; fx luz; fx brilhos; som brilho; !:UAU!] e uma cidade *descendo* do céu! [cena festa; =vovozinho@20.acena; =moca_hoje@40.acena; =jovem_hoje@60.acena; =mamae@80.acena; *biblia_aberta@50,-330x1.2; g:HOJE O GRUPO ABRE] Isso tudo está na leitura desta *semana*! E hoje o grupo vai ser *aberto* pra falar sobre ela. [vovozinho.festa; moca_hoje.festa; jovem_hoje.festa; mamae.festa; ~balao1@18,40x.85; ~balao2@84,38x.85; !:SE PREPARA!] Vamos *relembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "obras",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=templo_ruina@72,-20x1.1; =ageu@26.fala; v:PENSA COMIGO] Pensa comigo: o povo morava em casa *bonita*, e a casa de Deus estava em *ruínas*. [ageu.aponta; fala ageu:Pensem bem!] E Ageu avisa: pensem bem no *caminho* de vocês! [cena sala; =papai@20.pensa; =menina_hoje@39.pensa; =vovo@60.pensa; =jovem_hoje@81.pensa; ~balao1@30,41; ~balao2@72,39; a:E VOCÊ?] Na *sua* vida, o que está sempre ficando pra depois?"
+  },
+  "final": "FINAL 4"
+ },
+ {
+  "gancho": "[v:O MAIOR; a:É O AMOR; =barco@88,-60x.7; =marinheiro@26.festa; =paulo@48.festa; =soldado@70.festa; fx ondas; !:276 VIVOS!] Imagina um navio *quebrado* e todo mundo vivo, [cena rio; =noivo@40.abraca; =noiva@56.abracae; fx coracoes; som riacho .4] um amor que nem o *rio* apaga [cena papel; ~pe@34,48x1.4; ~mao@68,44x1.4; som pop] e um *pé* reclamando que não é mão!",
+  "plano": "alfabetica",
+  "semana": 2,
+  "titulo": "O MAIOR É O AMOR",
+  "musica": "jardim",
+  "cenas": "At 27; At 28; Ct 8; 1Co 9; 1Co 12; 1Co 13; 1Co 15; 2Co 4",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "praia",
+   "etiqueta": "Resumo da semana 2",
+   "roteiro": "[v:O MAIOR; a:É O AMOR; =barco@88,-60x.7; =marinheiro@26.festa; =paulo@48.festa; =soldado@70.festa; fx ondas; !:276 VIVOS!] Imagina um navio *quebrado* e todo mundo vivo, [cena rio; =noivo@40.abraca; =noiva@56.abracae; fx coracoes; som riacho .4] um amor que nem o *rio* apaga [cena papel; ~pe@34,48x1.4; ~mao@68,44x1.4; som pop] e um *pé* reclamando que não é mão! [cena sala; =turma@50,-6; *celular@50,40x.9; ~balao1@20,37x.9; ~balao2@80,35x.9; g:HOJE O GRUPO ABRE] Tudo isso a gente *leu* nesta semana! E hoje o grupo vai ser *aberto* pra gente conversar. [turma.festa; !:BORA LEMBRAR?] Bora *lembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "papel",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=olho@32,44x1.3; =mao@68,44x1.3; v:PENSA COMIGO] Pensa comigo: o olho não pode falar pra *mão*: não preciso de você! [~orelha@50,61x1.1; som pop] E a parte que parece mais *fraca*? Paulo diz que ela é *necessária*. [cena sala; =turma@50,-6.pensa; ~balao1@20,41; ~balao3@80,39; a:E VOCÊ?] Quem é a parte do corpo que quase ninguém *vê*, mas faz muita falta?"
+  },
+  "final": "FINAL 1"
+ },
+ {
+  "gancho": "[v:REIS, HERÓIS; a:E CANÇÕES; =jabez@50.ora; fx luz jabez] Imagina uma oração *curtinha* que entrou pra história, [cena caverna; =davi@50.oferece:jarro_agua; =homem@20.susto; =homem2@82.susto; !:DERRAMOU!] um rei que *derrama* a água que pediu [cena campo; =cantores@50.louvor; =soldados@86,-30x.7; fx notas; som coro .5] e cantores na *frente* do exército!",
+  "plano": "alfabetica",
+  "semana": 3,
+  "titulo": "REIS, HERÓIS E CANÇÕES",
+  "musica": "viola",
+  "cenas": "1Cr 4; 1Cr 11; 1Cr 16; 1Cr 21; 1Cr 29; 2Cr 5; 2Cr 10; 2Cr 20",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "campo",
+   "etiqueta": "Resumo da semana 3",
+   "roteiro": "[v:REIS, HERÓIS; a:E CANÇÕES; =jabez@50.ora; fx luz jabez] Imagina uma oração *curtinha* que entrou pra história, [cena caverna; =davi@50.oferece:jarro_agua; =homem@20.susto; =homem2@82.susto; !:DERRAMOU!] um rei que *derrama* a água que pediu [cena campo; =cantores@50.louvor; =soldados@86,-30x.7; fx notas; som coro .5] e cantores na *frente* do exército! [cena festa; =turma@50,-6.acena; *calendario@50,39.5x1.05; g:HOJE O GRUPO ABRE] Tudo isso estava na nossa *leitura*! E, como hoje é sábado, o grupo vai ser *aberto* pra conversa. [turma.festa; ~balao1@18,44x.8; ~balao2@84,42x.8; !:VEM VER!] Vem *relembrar* comigo!"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "palacio",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=anciaos@18x.8; =roboao@50.pensa; =moco@78; =homem2@92,-10; v:PENSA COMIGO] Pensa comigo: Roboão vira rei e pede *conselho*. [anciaos.fala] Os mais velhos: seja *gentil*. [moco.bravo; homem2.bravo] Os amigos: seja *duro*! [roboao.bravo; anciaos.triste; fx treme; som trovao .5; !:RACHOU!] Ele ouve os amigos... e o reino *racha*. [cena casa; =vovo@20.pensa; =menino_hoje@40.pensa; =mamae@60.pensa; =papai@81.pensa; ~balao2@28,41; ~balao1@74,39; a:E VOCÊ?] De quem *você* ouve conselho?"
+  },
+  "final": "FINAL 2"
+ },
+ {
+  "gancho": "[v:FIÉIS; a:LONGE DE CASA; =sacerdote@50.mostra:rolo; fx poeira; fx brilhos sacerdote] Imagina achar um livro *perdido* dentro do templo, [cena palacio_babilonia; =belsazar@20.susto; *escrita@50,40x.85; som magia .5] uma mão escrevendo na *parede* [cena fornalha; =tres_jovens@36.anda; =anjo@78; fx luz; som fogo .5; !:4?!] e *quatro* no fogo, onde entraram três!",
+  "plano": "alfabetica",
+  "semana": 4,
+  "titulo": "FIÉIS LONGE DE CASA",
+  "musica": "heroi",
+  "cenas": "2Cr 34; Dn 1; Dn 2; Dn 3; Dn 5; Dn 6; Dt 6",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "templo",
+   "etiqueta": "Resumo da semana 4",
+   "roteiro": "[v:FIÉIS; a:LONGE DE CASA; =sacerdote@50.mostra:rolo; fx poeira; fx brilhos sacerdote] Imagina achar um livro *perdido* dentro do templo, [cena palacio_babilonia; =belsazar@20.susto; *escrita@50,40x.85; som magia .5] uma mão escrevendo na *parede* [cena fornalha; =tres_jovens@36.anda; =anjo@78; fx luz; som fogo .5; !:4?!] e *quatro* no fogo, onde entraram três! [cena sala; =vovo@22.acena; =menino_hoje@40; =papai@60.acena; =menina_hoje@80; *celular@50,39x.85; g:HOJE O GRUPO ABRE] Foi isso que a gente *leu* nesta semana! E hoje o grupo vai ser *aberto*, pra todo mundo conversar. [vovo.festa; papai.festa; menino_hoje.festa; menina_hoje.festa; ~balao1@20,41x.85; ~balao2@80,39x.85] *Bora* lá?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "casa",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=daniel@28.ora; =soldado@80.bravo; v:PENSA COMIGO] Pensa comigo: Daniel sabia que orar podia custar a *vida*. [lista:DE MANHÃ/DE TARDE/DE NOITE; item+; item+; item+; fx luz daniel; soldado.susto] E foi pra janela orar, três vezes por dia, como *sempre* fazia. [cena campo; =jovem_hoje@24.pensa; =moca_hoje@46.pensa; =vovozinho@70.pensa; =menina_hoje@88.pensa; ~balao3@34,41; ~balao2@80,39; a:E VOCÊ?] O que você faz todo dia, e *nada* faz você parar?"
+  },
+  "final": "FINAL 3"
+ },
+ {
+  "gancho": "[v:TEMPO; a:DE ESCOLHER; =soldado@50.espada; fx brilhos soldado] Imagina vestir a *armadura* de Deus, [cena obras; =criancas@24.festa; =anciaos@76.chora; fx confete; som festa .4] uma festa com gente rindo e *chorando* junto [cena casa_noite; =assuero@50.cansado; ~estrelas@50,40; !:SEM SONO!] e um rei que perde o *sono*!",
+  "plano": "alfabetica",
+  "semana": 5,
+  "titulo": "TEMPO DE ESCOLHER",
+  "musica": "leve",
+  "cenas": "Dt 30; Ec 3; Ef 6; Ed 3; Et 2; Et 4; Et 5; Et 6",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "batalha",
+   "etiqueta": "Resumo da semana 5",
+   "roteiro": "[v:TEMPO; a:DE ESCOLHER; =soldado@50.espada; fx brilhos soldado] Imagina vestir a *armadura* de Deus, [cena obras; =criancas@24.festa; =anciaos@76.chora; fx confete; som festa .4] uma festa com gente rindo e *chorando* junto [cena casa_noite; =assuero@50.cansado; ~estrelas@50,40; !:SEM SONO!] e um rei que perde o *sono*! [cena festa; =vovozinho@20.acena; =moca_hoje@40.acena; =jovem_hoje@60.acena; =mamae@80.acena; *biblia_aberta@50,-330x1.2; g:HOJE O GRUPO ABRE] Isso tudo está na leitura desta *semana*! E hoje o grupo vai ser *aberto* pra falar sobre ela. [vovozinho.festa; moca_hoje.festa; jovem_hoje.festa; mamae.festa; ~balao1@18,40x.85; ~balao2@84,38x.85; !:SE PREPARA!] Vamos *relembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "palacio",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=assuero@40.le; =hama@82,-6.mau; v:PENSA COMIGO] Pensa comigo: numa noite, o rei perde o sono, manda ler um livro e acha o nome de *Mardoqueu*. [hama.bravo; som trovao .4] Justo na noite em que Hamã planejava *matar* ele! [cena sala; =papai@20.pensa; =menina_hoje@39.pensa; =vovo@60.pensa; =jovem_hoje@81.pensa; ~balao1@30,41; ~balao2@72,39; *interroga@50,37x.9; a:COINCIDÊNCIA?] O livro de Ester nem *fala* o nome de Deus. Foi *coincidência*?"
+  },
+  "final": "FINAL 4"
+ },
+ {
+  "gancho": "[v:DO CESTINHO; a:AO MAR ABERTO; =cestinho_bebe@52,34x2; =miria_menina@18,-6.susto; som ondas .4] Imagina um bebê escondido num *cestinho*, [cena palacio_egito; =farao@50.susto; =ra&3@20,20; ^ra#2&3@80,24; som boing .5; !:CROAC!] *rã* por todo lado [cena praia; =mar_aberto@54,-10x1.02; =moises@16.cajadoalto; som ondas .6; !:ABRIU!] e *parede* feita de mar!",
+  "plano": "alfabetica",
+  "semana": 6,
+  "titulo": "DO CESTINHO AO MAR ABERTO",
+  "musica": "praia",
+  "cenas": "Êx 2; Êx 3; Êx 8; Êx 12; Êx 14; Êx 16; Êx 32; Ez 4",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "nilo",
+   "etiqueta": "Resumo da semana 6",
+   "roteiro": "[v:DO CESTINHO; a:AO MAR ABERTO; =cestinho_bebe@52,34x2; =miria_menina@18,-6.susto; som ondas .4] Imagina um bebê escondido num *cestinho*, [cena palacio_egito; =farao@50.susto; =ra&3@20,20; ^ra#2&3@80,24; som boing .5; !:CROAC!] *rã* por todo lado [cena praia; =mar_aberto@54,-10x1.02; =moises@16.cajadoalto; som ondas .6; !:ABRIU!] e *parede* feita de mar! [cena sala; =turma@50,-6; *celular@50,40x.9; ~balao1@20,37x.9; ~balao2@80,35x.9; g:HOJE O GRUPO ABRE] Tudo isso a gente *leu* nesta semana! E hoje o grupo vai ser *aberto* pra gente conversar. [turma.festa; !:BORA LEMBRAR?] Bora *lembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "praia",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=povo@46.medo; =moises@80; <egipcios@14,-40x.75.corre; v:PENSA COMIGO] Pensa comigo: na frente, o *mar*. Atrás, o *exército*. [moises.cajadoalto; fala moises:Não tenham medo!] E Moisés diz: não tenham medo, fiquem *firmes*! [cena praia; =mar_aberto@54,-10x1.02; =moises@16.cajadoalto; <multidao@58,18x.7; som ondas .6] Aí o mar *abre*. [cena sala; =turma@50,-6.pensa; ~balao1@20,41; ~balao3@80,39; a:E VOCÊ?] Qual é o *mar* na sua frente, hoje?"
+  },
+  "final": "FINAL 1"
+ },
+ {
+  "gancho": "[v:DO OSSO SECO; a:À ALEGRIA; =ossos@28,-10x1.2.treme; =ossos#2!@74,14x1.3.treme; =ezequiel@50,-24.susto; som tic; !:CLEC CLEC!] Imagina um vale de *ossos* que se levantam, [cena rio; =ezequiel@36.festa; ~peixe@66,62; fx ondas; som riacho .5] um rio que faz tudo *viver* [cena casa; =filemom@68.le:carta; =onesimo@36.medo] e uma carta que muda a vida de um *fugitivo*!",
+  "plano": "alfabetica",
+  "semana": 7,
+  "titulo": "DO OSSO SECO À ALEGRIA",
+  "musica": "natural",
+  "cenas": "Ez 11; Ez 34; Ez 37; Ez 47; Fm 1; Fp 4; Gl 5",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "campo_seco",
+   "etiqueta": "Resumo da semana 7",
+   "roteiro": "[v:DO OSSO SECO; a:À ALEGRIA; =ossos@28,-10x1.2.treme; =ossos#2!@74,14x1.3.treme; =ezequiel@50,-24.susto; som tic; !:CLEC CLEC!] Imagina um vale de *ossos* que se levantam, [cena rio; =ezequiel@36.festa; ~peixe@66,62; fx ondas; som riacho .5] um rio que faz tudo *viver* [cena casa; =filemom@68.le:carta; =onesimo@36.medo] e uma carta que muda a vida de um *fugitivo*! [cena festa; =turma@50,-6.acena; *calendario@50,39.5x1.05; g:HOJE O GRUPO ABRE] Tudo isso estava na nossa *leitura*! E, como hoje é sábado, o grupo vai ser *aberto* pra conversa. [turma.festa; ~balao1@18,44x.8; ~balao2@84,42x.8; !:VEM VER!] Vem *relembrar* comigo!"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "campo_seco",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=ossos@24,-10x1.1; =ossos#2!@78,14x1.2; =ezequiel@50,-20.pensa; v:PENSA COMIGO] Pensa comigo: Deus mostra um vale de ossos *secos* e pergunta: será que eles podem *viver*? [ezequiel.cima; fala ezequiel:Tu é que sabes!] E Ezequiel: Senhor, *tu* é que sabes! [cena casa; =vovo@20.pensa; =menino_hoje@40.pensa; =mamae@60.pensa; =papai@81.pensa; ~balao2@28,41; ~balao1@74,39; a:E VOCÊ?] O que parece *seco* na sua vida, e você ainda está perguntando?"
+  },
+  "final": "FINAL 2"
+ },
+ {
+  "gancho": "[v:A FAMÍLIA; a:DA PROMESSA; =arca@50,20x1.25; ~pomba_ramo@84,40; som ondas .4] Imagina um *zoológico* dentro de um barco, [cena nilo; =vaca_magra@30x1.2; =vaca!@72x1.1.susto; !:NHAC!] vaca magra *engolindo* vaca gorda [cena palacio_egito; =jose_egito@62.festa; =irmaos_jose@26x.8.susto; !:SOU EU!] e um irmão sumido que virou *governador*!",
+  "plano": "alfabetica",
+  "semana": 8,
+  "titulo": "A FAMÍLIA DA PROMESSA",
+  "musica": "ukulele",
+  "cenas": "Gn 1; Gn 3; Gn 7; Gn 22; Gn 28; Gn 37; Gn 41; Gn 45",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "mar",
+   "etiqueta": "Resumo da semana 8",
+   "roteiro": "[v:A FAMÍLIA; a:DA PROMESSA; =arca@50,20x1.25; ~pomba_ramo@84,40; som ondas .4] Imagina um *zoológico* dentro de um barco, [cena nilo; =vaca_magra@30x1.2; =vaca!@72x1.1.susto; !:NHAC!] vaca magra *engolindo* vaca gorda [cena palacio_egito; =jose_egito@62.festa; =irmaos_jose@26x.8.susto; !:SOU EU!] e um irmão sumido que virou *governador*! [cena sala; =vovo@22.acena; =menino_hoje@40; =papai@60.acena; =menina_hoje@80; *celular@50,39x.85; g:HOJE O GRUPO ABRE] Foi isso que a gente *leu* nesta semana! E hoje o grupo vai ser *aberto*, pra todo mundo conversar. [vovo.festa; papai.festa; menino_hoje.festa; menina_hoje.festa; ~balao1@20,41x.85; ~balao2@80,39x.85] *Bora* lá?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "palacio_egito",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=jose_egito@66.chora; =irmaos_jose@26x.8.medo; v:PENSA COMIGO] Pensa comigo: José foi *vendido* pelos irmãos. Anos depois, eles aparecem com *fome*. [jose_egito.abencoa; irmaos_jose.festa; fx coracoes] E ele diz: foi Deus que me mandou na frente, pra *salvar* vidas. [cena campo; =jovem_hoje@24.pensa; =moca_hoje@46.pensa; =vovozinho@70.pensa; =menina_hoje@88.pensa; ~balao3@34,41; ~balao2@80,39; a:E VOCÊ?] Que coisa *ruim* da sua história acabou virando caminho?"
+  },
+  "final": "FINAL 3"
+ },
+ {
+  "gancho": "[v:VIVER; a:PELA FÉ; =habacuque@50.louvor; =figueira_seca@18,-14x1.1; =cerca@82,-6; fx notas] Imagina *cantar* com o curral vazio, [cena templo; =isaias@30.medo; =serafim@54,-50x.85.oferece:brasa; som fogo .5; !:TSSS!] uma *brasa* encostando na boca [cena jardim; =leao@26; =menino@50.festa; =cordeiro@74,10; fx coracoes] e uma criança *guiando* um leão!",
+  "plano": "alfabetica",
+  "semana": 9,
+  "titulo": "VIVER PELA FÉ",
+  "musica": "voo",
+  "cenas": "Gn 50; Hc 3; Hb 11; Hb 12; Is 6; Is 9; Is 11",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "campo_seco",
+   "etiqueta": "Resumo da semana 9",
+   "roteiro": "[v:VIVER; a:PELA FÉ; =habacuque@50.louvor; =figueira_seca@18,-14x1.1; =cerca@82,-6; fx notas] Imagina *cantar* com o curral vazio, [cena templo; =isaias@30.medo; =serafim@54,-50x.85.oferece:brasa; som fogo .5; !:TSSS!] uma *brasa* encostando na boca [cena jardim; =leao@26; =menino@50.festa; =cordeiro@74,10; fx coracoes] e uma criança *guiando* um leão! [cena festa; =vovozinho@20.acena; =moca_hoje@40.acena; =jovem_hoje@60.acena; =mamae@80.acena; *biblia_aberta@50,-330x1.2; g:HOJE O GRUPO ABRE] Isso tudo está na leitura desta *semana*! E hoje o grupo vai ser *aberto* pra falar sobre ela. [vovozinho.festa; moca_hoje.festa; jovem_hoje.festa; mamae.festa; ~balao1@18,40x.85; ~balao2@84,38x.85; !:SE PREPARA!] Vamos *relembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "campo_seco",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=habacuque@50.triste; =figueira_seca@18,-14x1.1; v:PENSA COMIGO] Pensa comigo: Habacuque faz as contas. [listax:FIGO/UVA/AZEITONA/OVELHA; item+] Figo? Nada. [item+] Uva? *Nada*. [item+; item+] Curral *vazio*... [limpa; habacuque.louvor; fx notas; !:MESMO ASSIM!] E ele: *mesmo assim*, eu vou me alegrar no Senhor! [cena sala; =papai@20.pensa; =menina_hoje@39.pensa; =vovo@60.pensa; =jovem_hoje@81.pensa; ~balao1@30,41; ~balao2@72,39; a:E VOCÊ?] Qual é o *mesmo assim* da sua vida?"
+  },
+  "final": "FINAL 4"
+ },
+ {
+  "gancho": "[v:NÃO; a:TENHA MEDO; =cacto@86,-14; *flor_verm@16,8x1.4; *flor@34,-6x1.2; *lirio@50,14x1.1; *flor_azul@68,-4x1.3; fx petalas] Imagina um *deserto* virando jardim, [cena campo; =homem@50.anda; fx fogo; som fogo .6] passar pelo *fogo* sem se queimar [cena mercado; =mesa_farta@64,14x1.2; =povo@26x.8.festa; !:DE GRAÇA!] e comida boa, de *graça*!",
+  "plano": "alfabetica",
+  "semana": 10,
+  "titulo": "NÃO TENHA MEDO",
+  "musica": "esperanca",
+  "cenas": "Is 35; Is 40; Is 43; Is 49; Is 53; Is 55; Jr 1",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "deserto",
+   "etiqueta": "Resumo da semana 10",
+   "roteiro": "[v:NÃO; a:TENHA MEDO; =cacto@86,-14; *flor_verm@16,8x1.4; *flor@34,-6x1.2; *lirio@50,14x1.1; *flor_azul@68,-4x1.3; fx petalas] Imagina um *deserto* virando jardim, [cena campo; =homem@50.anda; fx fogo; som fogo .6] passar pelo *fogo* sem se queimar [cena mercado; =mesa_farta@64,14x1.2; =povo@26x.8.festa; !:DE GRAÇA!] e comida boa, de *graça*! [cena sala; =turma@50,-6; *celular@50,40x.9; ~balao1@20,37x.9; ~balao2@80,35x.9; g:HOJE O GRUPO ABRE] Tudo isso a gente *leu* nesta semana! E hoje o grupo vai ser *aberto* pra gente conversar. [turma.festa; !:BORA LEMBRAR?] Bora *lembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "aldeia",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=moco@50.medo; fx luz; v:PENSA COMIGO] Pensa comigo: Deus chama Jeremias, e ele diz: não sei *falar*, eu sou só um *menino*! [moco.susto; fx brilhos moco; g:EU ESTOU COM VOCÊ] E Deus responde: não diga isso, eu estou *com você*! [cena sala; =turma@50,-6.pensa; ~balao1@20,41; ~balao3@80,39; a:EU SOU SÓ...] E você, como termina essa frase: ah, mas eu sou *só*..."
+  },
+  "final": "FINAL 1"
+ },
+ {
+  "gancho": "[v:ESPERANÇA; a:NO APERTO; =jeremias@50.cima; =lama@50,22x1.2; =corda@58,60] Imagina ser puxado da *lama* com corda e pano velho, [cena casa; =baruque@50.escreve; fx brilhos baruque; !:DE NOVO!] um livro queimado, escrito *de novo* [cena campo_seco; =jo@24.triste; =amigos_jo@66.triste; !:SHHH...] e três amigos *calados* por sete dias!",
+  "plano": "alfabetica",
+  "semana": 11,
+  "titulo": "ESPERANÇA NO APERTO",
+  "musica": "caminho",
+  "cenas": "Jr 18; Jr 29; Jr 32; Jr 36; Jr 38; Jó 1; Jó 2",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "cisterna",
+   "etiqueta": "Resumo da semana 11",
+   "roteiro": "[v:ESPERANÇA; a:NO APERTO; =jeremias@50.cima; =lama@50,22x1.2; =corda@58,60] Imagina ser puxado da *lama* com corda e pano velho, [cena casa; =baruque@50.escreve; fx brilhos baruque; !:DE NOVO!] um livro queimado, escrito *de novo* [cena campo_seco; =jo@24.triste; =amigos_jo@66.triste; !:SHHH...] e três amigos *calados* por sete dias! [cena festa; =turma@50,-6.acena; *calendario@50,39.5x1.05; g:HOJE O GRUPO ABRE] Tudo isso estava na nossa *leitura*! E, como hoje é sábado, o grupo vai ser *aberto* pra conversa. [turma.festa; ~balao1@18,44x.8; ~balao2@84,42x.8; !:VEM VER!] Vem *relembrar* comigo!"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "palacio",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=rei@78; =ebede@34.fala; v:PENSA COMIGO] Pensa comigo: Jeremias afundando na lama, e *quem* vai falar com o rei? Ebede-Meleque, um *estrangeiro*. [cena cisterna; =jeremias@50.cima; =lama@50,22x1.2; ~corda@58,60; g:CORDA E PANO] Ele leva corda e até *pano*, pra não machucar. [cena casa; =vovo@20.pensa; =menino_hoje@40.pensa; =mamae@60.pensa; =papai@81.pensa; ~balao2@28,41; ~balao1@74,39; a:E VOCÊ?] Quem já foi um Ebede-Meleque pra *você*?"
+  },
+  "final": "FINAL 2"
+ },
+ {
+  "gancho": "[v:DO LIVRO DE JÓ; a:AO DE JOÃO; =jo@50.susto; fx vento; som vento .6] Imagina Deus perguntando quem *trancou* o mar, [cena aldeia; =jesus@38.lava; =lama@50,24x.6; =bartimeu@62; som pop; !:LAMA?!] *lama* no olho pra voltar a ver [cena sala; =jesus@30.lava; =bacia@48,10; =pedro@66.susto; =joao@84,-12] e o Mestre lavando *pé*!",
+  "plano": "alfabetica",
+  "semana": 12,
+  "titulo": "DO LIVRO DE JÓ AO DE JOÃO",
+  "musica": "graca",
+  "cenas": "Jó 19; Jó 38; Jó 42; Jo 3; Jo 4; Jo 9; Jo 11; Jo 13",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "campo",
+   "etiqueta": "Resumo da semana 12",
+   "roteiro": "[v:DO LIVRO DE JÓ; a:AO DE JOÃO; =jo@50.susto; fx vento; som vento .6] Imagina Deus perguntando quem *trancou* o mar, [cena aldeia; =jesus@38.lava; =lama@50,24x.6; =bartimeu@62; som pop; !:LAMA?!] *lama* no olho pra voltar a ver [cena sala; =jesus@30.lava; =bacia@48,10; =pedro@66.susto; =joao@84,-12] e o Mestre lavando *pé*! [cena sala; =vovo@22.acena; =menino_hoje@40; =papai@60.acena; =menina_hoje@80; *celular@50,39x.85; g:HOJE O GRUPO ABRE] Foi isso que a gente *leu* nesta semana! E hoje o grupo vai ser *aberto*, pra todo mundo conversar. [vovo.festa; papai.festa; menino_hoje.festa; menina_hoje.festa; ~balao1@20,41x.85; ~balao2@80,39x.85] *Bora* lá?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "campo_seco",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=poco@76,-10; =jarro@56,10x1.1; =samaritana@28.corre; v:PENSA COMIGO] Pensa comigo: a samaritana larga o *jarro* e corre pra contar: venham *ver*! [cena aldeia; =bartimeu@50.festa; fx luz] O cego só sabe dizer *uma* coisa: eu era cego, e agora eu vejo! [cena campo; =jovem_hoje@24.pensa; =moca_hoje@46.pensa; =vovozinho@70.pensa; =menina_hoje@88.pensa; ~balao3@34,41; ~balao2@80,39; a:E VOCÊ?] Se você tivesse uma frase *só* pra contar o que Jesus fez, qual seria?"
+  },
+  "final": "FINAL 3"
+ },
+ {
+  "gancho": "[v:CORAGEM,; a:DEUS VAI JUNTO; =jesus_vivo@26; =pedro@66.festa; =fogueira@46,14; =peixe@46,57x.8] Imagina *café da manhã* de peixe com Jesus, [cena deserto; =muralha_caindo@50,-70x1.45; =povo@50,18.festa; fx treme; fx poeira muralha_caindo; som trovao .6; !:CAIU!] uma muralha que cai no *grito* [cena campo; =palmeira@40,-24x1.3; =debora@48.fala; =povo@82x.75] e uma *juíza* debaixo da palmeira!",
+  "plano": "alfabetica",
+  "semana": 13,
+  "titulo": "CORAGEM, DEUS VAI JUNTO",
+  "musica": "brinca",
+  "cenas": "Jo 20; Jo 21; Jn 1; Jn 2; Js 6; Js 10; Jz 4; Jz 7",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "praia",
+   "etiqueta": "Resumo da semana 13",
+   "roteiro": "[v:CORAGEM,; a:DEUS VAI JUNTO; =jesus_vivo@26; =pedro@66.festa; =fogueira@46,14; =peixe@46,57x.8] Imagina *café da manhã* de peixe com Jesus, [cena deserto; =muralha_caindo@50,-70x1.45; =povo@50,18.festa; fx treme; fx poeira muralha_caindo; som trovao .6; !:CAIU!] uma muralha que cai no *grito* [cena campo; =palmeira@40,-24x1.3; =debora@48.fala; =povo@82x.75] e uma *juíza* debaixo da palmeira! [cena festa; =vovozinho@20.acena; =moca_hoje@40.acena; =jovem_hoje@60.acena; =mamae@80.acena; *biblia_aberta@50,-330x1.2; g:HOJE O GRUPO ABRE] Isso tudo está na leitura desta *semana*! E hoje o grupo vai ser *aberto* pra falar sobre ela. [vovozinho.festa; moca_hoje.festa; jovem_hoje.festa; mamae.festa; ~balao1@18,40x.85; ~balao2@84,38x.85; !:SE PREPARA!] Vamos *relembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "acampamento_noite",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=gideao@20.susto; =multidao@66x.85; v:PENSA COMIGO] Pensa comigo: Gideão junta *trinta e dois mil* homens, e Deus diz: é gente *demais*! [-multidao>; <trezentos@64.segura:tocha; gideao.confuso; !:SÓ 300!] Sobram *trezentos*, com trombeta, jarro e tocha. [cena sala; =papai@20.pensa; =menina_hoje@39.pensa; =vovo@60.pensa; =jovem_hoje@81.pensa; ~balao1@30,41; ~balao2@72,39; a:POR QUE MENOS?] Por que será que Deus quis *menos*?"
+  },
+  "final": "FINAL 4"
+ },
+ {
+  "gancho": "[v:DE SANSÃO; a:ATÉ BELÉM; =sansao@28.susto; =mel@64x1.4; ~abelha@52,50; ~abelha#2@80,46x.9] Imagina *mel* dentro de um leão, [cena noite; =pastores@28.susto; =anjos@58,-240x.9; fx estrelas; fx notas; som coro .5] um céu cheio de anjos *cantando* [cena estabulo; =maria@34.feliz; =jose_nt@68; =berco@50,10; =bebe/berco; fx coracoes] e um Rei dormindo numa *manjedoura*!",
+  "plano": "alfabetica",
+  "semana": 14,
+  "titulo": "DE SANSÃO ATÉ BELÉM",
+  "musica": "filhote",
+  "cenas": "Jz 14; Jz 16; Lm 3; Lv 16; Lv 19; Lc 1; Lc 2",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "vinha",
+   "etiqueta": "Resumo da semana 14",
+   "roteiro": "[v:DE SANSÃO; a:ATÉ BELÉM; =sansao@28.susto; =mel@64x1.4; ~abelha@52,50; ~abelha#2@80,46x.9] Imagina *mel* dentro de um leão, [cena noite; =pastores@28.susto; =anjos@58,-240x.9; fx estrelas; fx notas; som coro .5] um céu cheio de anjos *cantando* [cena estabulo; =maria@34.feliz; =jose_nt@68; =berco@50,10; =bebe/berco; fx coracoes] e um Rei dormindo numa *manjedoura*! [cena sala; =turma@50,-6; *celular@50,40x.9; ~balao1@20,37x.9; ~balao2@80,35x.9; g:HOJE O GRUPO ABRE] Tudo isso a gente *leu* nesta semana! E hoje o grupo vai ser *aberto* pra gente conversar. [turma.festa; !:BORA LEMBRAR?] Bora *lembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "campo",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=moises@50.fala; v:PENSA COMIGO] Pensa comigo: Levítico manda amar o próximo como a você *mesmo*. E mostra como: [lista:ESPIGA PRO POBRE/RESPEITO AO IDOSO/AMOR AO DE FORA; item+] deixe *espiga* pro pobre, [item+] respeite os *mais velhos*, [item+] ame o *estrangeiro*. [cena sala; =turma@50,-6.pensa; ~balao1@20,41; ~balao3@80,39; a:E VOCÊ?] Qual desses três está mais perto de você *hoje*?"
+  },
+  "final": "FINAL 1"
+ },
+ {
+  "gancho": "[v:JESUS PARA; a:E CUIDA; =homem@30.martela; =homem2@56,-10.martela; som baque .5; fx poeira] Imagina abrir um *telhado* por causa de um amigo, [cena campo; =jesus@14.oferece:pao; =multidao@68,-10x.85.festa; =menino@33,22.oferece:cesto; !:5 MIL!] cinco pães pra *cinco mil* homens [cena festa; =pai@42.abraca; =filho@58.abracae; fx confete; som festa .4] e uma *festa* pro filho que voltou!",
+  "plano": "alfabetica",
+  "semana": 15,
+  "titulo": "JESUS PARA E CUIDA",
+  "musica": "alegre",
+  "cenas": "Lc 10; Lc 15; Lc 19; Mc 2; Mc 4; Mc 6; Mt 2; Mt 7",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "telhado",
+   "etiqueta": "Resumo da semana 15",
+   "roteiro": "[v:JESUS PARA; a:E CUIDA; =homem@30.martela; =homem2@56,-10.martela; som baque .5; fx poeira] Imagina abrir um *telhado* por causa de um amigo, [cena campo; =jesus@14.oferece:pao; =multidao@68,-10x.85.festa; =menino@33,22.oferece:cesto; !:5 MIL!] cinco pães pra *cinco mil* homens [cena festa; =pai@42.abraca; =filho@58.abracae; fx confete; som festa .4] e uma *festa* pro filho que voltou! [cena festa; =turma@50,-6.acena; *calendario@50,39.5x1.05; g:HOJE O GRUPO ABRE] Tudo isso estava na nossa *leitura*! E, como hoje é sábado, o grupo vai ser *aberto* pra conversa. [turma.festa; ~balao1@18,44x.8; ~balao2@84,42x.8; !:VEM VER!] Vem *relembrar* comigo!"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "telhado",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=homem@30.martela; =homem2@56,-10.martela; fx poeira; som baque .4; v:PENSA COMIGO] Pensa comigo: quatro amigos *quebram* o telhado, [cena casa; =jesus@24; ^esteira@54,8; ^paralitico/esteira; som vupt] só pra deixar um homem na frente de *Jesus*. [jesus.fala; -esteira; paralitico@58.pula; fx confete] E ele sai *andando*! [cena casa; =vovo@20.pensa; =menino_hoje@40.pensa; =mamae@60.pensa; =papai@81.pensa; ~balao2@28,41; ~balao1@74,39; a:E VOCÊ?] Quem já *carregou* você até Jesus?"
+  },
+  "final": "FINAL 2"
+ },
+ {
+  "gancho": "[v:ELE VIVE,; a:E O MURO SOBE; =jesus@50.anda; fx ondas; fx vento; som ondas .5] Imagina andar por cima da *onda*, [cena templo; =cortina_azul@36,-580x1.2; =cortina_azul#2@64,-580x1.2; cortina_azul@12; cortina_azul#2@88; fx treme; som trovao .5; !:RASGOU!] uma cortina que *rasga* sozinha [cena obras; =neemias@24.espada; =construtores@64.martela; som baque .4] e um muro subindo com a *espada* do lado!",
+  "plano": "alfabetica",
+  "semana": 16,
+  "titulo": "ELE VIVE, E O MURO SOBE",
+  "musica": "emocao",
+  "cenas": "Mt 14; Mt 19; Mt 21; Mt 26; Mt 27; Mt 28; Ne 4; Ne 8",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "tempestade",
+   "etiqueta": "Resumo da semana 16",
+   "roteiro": "[v:ELE VIVE,; a:E O MURO SOBE; =jesus@50.anda; fx ondas; fx vento; som ondas .5] Imagina andar por cima da *onda*, [cena templo; =cortina_azul@36,-580x1.2; =cortina_azul#2@64,-580x1.2; cortina_azul@12; cortina_azul#2@88; fx treme; som trovao .5; !:RASGOU!] uma cortina que *rasga* sozinha [cena obras; =neemias@24.espada; =construtores@64.martela; som baque .4] e um muro subindo com a *espada* do lado! [cena sala; =vovo@22.acena; =menino_hoje@40; =papai@60.acena; =menina_hoje@80; *celular@50,39x.85; g:HOJE O GRUPO ABRE] Foi isso que a gente *leu* nesta semana! E hoje o grupo vai ser *aberto*, pra todo mundo conversar. [vovo.festa; papai.festa; menino_hoje.festa; menina_hoje.festa; ~balao1@20,41x.85; ~balao2@80,39x.85] *Bora* lá?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "obras",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=neemias@24.martela; =construtores@54.martela; >raposa@86; fala raposa:Até eu derrubo!; v:PENSA COMIGO] Pensa comigo: riram do muro de Neemias: até uma *raposa* derruba! [-raposa>; neemias.ora] Ele *ora*, e continua construindo. [neemias.festa; construtores.festa; fx confete; g:52 DIAS!] Em cinquenta e dois dias, *pronto*! [cena campo; =jovem_hoje@24.pensa; =moca_hoje@46.pensa; =vovozinho@70.pensa; =menina_hoje@88.pensa; ~balao3@34,41; ~balao2@80,39; a:E VOCÊ?] O que *você* está construindo, mesmo com gente rindo?"
+  },
+  "final": "FINAL 3"
+ },
+ {
+  "gancho": "[v:OLHE; a:PRA CIMA; =moises@24.cajado; =rocha_agua@64,4x1.1; som riacho .6] Imagina água saindo da *pedra*, [cena tabernaculo; =arao@28.susto; *vara_florida@62,6x1.25; fx petalas; som brilho .6; !:BROTOU!] um pau seco que dá *flor* [cena estrada; =balaao@22.susto; =jumento!@64; fala jumento:Ei!; som boing] e uma jumenta que *reclama* do dono!",
+  "plano": "alfabetica",
+  "semana": 17,
+  "titulo": "OLHE PRA CIMA",
+  "musica": "fazenda",
+  "cenas": "Nm 6; Nm 13; Nm 17; Nm 20; Nm 21; Nm 22; Os 2",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "deserto",
+   "etiqueta": "Resumo da semana 17",
+   "roteiro": "[v:OLHE; a:PRA CIMA; =moises@24.cajado; =rocha_agua@64,4x1.1; som riacho .6] Imagina água saindo da *pedra*, [cena tabernaculo; =arao@28.susto; *vara_florida@62,6x1.25; fx petalas; som brilho .6; !:BROTOU!] um pau seco que dá *flor* [cena estrada; =balaao@22.susto; =jumento!@64; fala jumento:Ei!; som boing] e uma jumenta que *reclama* do dono! [cena festa; =vovozinho@20.acena; =moca_hoje@40.acena; =jovem_hoje@60.acena; =mamae@80.acena; *biblia_aberta@50,-330x1.2; g:HOJE O GRUPO ABRE] Isso tudo está na leitura desta *semana*! E hoje o grupo vai ser *aberto* pra falar sobre ela. [vovozinho.festa; moca_hoje.festa; jovem_hoje.festa; mamae.festa; ~balao1@18,40x.85; ~balao2@84,38x.85; !:SE PREPARA!] Vamos *relembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "deserto",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=povo@50.susto; <serpente@16,24; >serpente#2@88,28x.8; v:PENSA COMIGO] Pensa comigo: cobra pra todo lado, e Deus manda fazer uma de *bronze*, bem no alto. [-serpente<; -serpente#2>; povo@24.cima; *serpente_bronze@64,-10x1.15; fx luz serpente_bronze; g:OLHOU, VIVEU!] Quem foi mordido só precisava *olhar*. Só isso! [cena sala; =papai@20.pensa; =menina_hoje@39.pensa; =vovo@60.pensa; =jovem_hoje@81.pensa; ~balao1@30,41; ~balao2@72,39; a:SÓ OLHAR?] Por que será que era tão *simples*?"
+  },
+  "final": "FINAL 4"
+ },
+ {
+  "gancho": "[v:PASSOS; a:DE SABEDORIA; =papai@36; =menino@56.anda; fx coracoes] Imagina um pai ensinando o filho a *andar*, [cena campo; =formiga@58x2.4; =moco@22.dorme; !:ACORDA!] uma *formiga* dando aula [cena casa; =homem@28.bravo; =mulher@70.abencoa; homem.feliz; fx coracoes] e uma palavra calma que *apaga* a raiva!",
+  "plano": "alfabetica",
+  "semana": 18,
+  "titulo": "PASSOS DE SABEDORIA",
+  "musica": "rosa",
+  "cenas": "Os 11; 1Pe 5; Pv 3; Pv 6; Pv 15; Pv 17; Pv 22",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "campo",
+   "etiqueta": "Resumo da semana 18",
+   "roteiro": "[v:PASSOS; a:DE SABEDORIA; =papai@36; =menino@56.anda; fx coracoes] Imagina um pai ensinando o filho a *andar*, [cena campo; =formiga@58x2.4; =moco@22.dorme; !:ACORDA!] uma *formiga* dando aula [cena casa; =homem@28.bravo; =mulher@70.abencoa; homem.feliz; fx coracoes] e uma palavra calma que *apaga* a raiva! [cena sala; =turma@50,-6; *celular@50,40x.9; ~balao1@20,37x.9; ~balao2@80,35x.9; g:HOJE O GRUPO ABRE] Tudo isso a gente *leu* nesta semana! E hoje o grupo vai ser *aberto* pra gente conversar. [turma.festa; !:BORA LEMBRAR?] Bora *lembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "casa",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=homem@56.triste; v:PENSA COMIGO] Pensa comigo: Provérbios diz que o *amigo* ama o tempo todo, [<homem2@40.abraca; homem.abracae; fx coracoes] e que, na hora do *aperto*, nasce um irmão. [homem.rindo; homem2.rindo; fx notas; !:BOM REMÉDIO!] E coração alegre é um bom *remédio*! [cena sala; =turma@50,-6.pensa; ~balao1@20,41; ~balao3@80,39; a:E VOCÊ?] Pra quem *você* foi remédio nesta semana?"
+  },
+  "final": "FINAL 1"
+ },
+ {
+  "gancho": "[v:O SENHOR; a:É MEU PASTOR; =trono@44,-10; =lagartixa@70,16x1.9; !:OI, REI!] Imagina *lagartixa* morando em palácio, [cena noite; =davi@50.cima; fx estrelas; som magia .4] estrelas feitas com a *ponta dos dedos* [cena campo; =filisteus@84,-60x.62.bravo; =mesa_farta@54,16x1.2; =davi@20.festa; !:BORA COMER!] e uma mesa pronta na frente do *inimigo*!",
+  "plano": "alfabetica",
+  "semana": 19,
+  "titulo": "O SENHOR É MEU PASTOR",
+  "musica": "harpa",
+  "cenas": "Pv 30; Pv 31; Sl 1; Sl 8; Sl 19; Sl 23; Sl 27",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "palacio",
+   "etiqueta": "Resumo da semana 19",
+   "roteiro": "[v:O SENHOR; a:É MEU PASTOR; =trono@44,-10; =lagartixa@70,16x1.9; !:OI, REI!] Imagina *lagartixa* morando em palácio, [cena noite; =davi@50.cima; fx estrelas; som magia .4] estrelas feitas com a *ponta dos dedos* [cena campo; =filisteus@84,-60x.62.bravo; =mesa_farta@54,16x1.2; =davi@20.festa; !:BORA COMER!] e uma mesa pronta na frente do *inimigo*! [cena festa; =turma@50,-6.acena; *calendario@50,39.5x1.05; g:HOJE O GRUPO ABRE] Tudo isso estava na nossa *leitura*! E, como hoje é sábado, o grupo vai ser *aberto* pra conversa. [turma.festa; ~balao1@18,44x.8; ~balao2@84,42x.8; !:VEM VER!] Vem *relembrar* comigo!"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "noite",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=davi@50.cima; fx estrelas; v:PENSA COMIGO] Pensa comigo: Davi olha a lua, as estrelas, e pergunta: quem é a *gente*, pra Deus se lembrar de nós? [cena campo; =pastor1@24.cajado; =ovelha@56; fx coracoes; g:O MEU PASTOR] E depois diz: o Senhor é o *meu* pastor. [cena casa; =vovo@20.pensa; =menino_hoje@40.pensa; =mamae@60.pensa; =papai@81.pensa; ~balao2@28,41; ~balao1@74,39; a:E VOCÊ?] Quando foi que *você* sentiu esse cuidado?"
+  },
+  "final": "FINAL 2"
+ },
+ {
+  "gancho": "[v:SEDE; a:DE DEUS; =davi@50.festa; =lama@50,22x1.2; fx notas] Imagina sair de um poço de *lama* cantando, [cena mar; =monte@60,60x1.1; monte@60,120; fx ondas; fx treme; som trovao .5; !:TCHIBUM!] montanha caindo no *mar* [cena caverna; =davi@50.toca; fx notas; som harpa .5] e *louvor* dentro da caverna!",
+  "plano": "alfabetica",
+  "semana": 20,
+  "titulo": "SEDE DE DEUS",
+  "musica": "lago",
+  "cenas": "Sl 40; Sl 42; Sl 46; Sl 51; Sl 57; Sl 63; Sl 73",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "cisterna",
+   "etiqueta": "Resumo da semana 20",
+   "roteiro": "[v:SEDE; a:DE DEUS; =davi@50.festa; =lama@50,22x1.2; fx notas] Imagina sair de um poço de *lama* cantando, [cena mar; =monte@60,60x1.1; monte@60,120; fx ondas; fx treme; som trovao .5; !:TCHIBUM!] montanha caindo no *mar* [cena caverna; =davi@50.toca; fx notas; som harpa .5] e *louvor* dentro da caverna! [cena sala; =vovo@22.acena; =menino_hoje@40; =papai@60.acena; =menina_hoje@80; *celular@50,39x.85; g:HOJE O GRUPO ABRE] Foi isso que a gente *leu* nesta semana! E hoje o grupo vai ser *aberto*, pra todo mundo conversar. [vovo.festa; papai.festa; menino_hoje.festa; menina_hoje.festa; ~balao1@20,41x.85; ~balao2@80,39x.85] *Bora* lá?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "campo_seco",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=homem@50.triste; v:PENSA COMIGO] Pensa comigo: no Salmo quarenta e dois, a pessoa conversa com a própria *alma*: [homem.fala; fala homem:Alma, por que essa tristeza?] por que você está tão *triste*? [homem.cima; fx luz; g:ESPERA EM DEUS!] *Espera* em Deus! [cena campo; =jovem_hoje@24.pensa; =moca_hoje@46.pensa; =vovozinho@70.pensa; =menina_hoje@88.pensa; ~balao3@34,41; ~balao2@80,39; a:E VOCÊ?] Se você falasse com a *sua* alma hoje, o que diria pra ela?"
+  },
+  "final": "FINAL 3"
+ },
+ {
+  "gancho": "[v:DEBAIXO; a:DAS ASAS; =ninho@50,-6x1.7; ~passaro@50,58; som passaros .5] Imagina um *passarinho* morando na casa de Deus, [cena papel; ~calendario@34,44x1.4; ~relogio@70,44x1.5; som tic] mil anos passando feito *um dia* [cena noite; =homem@46.anda:lampada; fx luz homem] e uma *lâmpada* só pro seu pé!",
+  "plano": "alfabetica",
+  "semana": 21,
+  "titulo": "DEBAIXO DAS ASAS",
+  "musica": "piano",
+  "cenas": "Sl 84; Sl 90; Sl 91; Sl 103; Sl 107; Sl 119; Sl 121",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "templo",
+   "etiqueta": "Resumo da semana 21",
+   "roteiro": "[v:DEBAIXO; a:DAS ASAS; =ninho@50,-6x1.7; ~passaro@50,58; som passaros .5] Imagina um *passarinho* morando na casa de Deus, [cena papel; ~calendario@34,44x1.4; ~relogio@70,44x1.5; som tic] mil anos passando feito *um dia* [cena noite; =homem@46.anda:lampada; fx luz homem] e uma *lâmpada* só pro seu pé! [cena festa; =vovozinho@20.acena; =moca_hoje@40.acena; =jovem_hoje@60.acena; =mamae@80.acena; *biblia_aberta@50,-330x1.2; g:HOJE O GRUPO ABRE] Isso tudo está na leitura desta *semana*! E hoje o grupo vai ser *aberto* pra falar sobre ela. [vovozinho.festa; moca_hoje.festa; jovem_hoje.festa; mamae.festa; ~balao1@18,40x.85; ~balao2@84,38x.85; !:SE PREPARA!] Vamos *relembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "deserto",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=viajante@50.cansado; v:PENSA COMIGO] Pensa comigo: o Salmo cento e sete conta quatro *histórias*: [lista:PERDIDOS/PRESOS/DOENTES/NA TEMPESTADE; item+] gente perdida, [item+] *presa*, [item+] doente [item+] e na *tempestade*. [limpa; viajante.cima; fx luz; !:DEUS OUVIU!] Os quatro gritam pra Deus, e os quatro são *ouvidos*. [cena sala; =papai@20.pensa; =menina_hoje@39.pensa; =vovo@60.pensa; =jovem_hoje@81.pensa; ~balao1@30,41; ~balao2@72,39; a:E VOCÊ?] Qual dessas quatro parece a *sua*?"
+  },
+  "final": "FINAL 4"
+ },
+ {
+  "gancho": "[v:TUDO O QUE; a:RESPIRA LOUVE; =povo@26x.88.triste; =arvore@76,-130x1.7; =harpa@66,-96x1.15; =harpa#2@86,-90x1.05] Imagina *harpa* pendurada em árvore, [cena palacio; =salomao@80; =rainha_saba@46; =camelo@16,-20x.8; *interroga@46,39x.9] uma rainha que viaja só pra fazer *pergunta* [cena campo; =povo@50.louvor; =leao@13,14x.8; =ovelha@88,14; ~passaro@24,42; ~passaro2@78,40; fx notas; som coro .5] e tudo o que respira *cantando*!",
+  "plano": "alfabetica",
+  "semana": 22,
+  "titulo": "TUDO O QUE RESPIRA LOUVE",
+  "musica": "sol",
+  "cenas": "Sl 126; Sl 133; Sl 137; Sl 139; Sl 150; 1Rs 3; 1Rs 10",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "babilonia",
+   "etiqueta": "Resumo da semana 22",
+   "roteiro": "[v:TUDO O QUE; a:RESPIRA LOUVE; =povo@26x.88.triste; =arvore@76,-130x1.7; =harpa@66,-96x1.15; =harpa#2@86,-90x1.05] Imagina *harpa* pendurada em árvore, [cena palacio; =salomao@80; =rainha_saba@46; =camelo@16,-20x.8; *interroga@46,39x.9] uma rainha que viaja só pra fazer *pergunta* [cena campo; =povo@50.louvor; =leao@13,14x.8; =ovelha@88,14; ~passaro@24,42; ~passaro2@78,40; fx notas; som coro .5] e tudo o que respira *cantando*! [cena sala; =turma@50,-6; *celular@50,40x.9; ~balao1@20,37x.9; ~balao2@80,35x.9; g:HOJE O GRUPO ABRE] Tudo isso a gente *leu* nesta semana! E hoje o grupo vai ser *aberto* pra gente conversar. [turma.festa; !:BORA LEMBRAR?] Bora *lembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "babilonia",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=povo@26x.88.triste; =arvore@76,-130x1.7; =harpa@66,-96x1.15; =harpa#2@86,-90x1.05; v:PENSA COMIGO] Pensa comigo: longe de casa, o povo pendura a *harpa*: como *cantar* aqui? [cena jerusalem; =povo@50.rindo; fx confete; fx notas; som festa .4] Na volta, a boca se enche de *riso*, e parece até sonho! [cena sala; =turma@50,-6.pensa; ~balao1@20,41; ~balao3@80,39; a:E VOCÊ?] E hoje, a *sua* harpa está pendurada ou tocando?"
+  },
+  "final": "FINAL 1"
+ },
+ {
+  "gancho": "[v:ELIAS; a:E ELISEU; =elias@28.senta; ~corvo_pao@64,43x1.4] Imagina *corvo* trazendo o almoço, [cena jordao; =naama@50,-6.lava; fx ondas; som ondas .5; !:7 VEZES!] um general mergulhando *sete vezes* [cena rio; =eliseu@24.festa; *machado@62,40x1.3; som pop; !:BOIOU!] e um machado que *boia*!",
+  "plano": "alfabetica",
+  "semana": 23,
+  "titulo": "ELIAS E ELISEU",
+  "musica": "travessa",
+  "cenas": "1Rs 17; 1Rs 18; 1Rs 19; 2Rs 2; 2Rs 4; 2Rs 5; 2Rs 6; Rm 8",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "rio",
+   "etiqueta": "Resumo da semana 23",
+   "roteiro": "[v:ELIAS; a:E ELISEU; =elias@28.senta; ~corvo_pao@64,43x1.4] Imagina *corvo* trazendo o almoço, [cena jordao; =naama@50,-6.lava; fx ondas; som ondas .5; !:7 VEZES!] um general mergulhando *sete vezes* [cena rio; =eliseu@24.festa; *machado@62,40x1.3; som pop; !:BOIOU!] e um machado que *boia*! [cena festa; =turma@50,-6.acena; *calendario@50,39.5x1.05; g:HOJE O GRUPO ABRE] Tudo isso estava na nossa *leitura*! E, como hoje é sábado, o grupo vai ser *aberto* pra conversa. [turma.festa; ~balao1@18,44x.8; ~balao2@84,42x.8; !:VEM VER!] Vem *relembrar* comigo!"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "caverna",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=elias@50.medo; fx vento; som vento .6; v:PENSA COMIGO] Pensa comigo: passa um *vento* forte, [fx treme; som trovao .5] um terremoto, [fx fogo] um *fogo*... e Deus não estava neles. [fx -fogo; fx -vento; elias.cima; fx luz; g:VOZ BAIXINHA] Depois, uma voz bem *baixinha*. [cena casa; =vovo@20.pensa; =menino_hoje@40.pensa; =mamae@60.pensa; =papai@81.pensa; ~balao2@28,41; ~balao1@74,39; a:E VOCÊ?] No meio de tanto *barulho*, como você faz pra ouvir Deus?"
+  },
+  "final": "FINAL 2"
+ },
+ {
+  "gancho": "[v:DEUS OLHA; a:O CORAÇÃO; =samuel_menino@50.susto; fx luz samuel_menino; !:SAMUEL!] Imagina uma voz chamando no *escuro*, [cena acampamento; =saul@51,4.medo; =saco@36,20x1.4; =saco#2@64,16x1.5; !:SUMIU!] um rei escondido na *bagagem* [cena batalha; =davi@24.gira; =golias@72; som vupt; !:ZUM!] e um menino contra um *gigante*!",
+  "plano": "alfabetica",
+  "semana": 24,
+  "titulo": "DEUS OLHA O CORAÇÃO",
+  "musica": "natural",
+  "cenas": "Rm 12; Rt 2; 1Sm 1; 1Sm 3; 1Sm 10; 1Sm 16; 1Sm 17; 1Sm 24",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "tabernaculo",
+   "etiqueta": "Resumo da semana 24",
+   "roteiro": "[v:DEUS OLHA; a:O CORAÇÃO; =samuel_menino@50.susto; fx luz samuel_menino; !:SAMUEL!] Imagina uma voz chamando no *escuro*, [cena acampamento; =saul@51,4.medo; =saco@36,20x1.4; =saco#2@64,16x1.5; !:SUMIU!] um rei escondido na *bagagem* [cena batalha; =davi@24.gira; =golias@72; som vupt; !:ZUM!] e um menino contra um *gigante*! [cena sala; =vovo@22.acena; =menino_hoje@40; =papai@60.acena; =menina_hoje@80; *celular@50,39x.85; g:HOJE O GRUPO ABRE] Foi isso que a gente *leu* nesta semana! E hoje o grupo vai ser *aberto*, pra todo mundo conversar. [vovo.festa; papai.festa; menino_hoje.festa; menina_hoje.festa; ~balao1@20,41x.85; ~balao2@80,39x.85] *Bora* lá?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "belem",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=samuel@20.pensa; =homem@58x1.12; =homem2@78,-10; v:PENSA COMIGO] Pensa comigo: Samuel olha pro irmão *mais alto* de Davi e pensa: é esse! [samuel.confuso; fx luz; !:NÃO É ELE!] E Deus diz: vocês olham a *aparência*. Eu olho o *coração*. [cena campo; =jovem_hoje@24.pensa; =moca_hoje@46.pensa; =vovozinho@70.pensa; =menina_hoje@88.pensa; ~balao3@34,41; ~balao2@80,39; *coracao@57,37x.9; a:E VOCÊ?] Olhando pro *seu* coração agora, o que Deus vê?"
+  },
+  "final": "FINAL 3"
+ },
+ {
+  "gancho": "[v:UM LUGAR; a:NA MESA DO REI; =davi_rei@56.danca; =povo@18x.72.festa; fx notas; fx confete; som festa .4] Imagina um rei *dançando* na rua, [cena floresta; =carvalho@56,-110x1.75; =absalao@56,-96.susto; som boing; !:PRESO!] um príncipe pendurado na *árvore* [cena floresta; =brasa@50,8x1.4; fx fogo; fx incendio; som fogo .8; !:PEGOU FOGO!] e uma faísca que queima a *floresta* toda!",
+  "plano": "alfabetica",
+  "semana": 25,
+  "titulo": "UM LUGAR NA MESA DO REI",
+  "musica": "jardim",
+  "cenas": "2Sm 6; 2Sm 9; 2Sm 12; 2Sm 18; Sf 3; 1Ts 5; Tg 3",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "jerusalem",
+   "etiqueta": "Resumo da semana 25",
+   "roteiro": "[v:UM LUGAR; a:NA MESA DO REI; =davi_rei@56.danca; =povo@18x.72.festa; fx notas; fx confete; som festa .4] Imagina um rei *dançando* na rua, [cena floresta; =carvalho@56,-110x1.75; =absalao@56,-96.susto; som boing; !:PRESO!] um príncipe pendurado na *árvore* [cena floresta; =brasa@50,8x1.4; fx fogo; fx incendio; som fogo .8; !:PEGOU FOGO!] e uma faísca que queima a *floresta* toda! [cena festa; =vovozinho@20.acena; =moca_hoje@40.acena; =jovem_hoje@60.acena; =mamae@80.acena; *biblia_aberta@50,-330x1.2; g:HOJE O GRUPO ABRE] Isso tudo está na leitura desta *semana*! E hoje o grupo vai ser *aberto* pra falar sobre ela. [vovozinho.festa; moca_hoje.festa; jovem_hoje.festa; mamae.festa; ~balao1@18,40x.85; ~balao2@84,38x.85; !:SE PREPARA!] Vamos *relembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "palacio",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=davi_rei@24.fala; =mefibosete@70.medo; v:PENSA COMIGO] Pensa comigo: Mefibosete não podia *andar*, e se chamava de cachorro *morto*. [cena palacio; =mesa_farta@50,14x1.25; =davi_rei@20.festa; =mefibosete@80.festa; fx coracoes] E o rei Davi diz: você vai comer na *minha mesa*, todo dia! [cena sala; =papai@20.pensa; =menina_hoje@39.pensa; =vovo@60.pensa; =jovem_hoje@81.pensa; ~balao1@30,41; ~balao2@72,39; a:E VOCÊ?] Quem *você* podia chamar pra sua mesa nesta semana?"
+  },
+  "final": "FINAL 4"
+ },
+ {
+  "gancho": "[v:ATÉ A LINHA; a:DE CHEGADA; =idoso@22.cruza; =timoteo@50.medo; =idosa@80.cruza] Imagina um jovem líder no meio dos *mais velhos*, [cena templo; =anjo@24; =sacerdote@56.festa; fx brilhos sacerdote; som brilho .6; !:TROCOU!] roupa suja trocada por roupa de *festa* [cena jerusalem; =jumento@44; =jesus/jumento.acena; =povo@82x.8.festa; fx folhas] e um Rei num *jumentinho*!",
+  "plano": "alfabetica",
+  "semana": 26,
+  "titulo": "ATÉ A LINHA DE CHEGADA",
+  "musica": "alegre",
+  "cenas": "1Tm 4; 1Tm 6; 2Tm 1; 2Tm 4; Zc 3; Zc 4; Zc 9",
+  "abertura": {
+   "ref": "ABERTURA",
+   "fundo": "igreja",
+   "etiqueta": "Resumo da semana 26",
+   "roteiro": "[v:ATÉ A LINHA; a:DE CHEGADA; =idoso@22.cruza; =timoteo@50.medo; =idosa@80.cruza] Imagina um jovem líder no meio dos *mais velhos*, [cena templo; =anjo@24; =sacerdote@56.festa; fx brilhos sacerdote; som brilho .6; !:TROCOU!] roupa suja trocada por roupa de *festa* [cena jerusalem; =jumento@44; =jesus/jumento.acena; =povo@82x.8.festa; fx folhas] e um Rei num *jumentinho*! [cena sala; =turma@50,-6; *celular@50,40x.9; ~balao1@20,37x.9; ~balao2@80,35x.9; g:HOJE O GRUPO ABRE] Tudo isso a gente *leu* nesta semana! E hoje o grupo vai ser *aberto* pra gente conversar. [turma.festa; !:BORA LEMBRAR?] Bora *lembrar*?"
+  },
+  "pergunta": {
+   "ref": "PERGUNTA",
+   "fundo": "obras",
+   "etiqueta": "Pergunta da semana",
+   "roteiro": "[=zorobabel@34.martela; =pedra&3@66,12; v:PENSA COMIGO] Pensa comigo: Zacarias fala do dia das *coisas pequenas*. [cena festa; =turma@50,-6.festa; fx confete; som festa .5; !:CHEGAMOS!] E olha só: um *pouquinho* por dia, e a gente chegou ao fim da *Bíblia inteira*! [cena sala; =turma@50,-6.pensa; ~balao1@20,41; ~balao3@80,39; a:E VOCÊ?] De tudo o que você leu, qual história vai *levar* pra vida?"
+  },
+  "final": "FINAL 1"
  }
 ]

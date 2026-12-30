@@ -781,7 +781,7 @@
   "peso": 2,
   "fundo": "templo",
   "etiqueta": "Salmo 84",
-  "roteiro": "[=altar_pedra@50,-20x1.1; =ninho@50,-124x.9; ~pardal@50,42; v:UM NINHO NO ALTAR] Adivinha quem mora na casa de Deus? Um *passarinho*! Fez o ninho pertinho do *altar*. [<homem@22.festa; >mulher@80.festa; fx notas; limpa; a:1 DIA AQUI...; !:VALE MAIS QUE 1000!] E o salmo canta: um *dia* aqui vale mais que *mil* em outro lugar! [cena jerusalem; =porta@50,-10x1.1; =homem@26.acena; g:NEM QUE SEJA NA PORTA] Prefiro ficar só na *porta* da casa do meu Deus!"
+  "roteiro": "[=altar_pedra@50,-20x1.1; =ninho@50,-124x.9; ~pardal@50,42; v:UM NINHO NO ALTAR] Adivinha quem mora na casa de Deus? Um *passarinho*! Fez o ninho pertinho do *altar*. [<homem@22.festa; >mulher@80.festa; fx notas; limpa; a:1 DIA AQUI...; !:1 VALE 1000!] E o salmo canta: um *dia* aqui vale mais que *mil* em outro lugar! [cena jerusalem; =porta@50,-10x1.1; =homem@26.acena; g:NEM QUE SEJA NA PORTA] Prefiro ficar só na *porta* da casa do meu Deus!"
  },
  {
   "ref": "Sl 90",
@@ -844,7 +844,7 @@
   "peso": 2,
   "fundo": "babilonia",
   "etiqueta": "Salmo 137",
-  "roteiro": "[=povo@26x.88.triste; =arvore@76,-20x1.4; v:LONGE DE CASA] Levado pra *Babilônia*, o povo senta e chora de saudade. [*harpa@68,-100; *harpa#2@84,-116; som harpa .5; a:HARPA PENDURADA] As harpas? *Penduradas* nas árvores. [>babilonio@58.rindo; fala babilonio:Cantem uma música!; limpa; b:CANTA AÍ!] E os babilônios pedem: canta uma música de *Sião*! [povo.chora; limpa; !:COMO?] E eles: como cantar tão *longe* de casa?"
+  "roteiro": "[=povo@26x.88.triste; =arvore@80,-130x1.7; v:LONGE DE CASA] Levado pra *Babilônia*, o povo senta e chora de saudade. [*harpa@70,-96x1.15; *harpa#2@90,-90x1.05; som harpa .5; a:HARPA PENDURADA] As harpas? *Penduradas* nas árvores. [>babilonio@58.rindo; fala babilonio:Cantem uma música!; limpa; b:CANTA AÍ!] E os babilônios pedem: canta uma música de *Sião*! [povo.chora; limpa; !:COMO?] E eles: como cantar tão *longe* de casa?"
  },
  {
   "ref": "Sl 139",
@@ -942,7 +942,7 @@
   "peso": 3,
   "fundo": "campo",
   "etiqueta": "Isaías 11",
-  "roteiro": "[=toco@50x1.5; v:BROTOU DO TOCO!; som brilho] De um toco *cortado* nasce um broto. E aí, imagina: [cena jardim; =lobo@22,-6; =cordeiro@42,12; limpa; a:LOBO + CORDEIRO] o *lobo* morando com o cordeiro, [>cabrito@62,10; >leopardo@82,-8; b:LEOPARDO + CABRITO] o leopardo deitado com o *cabrito*, [cena campo; =leao@28.come; =boi@74!.come; =feixe@50,8; !:LEÃO COMENDO PALHA?!] o *leão* comendo palha igual boi... [_menino@50,-24.festa; fx confete; limpa; g:UM MENINO GUIA TODOS] e quem guia todo mundo é uma *criança*!"
+  "roteiro": "[=toco@50x1.5; v:BROTOU DO TOCO!; som brilho] De um toco *cortado* nasce um broto. E aí, imagina: [cena jardim; =lobo@22,-6; =cordeiro@42,12; limpa; a:LOBO + CORDEIRO] o *lobo* morando com o cordeiro, [>cabrito@62,10; >leopardo@82,-8; b:LEOPARDO + CABRITO] o leopardo deitado com o *cabrito*, [cena campo; =leao@28.come; =boi@74!.come; =feixe@50,8; !:PALHA?!] o *leão* comendo palha igual boi... [_menino@50,-24.festa; fx confete; limpa; g:UM MENINO GUIA TODOS] e quem guia todo mundo é uma *criança*!"
  },
  {
   "ref": "Is 35",
@@ -1166,7 +1166,7 @@
   "peso": 3,
   "fundo": "praia",
   "etiqueta": "Jonas 1",
-  "roteiro": "[=jonas@30; =placa@56,-10x1.1; v:VAI PRA NÍNIVE!] Deus manda Jonas pra *Nínive*. E ele? Foge pro lado *contrário*! [cena tempestade; =barco@50,20x1.5; =marinheiro/barco.0.medo; =jonas/barco.1.dorme; fx chuva; fx raio; som trovao .7; a:ELE DORMINDO?!] Vem uma *tempestade*, e ele... dormindo! [jonas.fala; fala jonas:Me joguem no mar!; limpa; b:A CULPA É MINHA] Me joguem no *mar*! [cena fundo_mar; ^jonas@36,-60.susto; fx bolhas; ~baleia!@74,50x1.4; som bolhas; som ondas .7; !:GLUP!; g:UM PEIXE ENORME] Tchibum! E um *peixe* enorme engole o Jonas."
+  "roteiro": "[=jonas@30; =placa@56,-10x1.1; v:VAI PRA NÍNIVE!] Deus manda Jonas pra *Nínive*. E ele? Foge pro lado *contrário*! [cena tempestade; =barco@50,20x1.5; =marinheiro/barco.0.medo; =jonas/barco.1.dorme; fx chuva; fx raio; som trovao .7; a:ELE DORMINDO?!] Vem uma *tempestade*, e ele... dormindo! [jonas.fala; fala jonas:Me joguem no mar!; limpa; b:A CULPA É MINHA] Me joguem no *mar*! [cena fundo_mar; ^jonas@36,-60.susto; fx bolhas; ~baleia!@74,50x1.4; som pop; som ondas .7; !:GLUP!; g:UM PEIXE ENORME] Tchibum! E um *peixe* enorme engole o Jonas."
  },
  {
   "ref": "Jn 2",
@@ -1397,7 +1397,7 @@
   "peso": 2,
   "fundo": "praia",
   "etiqueta": "João 21",
-  "roteiro": "[=barquinho@66,30x1.3; =pedro/barquinho.0.triste; =joao/barquinho.1.triste; <jesus_vivo@18; v:NENHUM PEIXE] A noite toda pescando, e *nada*. Da praia, alguém grita: joga do *outro* lado! [*rede_cheia@50,22; ~peixe@40,60; ~peixe2@84,58; pedro.susto; joao.festa; som ondas .6; limpa; !:153 PEIXES!] *Cento e cinquenta e três* peixes! [cena praia; =jesus_vivo@28; =pedro@60; =fogueira@44,14; *peixe@44,66x.7; limpa; a:CAFÉ DA MANHÃ NA PRAIA] Jesus fez até o *café da manhã*! [fala jesus_vivo:Você me ama?; pedro.triste; limpa; b:3 VEZES] E pergunta pra Pedro, *três vezes*: você me ama? [pedro.festa; =ovelha@82; fx coracoes; g:CUIDE DAS OVELHAS] Então *cuida* das minhas ovelhas."
+  "roteiro": "[=barquinho@66,30x1.3; =pedro/barquinho.0.triste; =joao/barquinho.1.triste; <jesus_vivo@18; v:NENHUM PEIXE] A noite toda pescando, e *nada*. Da praia, alguém grita: joga do *outro* lado! [*rede_cheia@50,22; ~peixe@40,60; ~peixe2@84,58; pedro.susto; joao.festa; som ondas .6; limpa; !:153 PEIXES!] *Cento e cinquenta e três* peixes! [cena praia; =jesus_vivo@28; =pedro@60; =fogueira@44,14; *peixe@44,57x.8; limpa; a:CAFÉ DA MANHÃ NA PRAIA] Jesus fez até o *café da manhã*! [fala jesus_vivo:Você me ama?; pedro.triste; limpa; b:3 VEZES] E pergunta pra Pedro, *três vezes*: você me ama? [pedro.festa; =ovelha@82; fx coracoes; g:CUIDE DAS OVELHAS] Então *cuida* das minhas ovelhas."
  },
  {
   "ref": "At 2",
@@ -1635,7 +1635,7 @@
   "peso": 3,
   "fundo": "ceu",
   "etiqueta": "Apocalipse 21",
-  "roteiro": "[=joao_velho@16.cima; fx luz; v:TUDO NOVO!] João vê um *novo* céu e uma nova *terra*. [cena nova_jerusalem; =joao_velho@16.susto; fx brilhos; limpa; a:RUA DE OURO] A cidade desce, com portas de *pérola* e rua de *ouro*! [=povo@62.chora; limpa; b:DEUS ENXUGA CADA LÁGRIMA] E Deus *enxuga* cada lágrima. [povo.festa; joao_velho.festa; fx confete; lista:SEM MORTE/SEM CHORO/SEM DOR; item+] Não tem mais *morte*, [item+] nem choro, [item+] nem *dor*. [fx coracoes; limpa; g:EU FAÇO NOVAS; b:TODAS AS COISAS] Eu faço *novas* todas as coisas!"
+  "roteiro": "[=joao_velho@16.cima; fx luz; v:TUDO NOVO!] João vê um *novo* céu e uma nova *terra*. [cena nova_jerusalem; =joao_velho@16.susto; fx brilhos; limpa; a:RUA DE OURO] A cidade desce, com portas de *pérola* e rua de *ouro*! [=povo@62.chora; limpa; b:SEM MAIS LÁGRIMAS] E Deus *enxuga* cada lágrima. [povo.festa; joao_velho.festa; fx confete; lista:SEM MORTE/SEM CHORO/SEM DOR; item+] Não tem mais *morte*, [item+] nem choro, [item+] nem *dor*. [fx coracoes; limpa; g:EU FAÇO NOVAS; b:TODAS AS COISAS] Eu faço *novas* todas as coisas!"
  },
  {
   "ref": "FINAL 1",
