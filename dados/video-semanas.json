@@ -1,9 +1,8 @@
 [
  {
-  "gancho": "[v:DO COMEÇO DE TUDO; a:ATÉ JOSÉ; =noe@17.acena; =abraao@39,-22.acena; =jose@62.acena; =jo@84,-22.acena] Imagina um *barco gigante*, [*arca@20,-318x.46] uma escada até o *céu* [*escada@51,-300x.36] e um irmão vendido por *vinte moedas*! [*moedas@82,-330x1.25; fx brilhos; jose.susto]",
   "plano": "cronologica",
   "semana": 1,
-  "titulo": "DO COMEÇO DE TUDO ATÉ JOSÉ",
+  "titulo": "Do começo de tudo até José",
   "musica": "ukulele",
   "cenas": "Gn 1; Gn 3; Gn 7; Gn 15; Gn 22; Gn 28; Gn 37; Gn 45; Jó 1",
   "abertura": {
@@ -21,17 +20,16 @@
   "final": "FINAL 2"
  },
  {
-  "gancho": "[v:JÓ PERGUNTA; a:DEUS RESPONDE; =jo@50.susto; fx vento; som vento .6] Imagina Deus falando do meio de um *redemoinho*, [cena nilo; =cestinho_bebe@52,34x2; =miria_menina@18,-6.susto; som ondas .4; !:BOIANDO!] um bebê boiando num *cestinho* [cena montes; =sarca@68,4x1.3; =moises@28.susto; fx brilhos sarca; som fogo .6; !:NÃO QUEIMA!] e um arbusto que pega fogo e *não queima*!",
   "plano": "cronologica",
   "semana": 2,
-  "titulo": "JÓ PERGUNTA DEUS RESPONDE",
+  "titulo": "Jó pergunta, Deus responde",
   "musica": "natural",
   "cenas": "Jó 19; Jó 38; Jó 42; Êx 1; Êx 2; Êx 3; Êx 7",
   "abertura": {
    "ref": "ABERTURA",
    "fundo": "campo",
    "etiqueta": "Resumo da semana 2",
-   "roteiro": "[v:JÓ PERGUNTA; a:DEUS RESPONDE; =jo@50.susto; fx vento; som vento .6] Imagina Deus falando do meio de um *redemoinho*, [cena nilo; =cestinho_bebe@52,34x2; =miria_menina@18,-6.susto; som ondas .4; !:BOIANDO!] um bebê boiando num *cestinho* [cena montes; =sarca@68,4x1.3; =moises@28.susto; fx brilhos sarca; som fogo .6; !:NÃO QUEIMA!] e um arbusto que pega fogo e *não queima*! [cena sala; =vovo@22.acena; =menino_hoje@40; =papai@60.acena; =menina_hoje@80; *celular@50,39x.85; g:HOJE O GRUPO ABRE] Foi isso que a gente *leu* nesta semana! E hoje o grupo vai ser *aberto*, pra todo mundo conversar. [vovo.festa; papai.festa; menino_hoje.festa; menina_hoje.festa; ~balao1@20,41x.85; ~balao2@80,39x.85] *Bora* lá?"
+   "roteiro": "[v:JÓ PERGUNTA,; a:DEUS RESPONDE; =jo@50.susto; fx vento; som vento .6] Imagina Deus falando do meio de um *redemoinho*, [cena nilo; =cestinho_bebe@52,34x2; =miria_menina@18,-6.susto; som ondas .4; !:BOIANDO!] um bebê boiando num *cestinho* [cena montes; =sarca@68,4x1.3; =moises@28.susto; fx brilhos sarca; som fogo .6; !:NÃO QUEIMA!] e um arbusto que pega fogo e *não queima*! [cena sala; =vovo@22.acena; =menino_hoje@40; =papai@60.acena; =menina_hoje@80; *celular@50,39x.85; g:HOJE O GRUPO ABRE] Foi isso que a gente *leu* nesta semana! E hoje o grupo vai ser *aberto*, pra todo mundo conversar. [vovo.festa; papai.festa; menino_hoje.festa; menina_hoje.festa; ~balao1@20,41x.85; ~balao2@80,39x.85] *Bora* lá?"
   },
   "pergunta": {
    "ref": "PERGUNTA",
@@ -42,10 +40,9 @@
   "final": "FINAL 3"
  },
  {
-  "gancho": "[v:DO EGITO; a:PRO DESERTO; =farao@50.susto; =ra&3@20,20; ^ra#2&3@80,24; som boing .5] Imagina *rã* pulando até na cama do rei, [cena praia; =mar_aberto@54,-10x1.02; =moises@16.cajadoalto; som ondas .5; !:ABRIU!] um mar que vira *corredor* [cena acampamento; =povo@50.susto; fx mana; som magia .4; !:É PÃO!] e pão caindo do *céu*!",
   "plano": "cronologica",
   "semana": 3,
-  "titulo": "DO EGITO PRO DESERTO",
+  "titulo": "Do Egito pro deserto",
   "musica": "praia",
   "cenas": "Êx 8; Êx 12; Êx 14; Êx 16; Êx 17; Êx 20; Êx 32; Êx 40",
   "abertura": {
@@ -63,10 +60,9 @@
   "final": "FINAL 4"
  },
  {
-  "gancho": "[v:NO DESERTO; a:COM DEUS; <espia1@20; <espia2@82; =cacho@51,-30x1.9] Imagina uma uva que precisa de *dois homens* pra carregar, [cena tabernaculo; =arao@28.susto; *vara_florida@62,6x1.25; fx petalas; som brilho .6; !:BROTOU!] um pedaço de pau que dá *flor* [cena estrada; =balaao@22.susto; =jumento!@64; fala jumento:Ei!; som boing] e uma jumenta que *fala*!",
   "plano": "cronologica",
   "semana": 4,
-  "titulo": "NO DESERTO COM DEUS",
+  "titulo": "No deserto com Deus",
   "musica": "fazenda",
   "cenas": "Lv 16; Lv 19; Nm 13; Nm 17; Nm 20; Nm 21; Nm 22",
   "abertura": {
@@ -84,10 +80,9 @@
   "final": "FINAL 1"
  },
  {
-  "gancho": "[v:ATRAVESSANDO; a:O JORDÃO; =raabe@62.medo; =espias@24,-10x.9.medo; !:SHHH!] Imagina espiões escondidos no *terraço*, [cena jordao; =sacerdote@28; =arca_alianca@50; =sacerdote#2@72; fx ondas; som ondas .5; !:PAROU!] um rio que *para* de correr [cena deserto; =muralha_caindo@50,-70x1.45; =povo@50,18.festa; fx treme; fx poeira muralha_caindo; som trovao .6; !:CAIU!] e uma muralha que cai com um *grito*!",
   "plano": "cronologica",
   "semana": 5,
-  "titulo": "ATRAVESSANDO O JORDÃO",
+  "titulo": "Atravessando o Jordão",
   "musica": "leve",
   "cenas": "Nm 35; Dt 6; Dt 30; Dt 34; Js 2; Js 3; Js 6; Js 9",
   "abertura": {
@@ -105,10 +100,9 @@
   "final": "FINAL 2"
  },
  {
-  "gancho": "[v:JUÍZES, RUTE; a:E SAMUEL; =josue@24.apontae; =soldados@62x.85.susto; *sol@76,40x.95] Imagina o *sol* parado no meio do céu, [cena acampamento_noite; =gideao@18.sopra; =trezentos@62.segura:tocha; *cacos@44,34x1.3; som baque .6; !:CRÁS!] trezentos homens quebrando *jarro* [cena tabernaculo; =samuel_menino@50.susto; fx luz samuel_menino; !:SAMUEL!] e uma voz chamando um menino de *noite*!",
   "plano": "cronologica",
   "semana": 6,
-  "titulo": "JUÍZES, RUTE E SAMUEL",
+  "titulo": "Juízes, Rute e Samuel",
   "musica": "brinca",
   "cenas": "Js 10; Jz 4; Jz 7; Jz 14; Jz 16; Rt 2; 1Sm 1; 1Sm 3",
   "abertura": {
@@ -126,10 +120,9 @@
   "final": "FINAL 3"
  },
  {
-  "gancho": "[v:DE SAUL; a:ATÉ DAVI; =saul@51,4.medo; =saco@36,20x1.4; =saco#2@64,16x1.5] Imagina um rei escondido no meio da *bagagem*, [cena batalha; =davi@24.gira; =golias@72; som vupt; !:ZUM!] um gigante contra *uma pedrinha* [cena jerusalem; =davi_rei@56.danca; =povo@18x.72.festa; fx notas; fx confete; som festa .4] e um rei *dançando* no meio da rua!",
   "plano": "cronologica",
   "semana": 7,
-  "titulo": "DE SAUL ATÉ DAVI",
+  "titulo": "De Saul até Davi",
   "musica": "heroi",
   "cenas": "1Sm 10; 1Sm 16; 1Sm 17; 1Sm 24; 2Sm 6; 2Sm 9; 2Sm 12; 2Sm 18",
   "abertura": {
@@ -147,10 +140,9 @@
   "final": "FINAL 4"
  },
  {
-  "gancho": "[v:CANTANDO; a:COM DAVI; =arvore_fruto@50,-14x1.6; fx brilhos] Imagina uma árvore que *nunca* murcha, [cena campo; =davi@50.cima; *sol@22,40x1.1; som brilho .5] um céu que *fala* sem usar palavra [cena campo; =filisteus@84,-60x.62.bravo; =mesa_farta@54,16x1.2; =davi@20.festa; !:BORA COMER!] e uma mesa pronta na frente do *inimigo*!",
   "plano": "cronologica",
   "semana": 8,
-  "titulo": "CANTANDO COM DAVI",
+  "titulo": "Cantando com Davi",
   "musica": "harpa",
   "cenas": "2Sm 22; Sl 1; Sl 8; Sl 19; Sl 23; Sl 27; Sl 42",
   "abertura": {
@@ -168,10 +160,9 @@
   "final": "FINAL 1"
  },
  {
-  "gancho": "[v:SALMOS; a:PRA TODA HORA; =davi@50.toca; fx notas; som harpa .5] Já pensou em *cantar* escondido numa caverna, [cena templo; =homem@50.festa; *calendario@80,50x.85; !:1 VALE 1000!] trocar mil dias por *um só* [cena campo; =davi_rei@50.ora; *coracao@50,38x1.3; fx coracoes] e pedir pra Deus um *coração* novo?",
   "plano": "cronologica",
   "semana": 9,
-  "titulo": "SALMOS PRA TODA HORA",
+  "titulo": "Salmos pra toda hora",
   "musica": "graca",
   "cenas": "Sl 46; Sl 51; Sl 57; Sl 63; Sl 73; Sl 84; Sl 90",
   "abertura": {
@@ -189,10 +180,9 @@
   "final": "FINAL 2"
  },
  {
-  "gancho": "[v:DE ONDE VEM; a:O SOCORRO; =homem@50.feliz; =aguia@50,47x1.6] Já se imaginou embaixo de *asas* enormes, [cena montes; =homem@50.festa; =nuvem_escura@50,40x1.3; nuvem_escura@130,36; som vupt] com os erros jogados pra *longe* [cena deserto_noite; =viajante@46.dorme; =fogueira@78,6; fx estrelas] e com alguém que *nunca* cochila cuidando de você?",
   "plano": "cronologica",
   "semana": 10,
-  "titulo": "DE ONDE VEM O SOCORRO",
+  "titulo": "De onde vem o socorro",
   "musica": "esperanca",
   "cenas": "Sl 91; Sl 103; Sl 107; Sl 119; Sl 121; Sl 126; Sl 133",
   "abertura": {
@@ -210,10 +200,9 @@
   "final": "FINAL 3"
  },
  {
-  "gancho": "[v:SALOMÃO; a:E ELIAS; =elias@28.senta; ~corvo_pao@64,43x1.4] Imagina *corvo* entregando comida, [cena montes; =elias@18.cima; =altar_pedra@58,-4x1.3; fx fogo altar_pedra; fx raio; som trovao .6; !:FOGO!] fogo do céu num altar *molhado* [cena campo; =formiga@58x2.4; =moco@22.dorme; !:ACORDA!] e uma formiga dando *aula*!",
   "plano": "cronologica",
   "semana": 11,
-  "titulo": "SALOMÃO E ELIAS",
+  "titulo": "Salomão e Elias",
   "musica": "travessa",
   "cenas": "Sl 139; Sl 150; 1Rs 3; 1Rs 10; 1Rs 17; 1Rs 18; 1Rs 19; Pv 6",
   "abertura": {
@@ -231,10 +220,9 @@
   "final": "FINAL 4"
  },
  {
-  "gancho": "[v:SABEDORIA; a:DE TODO DIA; =homem@28.bravo; =mulher@70.abencoa; homem.feliz; fx coracoes] Já viu palavra calma *apagar* a raiva, [cena palacio; =trono@44,-10; =lagartixa@70,16x1.9; !:OI, REI!] *lagartixa* em palácio [cena festa; =povo@50.danca; fx notas; som festa .4] e hora marcada até pra *dançar*?",
   "plano": "cronologica",
   "semana": 12,
-  "titulo": "SABEDORIA DE TODO DIA",
+  "titulo": "Sabedoria de todo dia",
   "musica": "rosa",
   "cenas": "Pv 15; Pv 22; Pv 30; Pv 31; Ec 3; Ct 8; 1Cr 4",
   "abertura": {
@@ -252,10 +240,9 @@
   "final": "FINAL 1"
  },
  {
-  "gancho": "[v:REIS, TEMPLO; a:E LOUVOR; =davi@50.susto; <homem@20.oferece:jarro_agua; >homem2@80.festa] Imagina arriscar a *vida* por um gole de água, [cena templo; =sacerdotes@50.adora; *nuvem_ouro@50,43x2.4; *nuvem_ouro#2@20,47x1.6; fx luz; !:ENCHEU TUDO!] uma nuvem que *enche* o templo [cena batalha; =cantores@50.louvor; fx notas; som coro .5] e um exército que vai pra guerra *cantando*!",
   "plano": "cronologica",
   "semana": 13,
-  "titulo": "REIS, TEMPLO E LOUVOR",
+  "titulo": "Reis, templo e louvor",
   "musica": "alegre",
   "cenas": "1Cr 11; 1Cr 16; 1Cr 21; 1Cr 29; 2Cr 5; 2Cr 10; 2Cr 14; 2Cr 20",
   "abertura": {
@@ -273,10 +260,9 @@
   "final": "FINAL 2"
  },
  {
-  "gancho": "[v:DE ELISEU; a:ATÉ JONAS; =eliseu@22.susto; =carro_fogo@62,-60x1.1; =cavalo_fogo@86,-64x.9; fx vento; som fogo .5] Imagina um *carro de fogo* no céu, [cena rio; =eliseu@24.festa; *machado@62,40x1.3; som pop; !:BOIOU!] um machado *boiando* no rio [cena trevas; =jonas@50.ora; fx bolhas; ~peixinhos@22,42] e alguém orando na barriga de um *peixe*!",
   "plano": "cronologica",
   "semana": 14,
-  "titulo": "DE ELISEU ATÉ JONAS",
+  "titulo": "De Eliseu até Jonas",
   "musica": "filhote",
   "cenas": "2Cr 34; 2Rs 2; 2Rs 4; 2Rs 5; 2Rs 6; Jn 1; Jn 2; Jn 4",
   "abertura": {
@@ -294,10 +280,9 @@
   "final": "FINAL 3"
  },
  {
-  "gancho": "[v:OS PROFETAS; a:FALAM; =amos@50.fala; fx ondas; som riacho .5] Imagina a justiça correndo feito *rio*, [cena templo; =isaias@18.susto; =serafim@50,-110.voa; =serafim#2@78,-150x.9.voa; fx luz; !:UAU!] anjos com *seis asas* [cena jardim; =lobo@34,-4; =cordeiro@62,12; fx coracoes] e um lobo morando com o *cordeiro*!",
   "plano": "cronologica",
   "semana": 15,
-  "titulo": "OS PROFETAS FALAM",
+  "titulo": "Os profetas falam",
   "musica": "voo",
   "cenas": "Am 5; Am 7; Os 2; Os 11; Is 6; Is 9; Is 11",
   "abertura": {
@@ -315,10 +300,9 @@
   "final": "FINAL 4"
  },
  {
-  "gancho": "[v:ISAÍAS; a:E A ESPERANÇA; =cacto@86,-14; *flor_verm@16,8x1.4; *flor@34,-6x1.2; *lirio@50,14x1.1; *flor_azul@68,-4x1.3; fx petalas] Imagina um *deserto* todo florido, [cena montes; =moco@38.festa; ~aguia@66,40x1.5; fx vento; som vento .3] gente cansada voando feito *águia* [cena manha; =familia@50.festa; fx luz; fx coracoes] e um povo gravado na *palma da mão* de Deus!",
   "plano": "cronologica",
   "semana": 16,
-  "titulo": "ISAÍAS E A ESPERANÇA",
+  "titulo": "Isaías e a esperança",
   "musica": "ceu",
   "cenas": "Is 35; Is 40; Is 43; Is 49; Is 53; Is 55; Is 58",
   "abertura": {
@@ -336,10 +320,9 @@
   "final": "FINAL 1"
  },
  {
-  "gancho": "[v:NAS MÃOS; a:DO OLEIRO; =oleiro@24; =barro@52x1.4; =vaso_barro@80x1.1] Imagina um vaso que estraga e vira *outro*, [cena festa; =povo@50.festa; fx notas; som coro .5] Deus *cantando* de alegria [cena prisao; =jeremias@34.festa; =moedas@62,12x1.5; som tic; !:COMPROU!] e alguém preso comprando um *terreno*!",
   "plano": "cronologica",
   "semana": 17,
-  "titulo": "NAS MÃOS DO OLEIRO",
+  "titulo": "Nas mãos do oleiro",
   "musica": "viola",
   "cenas": "Mq 6; Sf 3; Hc 3; Jr 1; Jr 18; Jr 29; Jr 32",
   "abertura": {
@@ -357,10 +340,9 @@
   "final": "FINAL 2"
  },
  {
-  "gancho": "[v:JEREMIAS; a:E EZEQUIEL; =rei@32.lanca:rolinho; =fogueira@68,6x1.2; fx fogo fogueira; som fogo .6] Imagina um rei *queimando* um livro, [cena cisterna; =jeremias@50.triste; =lama@50,22x1.3; !:PLOFT!] um profeta afundando na *lama* [cena aldeia; =ezequiel@46.come:rolinho; *mel@76,6x1.2; som pop; !:NHAC!] e outro *comendo* um rolo com gosto de mel!",
   "plano": "cronologica",
   "semana": 18,
-  "titulo": "JEREMIAS E EZEQUIEL",
+  "titulo": "Jeremias e Ezequiel",
   "musica": "coracao",
   "cenas": "Jr 36; Jr 38; Jr 51; Lm 3; Ez 1; Ez 3; Ez 4; Ez 11",
   "abertura": {
@@ -378,10 +360,9 @@
   "final": "FINAL 3"
  },
  {
-  "gancho": "[v:DO OSSO SECO; a:À COVA DOS LEÕES; =ossos@28,-10x1.2.treme; =ossos#2!@74,14x1.3.treme; =ezequiel@50,-24.susto; som tic; !:CLEC CLEC!] Imagina *ossos* levantando e virando gente, [cena fornalha; =tres_jovens@50.anda; fx luz; som fogo .5] três amigos *passeando* no fogo [cena caverna; =daniel@50.feliz; =leao@18.dorme; =leoa!@84,-6.dorme] e leões famintos de boca *fechada*!",
   "plano": "cronologica",
   "semana": 19,
-  "titulo": "DO OSSO SECO À COVA DOS LEÕES",
+  "titulo": "Do osso seco à cova dos leões",
   "musica": "sol",
   "cenas": "Ez 34; Ez 37; Ez 47; Dn 2; Dn 3; Dn 5; Dn 6; Ed 3",
   "abertura": {
@@ -399,10 +380,9 @@
   "final": "FINAL 4"
  },
  {
-  "gancho": "[v:DE ESTER; a:ATÉ BELÉM; =ester@50.festa; =coroa@50,-330; fx brilhos ester; som brilho] Imagina uma *órfã* virando rainha, [cena obras; =neemias@26.espada; =construtores@66.martela; som baque .4] um muro subindo com a *espada* do lado [cena deserto_noite; =magos@42; *estrela_belem@78,38; som magia .4] e uma *estrela* mostrando o caminho!",
   "plano": "cronologica",
   "semana": 20,
-  "titulo": "DE ESTER ATÉ BELÉM",
+  "titulo": "De Ester até Belém",
   "musica": "jardim",
   "cenas": "Zc 4; Et 2; Et 4; Et 5; Et 6; Ne 4; Ne 8; Mt 2",
   "abertura": {
@@ -420,10 +400,9 @@
   "final": "FINAL 1"
  },
  {
-  "gancho": "[v:JESUS; a:ESTÁ VIVO!; =barco@78,-6x1.1; =pedro/barco.0.susto; =joao/barco.1.susto; =jesus@32.anda; fx vento] Imagina alguém *andando* em cima do mar, [cena casa; =jesus@22.susto; =povo@86,-14x.8.susto; ^esteira@54,8; ^paralitico/esteira; som vupt; !:DESCE!] um homem descendo pelo *telhado* [cena manha; =tumulo@54x1.25; tumulo.abre; fx luz; som baque .5; !:VAZIO!] e um túmulo *vazio*!",
   "plano": "cronologica",
   "semana": 21,
-  "titulo": "JESUS ESTÁ VIVO!",
+  "titulo": "Jesus está vivo!",
   "musica": "emocao",
   "cenas": "Mt 14; Mt 19; Mt 21; Mt 26; Mt 27; Mc 2; Mc 4; Mc 16",
   "abertura": {
@@ -441,10 +420,9 @@
   "final": "FINAL 2"
  },
  {
-  "gancho": "[v:O AMOR; a:VEM AO ENCONTRO; =sicomoro@64; =zaqueu/sicomoro.acena; =povo@24x.8] Imagina um homem rico em cima da *árvore*, [cena estrada; =filho@74.triste; <pai@46.corre; !:VEM CÁ!] um pai *correndo* pela estrada [cena cemiterio; =tumulo@68x1.1; tumulo.abre; _lazaro@46,12.festa; fx luz; !:4 DIAS!] e alguém saindo do túmulo depois de *quatro* dias!",
   "plano": "cronologica",
   "semana": 22,
-  "titulo": "O AMOR VEM AO ENCONTRO",
+  "titulo": "O amor vem ao encontro",
   "musica": "caminho",
   "cenas": "Lc 10; Lc 15; Lc 19; Jo 4; Jo 11; Jo 13; Jo 20; At 2",
   "abertura": {
@@ -462,10 +440,9 @@
   "final": "FINAL 3"
  },
  {
-  "gancho": "[v:A NOTÍCIA; a:SE ESPALHA; =pedro@38.susto; =porta@72,-8x1.1; porta.abre; fx luz; !:ABRIU!] Imagina uma prisão que abre *sozinha*, [cena praia; =paulo@38.susto; =serpente@58,-24x.8; =fogueira@82,10; !:SAI!] uma cobra *grudada* na mão [cena deserto; =saulo@50.susto; fx luz; som brilho] e um perseguidor que vira *pregador*!",
   "plano": "cronologica",
   "semana": 23,
-  "titulo": "A NOTÍCIA SE ESPALHA",
+  "titulo": "A notícia se espalha",
   "musica": "ukulele",
   "cenas": "At 8; At 9; At 12; At 16; At 27; At 28; Tg 3; Gl 5",
   "abertura": {
@@ -483,10 +460,9 @@
   "final": "FINAL 4"
  },
  {
-  "gancho": "[v:NADA; a:NOS SEPARA; =pe@34,48x1.4; =mao@68,44x1.4] Imagina um *pé* reclamando que não é mão, [cena oficina; =vaso_barro@50x1.9; *moedas@50,-215x1.1; fx brilhos vaso_barro; fx luz; som brilho .6] um tesouro num vaso de *barro* [cena batalha; =soldado@50.espada; fx brilhos soldado; som baque .4] e gente vestindo a *armadura* de Deus!",
   "plano": "cronologica",
   "semana": 24,
-  "titulo": "NADA NOS SEPARA",
+  "titulo": "Nada nos separa",
   "musica": "leve",
   "cenas": "1Co 9; 1Co 12; 1Co 13; 1Co 15; 2Co 4; Rm 8; Ef 6",
   "abertura": {
@@ -504,10 +480,9 @@
   "final": "FINAL 1"
  },
  {
-  "gancho": "[v:CORRA; a:ATÉ O FIM; =paulo@50.escreve; fx notas] Imagina uma carta *alegre* escrita na cadeia, [cena casa; =onesimo@40.abraca; =filemom@56.abracae; fx coracoes; !:IRMÃO!] um fugitivo que volta como *irmão* [cena estadio; =atleta@34.corre; =multidao@72,-60x.75.festa; fx confete; som povo .5] e uma *torcida* de gente que já correu!",
   "plano": "cronologica",
   "semana": 25,
-  "titulo": "CORRA ATÉ O FIM",
+  "titulo": "Corra até o fim",
   "musica": "heroi",
   "cenas": "Fp 4; Fm 1; 1Tm 6; 1Pe 5; 2Tm 4; Hb 11; Hb 12",
   "abertura": {
@@ -525,10 +500,9 @@
   "final": "FINAL 2"
  },
  {
-  "gancho": "[v:TUDO; a:NOVO!; =porta@64,-6x1.15; =homem@26.susto; som baque .5; !:TOC, TOC!] Imagina alguém batendo na sua *porta*, [cena ceu; =miguel@26.espada; =dragao@74; som trovao .5] uma *guerra* lá no céu [cena nova_jerusalem; =joao_velho@16.susto; =povo@62.festa; fx brilhos; fx confete] e uma cidade com rua de *ouro*!",
   "plano": "cronologica",
   "semana": 26,
-  "titulo": "TUDO NOVO!",
+  "titulo": "Tudo novo!",
   "musica": "voo",
   "cenas": "1Jo 4; Ap 1; Ap 3; Ap 5; Ap 12; Ap 19; Ap 21",
   "abertura": {
@@ -546,10 +520,9 @@
   "final": "FINAL 3"
  },
  {
-  "gancho": "[v:DE AGEU; a:ATÉ ATOS; =homem@42.oferece:saco; *moeda@53,62; *moeda#2@55,70x.8; som tic] Imagina guardar dinheiro em saco *furado*, [cena sala; =discipulos@50.susto; *chama@30,46x.7; *chama#2@44,43x.7; *chama#3@58,46x.7; *chama#4@71,44x.7; fx vento; som vento .6] *fogo* pousando na cabeça de gente [cena nova_jerusalem; =joao_velho@22.susto; fx luz; fx brilhos; som brilho; !:UAU!] e uma cidade *descendo* do céu!",
   "plano": "alfabetica",
   "semana": 1,
-  "titulo": "DE AGEU ATÉ ATOS",
+  "titulo": "De Ageu até Atos",
   "musica": "sol",
   "cenas": "Ag 1; Am 5; Ap 1; Ap 5; Ap 21; At 2; At 9; At 12",
   "abertura": {
@@ -567,10 +540,9 @@
   "final": "FINAL 4"
  },
  {
-  "gancho": "[v:O MAIOR; a:É O AMOR; =barco@88,-60x.7; =marinheiro@26.festa; =paulo@48.festa; =soldado@70.festa; fx ondas; !:276 VIVOS!] Imagina um navio *quebrado* e todo mundo vivo, [cena rio; =noivo@40.abraca; =noiva@56.abracae; fx coracoes; som riacho .4] um amor que nem o *rio* apaga [cena papel; ~pe@34,48x1.4; ~mao@68,44x1.4; som pop] e um *pé* reclamando que não é mão!",
   "plano": "alfabetica",
   "semana": 2,
-  "titulo": "O MAIOR É O AMOR",
+  "titulo": "O maior é o amor",
   "musica": "jardim",
   "cenas": "At 27; At 28; Ct 8; 1Co 9; 1Co 12; 1Co 13; 1Co 15; 2Co 4",
   "abertura": {
@@ -588,10 +560,9 @@
   "final": "FINAL 1"
  },
  {
-  "gancho": "[v:REIS, HERÓIS; a:E CANÇÕES; =jabez@50.ora; fx luz jabez] Imagina uma oração *curtinha* que entrou pra história, [cena caverna; =davi@50.oferece:jarro_agua; =homem@20.susto; =homem2@82.susto; !:DERRAMOU!] um rei que *derrama* a água que pediu [cena campo; =cantores@50.louvor; =soldados@86,-30x.7; fx notas; som coro .5] e cantores na *frente* do exército!",
   "plano": "alfabetica",
   "semana": 3,
-  "titulo": "REIS, HERÓIS E CANÇÕES",
+  "titulo": "Reis, heróis e canções",
   "musica": "viola",
   "cenas": "1Cr 4; 1Cr 11; 1Cr 16; 1Cr 21; 1Cr 29; 2Cr 5; 2Cr 10; 2Cr 20",
   "abertura": {
@@ -609,10 +580,9 @@
   "final": "FINAL 2"
  },
  {
-  "gancho": "[v:FIÉIS; a:LONGE DE CASA; =sacerdote@50.mostra:rolo; fx poeira; fx brilhos sacerdote] Imagina achar um livro *perdido* dentro do templo, [cena palacio_babilonia; =belsazar@20.susto; *escrita@50,40x.85; som magia .5] uma mão escrevendo na *parede* [cena fornalha; =tres_jovens@36.anda; =anjo@78; fx luz; som fogo .5; !:4?!] e *quatro* no fogo, onde entraram três!",
   "plano": "alfabetica",
   "semana": 4,
-  "titulo": "FIÉIS LONGE DE CASA",
+  "titulo": "Fiéis longe de casa",
   "musica": "heroi",
   "cenas": "2Cr 34; Dn 1; Dn 2; Dn 3; Dn 5; Dn 6; Dt 6",
   "abertura": {
@@ -630,10 +600,9 @@
   "final": "FINAL 3"
  },
  {
-  "gancho": "[v:TEMPO; a:DE ESCOLHER; =soldado@50.espada; fx brilhos soldado] Imagina vestir a *armadura* de Deus, [cena obras; =criancas@24.festa; =anciaos@76.chora; fx confete; som festa .4] uma festa com gente rindo e *chorando* junto [cena casa_noite; =assuero@50.cansado; ~estrelas@50,40; !:SEM SONO!] e um rei que perde o *sono*!",
   "plano": "alfabetica",
   "semana": 5,
-  "titulo": "TEMPO DE ESCOLHER",
+  "titulo": "Tempo de escolher",
   "musica": "leve",
   "cenas": "Dt 30; Ec 3; Ef 6; Ed 3; Et 2; Et 4; Et 5; Et 6",
   "abertura": {
@@ -651,10 +620,9 @@
   "final": "FINAL 4"
  },
  {
-  "gancho": "[v:DO CESTINHO; a:AO MAR ABERTO; =cestinho_bebe@52,34x2; =miria_menina@18,-6.susto; som ondas .4] Imagina um bebê escondido num *cestinho*, [cena palacio_egito; =farao@50.susto; =ra&3@20,20; ^ra#2&3@80,24; som boing .5; !:CROAC!] *rã* por todo lado [cena praia; =mar_aberto@54,-10x1.02; =moises@16.cajadoalto; som ondas .6; !:ABRIU!] e *parede* feita de mar!",
   "plano": "alfabetica",
   "semana": 6,
-  "titulo": "DO CESTINHO AO MAR ABERTO",
+  "titulo": "Do cestinho ao mar aberto",
   "musica": "praia",
   "cenas": "Êx 2; Êx 3; Êx 8; Êx 12; Êx 14; Êx 16; Êx 32; Ez 4",
   "abertura": {
@@ -672,10 +640,9 @@
   "final": "FINAL 1"
  },
  {
-  "gancho": "[v:DO OSSO SECO; a:À ALEGRIA; =ossos@28,-10x1.2.treme; =ossos#2!@74,14x1.3.treme; =ezequiel@50,-24.susto; som tic; !:CLEC CLEC!] Imagina um vale de *ossos* que se levantam, [cena rio; =ezequiel@36.festa; ~peixe@66,62; fx ondas; som riacho .5] um rio que faz tudo *viver* [cena casa; =filemom@68.le:carta; =onesimo@36.medo] e uma carta que muda a vida de um *fugitivo*!",
   "plano": "alfabetica",
   "semana": 7,
-  "titulo": "DO OSSO SECO À ALEGRIA",
+  "titulo": "Do osso seco à alegria",
   "musica": "natural",
   "cenas": "Ez 11; Ez 34; Ez 37; Ez 47; Fm 1; Fp 4; Gl 5",
   "abertura": {
@@ -693,10 +660,9 @@
   "final": "FINAL 2"
  },
  {
-  "gancho": "[v:A FAMÍLIA; a:DA PROMESSA; =arca@50,20x1.25; ~pomba_ramo@84,40; som ondas .4] Imagina um *zoológico* dentro de um barco, [cena nilo; =vaca_magra@30x1.2; =vaca!@72x1.1.susto; !:NHAC!] vaca magra *engolindo* vaca gorda [cena palacio_egito; =jose_egito@62.festa; =irmaos_jose@26x.8.susto; !:SOU EU!] e um irmão sumido que virou *governador*!",
   "plano": "alfabetica",
   "semana": 8,
-  "titulo": "A FAMÍLIA DA PROMESSA",
+  "titulo": "A família da promessa",
   "musica": "ukulele",
   "cenas": "Gn 1; Gn 3; Gn 7; Gn 22; Gn 28; Gn 37; Gn 41; Gn 45",
   "abertura": {
@@ -714,10 +680,9 @@
   "final": "FINAL 3"
  },
  {
-  "gancho": "[v:VIVER; a:PELA FÉ; =habacuque@50.louvor; =figueira_seca@18,-14x1.1; =cerca@82,-6; fx notas] Imagina *cantar* com o curral vazio, [cena templo; =isaias@30.medo; =serafim@54,-50x.85.oferece:brasa; som fogo .5; !:TSSS!] uma *brasa* encostando na boca [cena jardim; =leao@26; =menino@50.festa; =cordeiro@74,10; fx coracoes] e uma criança *guiando* um leão!",
   "plano": "alfabetica",
   "semana": 9,
-  "titulo": "VIVER PELA FÉ",
+  "titulo": "Viver pela fé",
   "musica": "voo",
   "cenas": "Gn 50; Hc 3; Hb 11; Hb 12; Is 6; Is 9; Is 11",
   "abertura": {
@@ -735,10 +700,9 @@
   "final": "FINAL 4"
  },
  {
-  "gancho": "[v:NÃO; a:TENHA MEDO; =cacto@86,-14; *flor_verm@16,8x1.4; *flor@34,-6x1.2; *lirio@50,14x1.1; *flor_azul@68,-4x1.3; fx petalas] Imagina um *deserto* virando jardim, [cena campo; =homem@50.anda; fx fogo; som fogo .6] passar pelo *fogo* sem se queimar [cena mercado; =mesa_farta@64,14x1.2; =povo@26x.8.festa; !:DE GRAÇA!] e comida boa, de *graça*!",
   "plano": "alfabetica",
   "semana": 10,
-  "titulo": "NÃO TENHA MEDO",
+  "titulo": "Não tenha medo",
   "musica": "esperanca",
   "cenas": "Is 35; Is 40; Is 43; Is 49; Is 53; Is 55; Jr 1",
   "abertura": {
@@ -756,10 +720,9 @@
   "final": "FINAL 1"
  },
  {
-  "gancho": "[v:ESPERANÇA; a:NO APERTO; =jeremias@50.cima; =lama@50,22x1.2; =corda@58,60] Imagina ser puxado da *lama* com corda e pano velho, [cena casa; =baruque@50.escreve; fx brilhos baruque; !:DE NOVO!] um livro queimado, escrito *de novo* [cena campo_seco; =jo@24.triste; =amigos_jo@66.triste; !:SHHH...] e três amigos *calados* por sete dias!",
   "plano": "alfabetica",
   "semana": 11,
-  "titulo": "ESPERANÇA NO APERTO",
+  "titulo": "Esperança no aperto",
   "musica": "caminho",
   "cenas": "Jr 18; Jr 29; Jr 32; Jr 36; Jr 38; Jó 1; Jó 2",
   "abertura": {
@@ -777,10 +740,9 @@
   "final": "FINAL 2"
  },
  {
-  "gancho": "[v:DO LIVRO DE JÓ; a:AO DE JOÃO; =jo@50.susto; fx vento; som vento .6] Imagina Deus perguntando quem *trancou* o mar, [cena aldeia; =jesus@38.lava; =lama@50,24x.6; =bartimeu@62; som pop; !:LAMA?!] *lama* no olho pra voltar a ver [cena sala; =jesus@30.lava; =bacia@48,10; =pedro@66.susto; =joao@84,-12] e o Mestre lavando *pé*!",
   "plano": "alfabetica",
   "semana": 12,
-  "titulo": "DO LIVRO DE JÓ AO DE JOÃO",
+  "titulo": "Do livro de Jó ao de João",
   "musica": "graca",
   "cenas": "Jó 19; Jó 38; Jó 42; Jo 3; Jo 4; Jo 9; Jo 11; Jo 13",
   "abertura": {
@@ -798,10 +760,9 @@
   "final": "FINAL 3"
  },
  {
-  "gancho": "[v:CORAGEM,; a:DEUS VAI JUNTO; =jesus_vivo@26; =pedro@66.festa; =fogueira@46,14; =peixe@46,57x.8] Imagina *café da manhã* de peixe com Jesus, [cena deserto; =muralha_caindo@50,-70x1.45; =povo@50,18.festa; fx treme; fx poeira muralha_caindo; som trovao .6; !:CAIU!] uma muralha que cai no *grito* [cena campo; =palmeira@40,-24x1.3; =debora@48.fala; =povo@82x.75] e uma *juíza* debaixo da palmeira!",
   "plano": "alfabetica",
   "semana": 13,
-  "titulo": "CORAGEM, DEUS VAI JUNTO",
+  "titulo": "Coragem, Deus vai junto",
   "musica": "brinca",
   "cenas": "Jo 20; Jo 21; Jn 1; Jn 2; Js 6; Js 10; Jz 4; Jz 7",
   "abertura": {
@@ -819,10 +780,9 @@
   "final": "FINAL 4"
  },
  {
-  "gancho": "[v:DE SANSÃO; a:ATÉ BELÉM; =sansao@28.susto; =mel@64x1.4; ~abelha@52,50; ~abelha#2@80,46x.9] Imagina *mel* dentro de um leão, [cena noite; =pastores@28.susto; =anjos@58,-240x.9; fx estrelas; fx notas; som coro .5] um céu cheio de anjos *cantando* [cena estabulo; =maria@34.feliz; =jose_nt@68; =berco@50,10; =bebe/berco; fx coracoes] e um Rei dormindo numa *manjedoura*!",
   "plano": "alfabetica",
   "semana": 14,
-  "titulo": "DE SANSÃO ATÉ BELÉM",
+  "titulo": "De Sansão até Belém",
   "musica": "filhote",
   "cenas": "Jz 14; Jz 16; Lm 3; Lv 16; Lv 19; Lc 1; Lc 2",
   "abertura": {
@@ -840,10 +800,9 @@
   "final": "FINAL 1"
  },
  {
-  "gancho": "[v:JESUS PARA; a:E CUIDA; =homem@30.martela; =homem2@56,-10.martela; som baque .5; fx poeira] Imagina abrir um *telhado* por causa de um amigo, [cena campo; =jesus@14.oferece:pao; =multidao@68,-10x.85.festa; =menino@33,22.oferece:cesto; !:5 MIL!] cinco pães pra *cinco mil* homens [cena festa; =pai@42.abraca; =filho@58.abracae; fx confete; som festa .4] e uma *festa* pro filho que voltou!",
   "plano": "alfabetica",
   "semana": 15,
-  "titulo": "JESUS PARA E CUIDA",
+  "titulo": "Jesus para e cuida",
   "musica": "alegre",
   "cenas": "Lc 10; Lc 15; Lc 19; Mc 2; Mc 4; Mc 6; Mt 2; Mt 7",
   "abertura": {
@@ -861,10 +820,9 @@
   "final": "FINAL 2"
  },
  {
-  "gancho": "[v:ELE VIVE,; a:E O MURO SOBE; =jesus@50.anda; fx ondas; fx vento; som ondas .5] Imagina andar por cima da *onda*, [cena templo; =cortina_azul@36,-580x1.2; =cortina_azul#2@64,-580x1.2; cortina_azul@12; cortina_azul#2@88; fx treme; som trovao .5; !:RASGOU!] uma cortina que *rasga* sozinha [cena obras; =neemias@24.espada; =construtores@64.martela; som baque .4] e um muro subindo com a *espada* do lado!",
   "plano": "alfabetica",
   "semana": 16,
-  "titulo": "ELE VIVE, E O MURO SOBE",
+  "titulo": "Ele vive, e o muro sobe",
   "musica": "emocao",
   "cenas": "Mt 14; Mt 19; Mt 21; Mt 26; Mt 27; Mt 28; Ne 4; Ne 8",
   "abertura": {
@@ -882,10 +840,9 @@
   "final": "FINAL 3"
  },
  {
-  "gancho": "[v:OLHE; a:PRA CIMA; =moises@24.cajado; =rocha_agua@64,4x1.1; som riacho .6] Imagina água saindo da *pedra*, [cena tabernaculo; =arao@28.susto; *vara_florida@62,6x1.25; fx petalas; som brilho .6; !:BROTOU!] um pau seco que dá *flor* [cena estrada; =balaao@22.susto; =jumento!@64; fala jumento:Ei!; som boing] e uma jumenta que *reclama* do dono!",
   "plano": "alfabetica",
   "semana": 17,
-  "titulo": "OLHE PRA CIMA",
+  "titulo": "Olhe pra cima",
   "musica": "fazenda",
   "cenas": "Nm 6; Nm 13; Nm 17; Nm 20; Nm 21; Nm 22; Os 2",
   "abertura": {
@@ -903,10 +860,9 @@
   "final": "FINAL 4"
  },
  {
-  "gancho": "[v:PASSOS; a:DE SABEDORIA; =papai@36; =menino@56.anda; fx coracoes] Imagina um pai ensinando o filho a *andar*, [cena campo; =formiga@58x2.4; =moco@22.dorme; !:ACORDA!] uma *formiga* dando aula [cena casa; =homem@28.bravo; =mulher@70.abencoa; homem.feliz; fx coracoes] e uma palavra calma que *apaga* a raiva!",
   "plano": "alfabetica",
   "semana": 18,
-  "titulo": "PASSOS DE SABEDORIA",
+  "titulo": "Passos de sabedoria",
   "musica": "rosa",
   "cenas": "Os 11; 1Pe 5; Pv 3; Pv 6; Pv 15; Pv 17; Pv 22",
   "abertura": {
@@ -924,10 +880,9 @@
   "final": "FINAL 1"
  },
  {
-  "gancho": "[v:O SENHOR; a:É MEU PASTOR; =trono@44,-10; =lagartixa@70,16x1.9; !:OI, REI!] Imagina *lagartixa* morando em palácio, [cena noite; =davi@50.cima; fx estrelas; som magia .4] estrelas feitas com a *ponta dos dedos* [cena campo; =filisteus@84,-60x.62.bravo; =mesa_farta@54,16x1.2; =davi@20.festa; !:BORA COMER!] e uma mesa pronta na frente do *inimigo*!",
   "plano": "alfabetica",
   "semana": 19,
-  "titulo": "O SENHOR É MEU PASTOR",
+  "titulo": "O Senhor é meu pastor",
   "musica": "harpa",
   "cenas": "Pv 30; Pv 31; Sl 1; Sl 8; Sl 19; Sl 23; Sl 27",
   "abertura": {
@@ -945,10 +900,9 @@
   "final": "FINAL 2"
  },
  {
-  "gancho": "[v:SEDE; a:DE DEUS; =davi@50.festa; =lama@50,22x1.2; fx notas] Imagina sair de um poço de *lama* cantando, [cena mar; =monte@60,60x1.1; monte@60,120; fx ondas; fx treme; som trovao .5; !:TCHIBUM!] montanha caindo no *mar* [cena caverna; =davi@50.toca; fx notas; som harpa .5] e *louvor* dentro da caverna!",
   "plano": "alfabetica",
   "semana": 20,
-  "titulo": "SEDE DE DEUS",
+  "titulo": "Sede de Deus",
   "musica": "lago",
   "cenas": "Sl 40; Sl 42; Sl 46; Sl 51; Sl 57; Sl 63; Sl 73",
   "abertura": {
@@ -966,10 +920,9 @@
   "final": "FINAL 3"
  },
  {
-  "gancho": "[v:DEBAIXO; a:DAS ASAS; =ninho@50,-6x1.7; ~passaro@50,58; som passaros .5] Imagina um *passarinho* morando na casa de Deus, [cena papel; ~calendario@34,44x1.4; ~relogio@70,44x1.5; som tic] mil anos passando feito *um dia* [cena noite; =homem@46.anda:lampada; fx luz homem] e uma *lâmpada* só pro seu pé!",
   "plano": "alfabetica",
   "semana": 21,
-  "titulo": "DEBAIXO DAS ASAS",
+  "titulo": "Debaixo das asas",
   "musica": "piano",
   "cenas": "Sl 84; Sl 90; Sl 91; Sl 103; Sl 107; Sl 119; Sl 121",
   "abertura": {
@@ -987,10 +940,9 @@
   "final": "FINAL 4"
  },
  {
-  "gancho": "[v:TUDO O QUE; a:RESPIRA LOUVE; =povo@26x.88.triste; =arvore@76,-130x1.7; =harpa@66,-96x1.15; =harpa#2@86,-90x1.05] Imagina *harpa* pendurada em árvore, [cena palacio; =salomao@80; =rainha_saba@46; =camelo@16,-20x.8; *interroga@46,39x.9] uma rainha que viaja só pra fazer *pergunta* [cena campo; =povo@50.louvor; =leao@13,14x.8; =ovelha@88,14; ~passaro@24,42; ~passaro2@78,40; fx notas; som coro .5] e tudo o que respira *cantando*!",
   "plano": "alfabetica",
   "semana": 22,
-  "titulo": "TUDO O QUE RESPIRA LOUVE",
+  "titulo": "Tudo o que respira louve",
   "musica": "sol",
   "cenas": "Sl 126; Sl 133; Sl 137; Sl 139; Sl 150; 1Rs 3; 1Rs 10",
   "abertura": {
@@ -1008,10 +960,9 @@
   "final": "FINAL 1"
  },
  {
-  "gancho": "[v:ELIAS; a:E ELISEU; =elias@28.senta; ~corvo_pao@64,43x1.4] Imagina *corvo* trazendo o almoço, [cena jordao; =naama@50,-6.lava; fx ondas; som ondas .5; !:7 VEZES!] um general mergulhando *sete vezes* [cena rio; =eliseu@24.festa; *machado@62,40x1.3; som pop; !:BOIOU!] e um machado que *boia*!",
   "plano": "alfabetica",
   "semana": 23,
-  "titulo": "ELIAS E ELISEU",
+  "titulo": "Elias e Eliseu",
   "musica": "travessa",
   "cenas": "1Rs 17; 1Rs 18; 1Rs 19; 2Rs 2; 2Rs 4; 2Rs 5; 2Rs 6; Rm 8",
   "abertura": {
@@ -1029,10 +980,9 @@
   "final": "FINAL 2"
  },
  {
-  "gancho": "[v:DEUS OLHA; a:O CORAÇÃO; =samuel_menino@50.susto; fx luz samuel_menino; !:SAMUEL!] Imagina uma voz chamando no *escuro*, [cena acampamento; =saul@51,4.medo; =saco@36,20x1.4; =saco#2@64,16x1.5; !:SUMIU!] um rei escondido na *bagagem* [cena batalha; =davi@24.gira; =golias@72; som vupt; !:ZUM!] e um menino contra um *gigante*!",
   "plano": "alfabetica",
   "semana": 24,
-  "titulo": "DEUS OLHA O CORAÇÃO",
+  "titulo": "Deus olha o coração",
   "musica": "natural",
   "cenas": "Rm 12; Rt 2; 1Sm 1; 1Sm 3; 1Sm 10; 1Sm 16; 1Sm 17; 1Sm 24",
   "abertura": {
@@ -1050,10 +1000,9 @@
   "final": "FINAL 3"
  },
  {
-  "gancho": "[v:UM LUGAR; a:NA MESA DO REI; =davi_rei@56.danca; =povo@18x.72.festa; fx notas; fx confete; som festa .4] Imagina um rei *dançando* na rua, [cena floresta; =carvalho@56,-110x1.75; =absalao@56,-96.susto; som boing; !:PRESO!] um príncipe pendurado na *árvore* [cena floresta; =brasa@50,8x1.4; fx fogo; fx incendio; som fogo .8; !:PEGOU FOGO!] e uma faísca que queima a *floresta* toda!",
   "plano": "alfabetica",
   "semana": 25,
-  "titulo": "UM LUGAR NA MESA DO REI",
+  "titulo": "Um lugar na mesa do rei",
   "musica": "jardim",
   "cenas": "2Sm 6; 2Sm 9; 2Sm 12; 2Sm 18; Sf 3; 1Ts 5; Tg 3",
   "abertura": {
@@ -1071,10 +1020,9 @@
   "final": "FINAL 4"
  },
  {
-  "gancho": "[v:ATÉ A LINHA; a:DE CHEGADA; =idoso@22.cruza; =timoteo@50.medo; =idosa@80.cruza] Imagina um jovem líder no meio dos *mais velhos*, [cena templo; =anjo@24; =sacerdote@56.festa; fx brilhos sacerdote; som brilho .6; !:TROCOU!] roupa suja trocada por roupa de *festa* [cena jerusalem; =jumento@44; =jesus/jumento.acena; =povo@82x.8.festa; fx folhas] e um Rei num *jumentinho*!",
   "plano": "alfabetica",
   "semana": 26,
-  "titulo": "ATÉ A LINHA DE CHEGADA",
+  "titulo": "Até a linha de chegada",
   "musica": "alegre",
   "cenas": "1Tm 4; 1Tm 6; 2Tm 1; 2Tm 4; Zc 3; Zc 4; Zc 9",
   "abertura": {

@@ -8,5 +8,5 @@ json.dump(dict(css=css,motor=motor),open(V+'motor.json','w',encoding='utf8'),ens
 # os programas de áudio (Mediabunny) já estão dentro do som.json: aqui só trocam a trilha e os efeitos
 som=json.load(open(V+'som.json',encoding='utf8')); som['trilha']=puro(open(O+'sons/trilha.js',encoding='utf8').read()); som['sons']={os.path.basename(f)[:-4]:b(f) for f in sorted(glob.glob(O+'sons/*.mp3'))}
 json.dump(som,open(V+'som.json','w',encoding='utf8'),ensure_ascii=False)
-subprocess.run(['node','-e',"const m=require(process.argv[1]+'monta.js'),fs=require('fs'),D=process.argv[2];fs.writeFileSync(D+'video-cenas.json',JSON.stringify(Object.values(m.cenas),null,1));fs.writeFileSync(D+'video-semanas.json',JSON.stringify(m.semanas.map(s=>({...s,cenas:s.cenas.join('; ')})),null,1))",O,D],check=True)
+subprocess.run(['node','-e',"const m=require(process.argv[1]+'monta.js'),fs=require('fs'),D=process.argv[2];fs.writeFileSync(D+'video-cenas.json',JSON.stringify(Object.values(m.cenas),null,1));fs.writeFileSync(D+'video-semanas.json',JSON.stringify(m.semanas.map(({gancho,...s})=>({...s,cenas:s.cenas.join('; ')})),null,1))",O,D],check=True)
 print({f:os.path.getsize(f)//1024 for f in (V+'motor.json',V+'som.json',D+'video-cenas.json',D+'video-semanas.json')})
