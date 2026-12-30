@@ -5,7 +5,7 @@ Este repositório guarda duas coisas:
 1. **Os fluxos do n8n** que enviam a leitura bíblica diária (arte, texto e áudio) para dois grupos de WhatsApp: um lê na ordem cronológica, o outro na ordem alfabética.
 2. **O vídeo da semana**: um fluxo separado que, todo sábado, cria um desenho animado de papel recortado contando o que cada grupo leu, avisa que o grupo vai abrir para a conversa e termina com uma pergunta.
 
-O vídeo ainda **não é enviado para os grupos**. Ele fica pronto numa pasta do Google Drive.
+O vídeo ainda **não é enviado para os grupos**. Ele fica pronto numa pasta do Google Drive. No botão de teste, ele também pode chegar no WhatsApp de uma pessoa só.
 
 ![Semana 1 do plano cronológico](mapa/semanas/cronologica-01.webp)
 
@@ -40,7 +40,9 @@ O fluxo `fluxos/3-video-da-semana.json` não usa inteligência artificial para d
 5. Tudo é colado num MP4, guardado no Google Drive e anotado numa tabela do n8n
 6. Às 10h10 ele confere de novo e só refaz o que tiver faltado
 
-**Memória:** filma uma cena por vez. O navegador usa uns 400 MB durante a filmagem, com pico de 600 MB, e solta tudo no fim de cada cena. Cada vídeo leva de 5 a 6 minutos.
+No **▶️ Testar agora** há mais um passo: se `testar_whatsapp` tiver o número de uma pessoa, ele mostra "digitando" e manda o vídeo com a legenda só para ela. Não aceita código de grupo, e aos sábados esse passo não roda.
+
+**Memória:** filma uma cena por vez e solta tudo no fim de cada cena. Num teste com os dois vídeos, que levou 10 minutos, o Browserless passou de 0,5 GB (parado) para 0,8 a 0,9 GB (filmando), com pico de 1,03 GB, dentro de um limite de uns 1,5 GB. O processador fica quase no máximo enquanto filma, então vale escolher um horário longe de outras tarefas.
 
 **Custo:** nenhum serviço pago. A voz, o navegador e o n8n rodam no próprio servidor.
 
@@ -48,10 +50,11 @@ O fluxo `fluxos/3-video-da-semana.json` não usa inteligência artificial para d
 
 Os fluxos foram limpos: não têm senhas, chaves, telefones nem códigos de grupo. Depois de importar o `3-video-da-semana.json`:
 
-1. Escolha a sua credencial do Google Drive no nó **☁️ Guardar no Drive** e a do Browserless nos nós **🎥 Filmar** e **🎧 Mixar**
+1. Escolha a sua credencial do Google Drive no nó **☁️ Guardar no Drive**, a do Browserless nos nós **🎥 Filmar** e **🎧 Mixar** e a da Evolution API nos nós **📡 Números no ar** e **📤 Enviar vídeo + legenda**
 2. No nó **⚙️ Ajustes**, coloque o código da sua pasta do Drive em `pasta_videos` e o endereço do gerador de voz em `tts_url`
 3. Crie uma tabela de dados para o histórico, com as colunas usadas no nó **📒 Anotar no histórico**, e escolha essa tabela nos dois nós 📒
-4. Clique em **▶️ Testar agora**
+4. Para receber o teste no WhatsApp, coloque em `testar_whatsapp` o número com DDD e em `numeros_whatsapp` o nome da sua conexão na Evolution. Para não mandar nada, deixe `testar_whatsapp` vazio
+5. Clique em **▶️ Testar agora**
 
 ## Licenças
 
