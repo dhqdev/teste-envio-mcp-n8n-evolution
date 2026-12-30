@@ -76,13 +76,13 @@
        "id": "a5",
        "name": "velocidade_voz",
        "type": "number",
-       "value": 1
+       "value": 1.15
       },
       {
        "id": "a6",
        "name": "qualidade_kbps",
        "type": "number",
-       "value": 700
+       "value": 600
       },
       {
        "id": "a7",
@@ -94,7 +94,7 @@
        "id": "a8",
        "name": "biblioteca",
        "type": "string",
-       "value": "https://raw.githubusercontent.com/dhqdev/teste-envio-mcp-n8n-evolution/refs/heads/claude/video-da-semana"
+       "value": "https://raw.githubusercontent.com/dhqdev/teste-envio-mcp-n8n-evolution/refs/heads/main"
       },
       {
        "id": "a9",
@@ -207,7 +207,7 @@
     100
    ],
    "parameters": {
-    "jsCode": "// 🎞️ MONTAR O ROTEIRO: transforma a semana numa lista de cenas (1 item = 1 cena)\nconst A = $('⚙️ Ajustes').first().json;\nconst semanas = $('📚 Ler as semanas').all().map(i => i.json);\nconst cenas = Object.fromEntries($('🖼️ Ler as cenas').all().map(i => [i.json.ref, i.json]));\n// como a voz deve ler \"1 Coríntios\", \"2 Samuel\"...\nconst falado = t => t.replace(/\\b([12]) (Samuel|Reis|Crônicas)/g, (_, n, l) => ['', 'Primeiro ', 'Segundo '][n] + l)\n  .replace(/\\b([123]) (Coríntios|Tessalonicenses|Timóteo|Pedro|João)/g, (_, n, l) => ['', 'Primeira ', 'Segunda ', 'Terceira '][n] + l);\nconst feitos = $('📒 Ler o que já foi feito').all().map(i => i.json), saida = [];\nfor (const { json: p } of $('📅 Qual é a semana?').all()) {\n  if (!p.testando && feitos.some(f => f.plano === p.plano && Number(f.semana) === p.semana && f.link)) continue; // já foi feito hoje mais cedo\n  const s = semanas.find(x => x.plano === p.plano && Number(x.semana) === p.semana);\n  if (!s) throw new Error(`Não achei a semana ${p.semana} do plano ${p.plano} em dados/video-semanas.json`);\n  const troca = t => String(t || '').replace(/\\{(\\w+)\\}/g, (_, k) => s[k] ?? '');\n  const refs = ['ABERTURA', 'LIVRO', ...String(s.cenas).split(';').map(x => x.trim()).filter(Boolean), 'LICAO', 'PERGUNTA', 'FINAL'];\n  const boas = refs.filter(r => cenas[r] && cenas[r].pronta !== false), semPintura = refs.filter(r => !boas.includes(r));\n  if (boas.length < 8) throw new Error(`Faltam pinturas na semana ${p.semana} (${p.plano}): ` + semPintura.join(', '));\n  boas.forEach((ref, i) => saida.push({ json: {\n    tipo: 'cena', plano: p.plano, semana: p.semana, titulo: s.titulo, comecou: p.comecou, ordem: i, total: boas.length, ultima: i === boas.length - 1, sem_pintura: semPintura,\n    ref, fala: troca(cenas[ref].fala), fala_voz: falado(troca(cenas[ref].fala)), sons: cenas[ref].sons || '{}', troca: { titulo: s.titulo, semana: s.semana, de: s.de, ate: s.ate, lido: s.lido || `${s.de} até ${s.ate}` }, capa: i ? '' : `${A.biblioteca}/video/capas/${p.plano}_${String(p.semana).padStart(2, '0')}.webp`,\n    pintura: `${A.biblioteca}/video/cenas/${cenas[ref].arquivo}`, papel: `${A.biblioteca}/video/material/base.json`, som: `${A.biblioteca}/video/material/som.json`, musica: `${A.biblioteca}/video/musicas/musica_${s.musica || 'jardim'}.mp3`,\n    tts_url: A.tts_url, voz: A.voz, velocidade: Number(A.velocidade_voz) || 1, qualidade: Number(A.qualidade_kbps) || 700,\n  } }));\n}\nreturn saida;\n"
+    "jsCode": "// 🎞️ MONTAR O ROTEIRO: transforma a semana numa lista de cenas (1 item = 1 cena)\nconst A = $('⚙️ Ajustes').first().json;\nconst semanas = $('📚 Ler as semanas').all().map(i => i.json);\nconst cenas = Object.fromEntries($('🖼️ Ler as cenas').all().map(i => [i.json.ref, i.json]));\n// só o que é falado: tira as deixas entre [colchetes] e os *asteriscos* das palavras em destaque\nconst falado = t => t.replace(/\\[[^\\]]*\\]/g, ' ').replace(/[*{}]/g, '').replace(/\\s+/g, ' ').replace(/ ([,.!?;:])/g, '$1').trim();\nconst feitos = $('📒 Ler o que já foi feito').all().map(i => i.json), hoje = $now.setZone('America/Sao_Paulo').toFormat('dd/MM/yyyy'), saida = [];\nfor (const { json: p } of $('📅 Qual é a semana?').all()) {\n  // às 10h10 pula o plano que já ficou pronto às 8h10 (os testes não contam)\n  if (!p.testando && feitos.some(f => f.plano === p.plano && Number(f.semana) === p.semana && f.link && String(f.quando).startsWith(hoje) && !/teste/.test(f.quando))) continue;\n  const s = semanas.find(x => x.plano === p.plano && Number(x.semana) === p.semana);\n  if (!s) throw new Error(`Não achei a semana ${p.semana} do plano ${p.plano} em dados/video-semanas.json`);\n  const refs = String(s.cenas).split(';').map(x => x.trim()).filter(Boolean), faltam = refs.filter(r => !cenas[r]);\n  const lista = [s.abertura, ...refs.map(r => cenas[r]).filter(Boolean), s.pergunta, cenas[s.final]].filter(c => c && c.roteiro);\n  if (lista.length < 6) throw new Error(`Faltam cenas na semana ${p.semana} (${p.plano}): ` + faltam.join(', '));\n  lista.forEach((c, i) => saida.push({ json: {\n    tipo: 'cena', plano: p.plano, semana: p.semana, titulo: s.titulo, comecou: p.comecou, ordem: i, total: lista.length, faltam,\n    ref: c.ref, fala: falado(c.roteiro), cena: { ref: c.ref, fundo: c.fundo, etiqueta: c.etiqueta, roteiro: c.roteiro, primeira: i === 0, ultima: i === lista.length - 1 },\n    anterior: i ? { ref: lista[i - 1].ref, fundo: lista[i - 1].fundo, etiqueta: lista[i - 1].etiqueta, roteiro: lista[i - 1].roteiro, primeira: i === 1 } : null,\n    papel: `${A.biblioteca}/video/motor.json`, som: `${A.biblioteca}/video/som.json`, musica: `${A.biblioteca}/video/musicas/musica_${s.musica || 'ukulele'}.mp3`,\n    tts_url: A.tts_url, voz: A.voz, velocidade: Number(A.velocidade_voz) || 1, qualidade: Number(A.qualidade_kbps) || 900,\n  } }));\n}\nreturn saida;\n"
    }
   },
   {
@@ -243,7 +243,7 @@
     100
    ],
    "parameters": {
-    "jsCode": "// 🧮 SOMAR OS TEMPOS: descobre em que segundo cada voz e cada som entram (1 item por vídeo)\nconst VIRA = 0.62, planos = {};\nfor (const i of $input.all()) if (i.json && i.json.dur && i.binary && i.binary.parte) (planos[i.json.plano] ??= []).push(i);\nconst saida = [];\nfor (const plano in planos) {\n  const L = planos[plano].sort((a, b) => a.json.ordem - b.json.ordem), p = L[0].json, binary = {}, vozes = [], toques = [], lugar = [], refs = []; let T = 0;\n  if (L.length < p.total - 2) throw new Error(`Só ${L.length} de ${p.total} cenas ficaram prontas no plano ${plano}`);\n  L.forEach((i, n) => {\n    const c = i.json, s = JSON.parse(c.sons || '{}'), k = String(n).padStart(2, '0');\n    binary['parte_' + k] = i.binary.parte; binary['voz_' + k] = i.binary.voz; refs.push(c.ref);\n    (c.vozes || []).slice(0, 1).forEach(v => vozes.push({ t: +(T + v[0]).toFixed(3), arq: 'voz_' + k }));\n    (s.lugar || []).forEach(q => lugar.push({ ...q, t0: +T.toFixed(3), t1: +(T + c.dur).toFixed(3) }));\n    (s.toques || []).forEach(({ f, t, ...q }) => toques.push({ ...q, t: +(T + (c.capa || 0) + (f != null ? f * c.dur : t || 0)).toFixed(3) }));\n    if (c.capa) toques.push({ k: 'folha', v: 0.55, t: +(T + c.capa - VIRA - 0.05).toFixed(3) }); // a capa do livro vira\n    if (n < L.length - 1) toques.push({ k: 'folha', v: 0.55, t: +(T + c.dur - VIRA - 0.05).toFixed(3) }); // som da página virando\n    T += c.dur;\n  });\n  saida.push({ json: { tipo: 'trilha', plano, semana: p.semana, titulo: p.titulo, comecou: p.comecou, dur: +T.toFixed(3), cenas: refs.join('; '), faltaram: p.total - L.length, sem_pintura: p.sem_pintura, som: p.som, musica: p.musica, vozes, toques, lugar,\n    memoria_mb: Math.max(...L.map(i => i.json.memoria_mb || 0)), segundos_filmando: +L.reduce((a, i) => a + (i.json.segundos || 0), 0).toFixed(1) }, binary });\n}\nreturn saida;\n"
+    "jsCode": "// 🧮 SOMAR OS TEMPOS: descobre em que segundo cada voz e cada som entram (1 item por vídeo)\nconst planos = {}, saida = [], d3 = n => +n.toFixed(3);\nfor (const i of $input.all()) if (i.json && i.json.dur && i.binary && i.binary.parte) (planos[i.json.plano] ??= []).push(i);\nfor (const plano in planos) {\n  const L = planos[plano].sort((a, b) => a.json.ordem - b.json.ordem), p = L[0].json, binary = {}, vozes = [], toques = [], lugar = [], refs = []; let T = 0;\n  if (L.length < p.total - 2) throw new Error(`Só ${L.length} de ${p.total} cenas ficaram prontas no plano ${plano}`);\n  L.forEach((i, n) => {\n    const c = i.json, k = String(n).padStart(2, '0');\n    binary['parte_' + k] = i.binary.parte; binary['voz_' + k] = i.binary.voz; refs.push(c.ref);\n    vozes.push({ t: d3(T + c.vozes[0][0]), arq: 'voz_' + k });\n    for (const q of c.toques || []) toques.push({ ...q, t: d3(T + q.t) });\n    for (const q of c.lugar || []) lugar.push({ ...q, t0: d3(T + q.t0), t1: d3(T + q.t1) });\n    T += c.dur;\n  });\n  const avisos = [...(p.faltam || []).map(r => 'sem cena: ' + r), ...L.flatMap(i => (i.json.avisos || []).map(a => `${i.json.ref}: ${a}`))].join('; ');\n  saida.push({ json: { tipo: 'trilha', plano, semana: p.semana, titulo: p.titulo, comecou: p.comecou, dur: d3(T), cenas: refs.join('; '), faltaram: p.total - L.length, avisos, som: p.som, musica: p.musica, vozes, toques, lugar,\n    memoria_mb: Math.max(...L.map(i => i.json.memoria_mb || 0)), segundos_filmando: +L.reduce((a, i) => a + (i.json.segundos || 0), 0).toFixed(1) }, binary });\n}\nreturn saida;\n"
    }
   },
   {
@@ -278,7 +278,7 @@
     100
    ],
    "parameters": {
-    "jsCode": "// 🎬 JUNTAR TUDO: cola as cenas e a trilha num vídeo MP4 só (sem recomprimir, por isso é rápido e leve)\nconst saida = [];\nfor (const [i, item] of $input.all().entries()) {\n  const c = item.json, ler = async n => JSON.parse((await this.helpers.getBinaryDataBuffer(i, n)).toString('utf8'));\n  const partes = []; for (const k of Object.keys(item.binary).filter(k => k.startsWith('parte_')).sort()) partes.push(await ler(k));\n  const mp4 = juntaMP4(partes, await ler('trilha'), 720, 1280, 24), quadros = partes.reduce((a, p) => a + p.tam.length, 0);\n  if (mp4.length < 500000 || mp4.toString('latin1', 4, 8) !== 'ftyp') throw new Error('O vídeo saiu com problema');\n  const nome = `Semana ${String(c.semana).padStart(2, '0')} - ${c.plano === 'cronologica' ? 'Cronológica' : 'Alfabética'} - ${c.titulo}.mp4`.replace(/[\\\\/:*?\"<>|]/g, '');\n  saida.push({ json: { nome, plano: c.plano, semana: c.semana, titulo: c.titulo, duracao_s: +(quadros / 24).toFixed(1), tamanho_mb: +(mp4.length / 1048576).toFixed(2), cenas: c.cenas, faltaram: c.faltaram, sem_pintura: (c.sem_pintura || []).join('; '),\n    minutos_para_fazer: +((Date.now() - c.comecou) / 60000).toFixed(1), segundos_filmando: c.segundos_filmando, memoria_mb: c.memoria_mb }, binary: { data: await this.helpers.prepareBinaryData(mp4, nome, 'video/mp4') } });\n}\nreturn saida;\n\n// JUNTA TUDO: cola os pedaços de vídeo (H.264) e a trilha (AAC) num MP4 só, sem recomprimir nada\nfunction juntaMP4(partes, som, W, H, fps) {\n  const u32 = n => { const b = Buffer.alloc(4); b.writeUInt32BE(n >>> 0); return b; }, u16 = n => { const b = Buffer.alloc(2); b.writeUInt16BE(n & 65535); return b; }, z = n => Buffer.alloc(n);\n  const cx = (t, ...p) => { const c = Buffer.concat(p); return Buffer.concat([u32(c.length + 8), Buffer.from(t, 'latin1'), c]); }, cheia = (t, v, f, ...p) => cx(t, Buffer.from([v, f >> 16 & 255, f >> 8 & 255, f & 255]), ...p);\n  const matriz = Buffer.concat([65536, 0, 0, 0, 65536, 0, 0, 0, 0x40000000].map(u32)), ESC = fps * 512, DQ = 512;\n  // vídeo: uma descrição (avcC) para cada configuração diferente\n  const descs = [], tam = [], chaves = [], trechos = [], dados = []; let q = 0;\n  for (const p of partes) { let d = descs.findIndex(x => x === p.avcC); if (d < 0) { descs.push(p.avcC); d = descs.length - 1; } trechos.push({ n: p.tam.length, d: d + 1 }); for (const c of p.chaves) chaves.push(q + c + 1); for (const t of p.tam) tam.push(t); q += p.tam.length; dados.push(Buffer.from(p.dados, 'base64')); }\n  const durV = tam.length / fps, durA = som ? som.tam.length * 1024 / som.taxa : 0, dur = Math.max(durV, durA), MS = 1000;\n  const avc1 = d => cx('avc1', z(6), u16(1), z(16), u16(W), u16(H), u32(0x480000), u32(0x480000), z(4), u16(1), z(32), u16(24), u16(0xffff), cx('avcC', Buffer.from(d, 'base64')), cx('colr', Buffer.from('nclx'), u16(1), u16(1), u16(1), Buffer.from([0])));\n  const esds = asc => { const t = (n, ...p) => { const c = Buffer.concat(p); return Buffer.concat([Buffer.from([n, c.length]), c]); }; return cheia('esds', 0, 0, t(3, u16(2), Buffer.from([0]), t(4, Buffer.from([0x40, 0x15, 0, 0, 0]), u32(som.bitrate), u32(som.bitrate), t(5, asc)), t(6, Buffer.from([2])))); };\n  const monta = (offV, offA) => {\n    const stsc = [], stco = []; let o = offV, i = 0; trechos.forEach((t, k) => { stsc.push(Buffer.concat([u32(k + 1), u32(t.n), u32(t.d)])); stco.push(u32(o)); for (let j = 0; j < t.n; j++) o += tam[i++]; });\n    const trakV = cx('trak', cheia('tkhd', 0, 3, z(8), u32(1), z(4), u32(durV * MS), z(8), u16(0), u16(0), u16(0), z(2), matriz, u32(W * 65536), u32(H * 65536)), cx('mdia', cheia('mdhd', 0, 0, z(8), u32(ESC), u32(tam.length * DQ), u16(0x55c4), z(2)), cheia('hdlr', 0, 0, z(4), Buffer.from('vide'), z(12), Buffer.from('Video\\0')), cx('minf', cheia('vmhd', 0, 1, z(8)), cx('dinf', cheia('dref', 0, 0, u32(1), cheia('url ', 0, 1))), cx('stbl', cheia('stsd', 0, 0, u32(descs.length), ...descs.map(avc1)), cheia('stts', 0, 0, u32(1), u32(tam.length), u32(DQ)), cheia('stss', 0, 0, u32(chaves.length), ...chaves.map(u32)), cheia('stsc', 0, 0, u32(stsc.length), ...stsc), cheia('stsz', 0, 0, u32(0), u32(tam.length), ...tam.map(u32)), cheia('stco', 0, 0, u32(stco.length), ...stco)))));\n    if (!som) return cx('moov', cheia('mvhd', 0, 0, z(8), u32(MS), u32(dur * MS), u32(65536), u16(256), z(10), matriz, z(24), u32(3)), trakV);\n    const asc = Buffer.from(som.asc, 'base64'), canais = som.canais; const trakA = cx('trak', cheia('tkhd', 0, 3, z(8), u32(2), z(4), u32(durA * MS), z(8), u16(0), u16(1), u16(256), z(2), matriz, z(8)), cx('mdia', cheia('mdhd', 0, 0, z(8), u32(som.taxa), u32(som.tam.length * 1024), u16(0x55c4), z(2)), cheia('hdlr', 0, 0, z(4), Buffer.from('soun'), z(12), Buffer.from('Audio\\0')), cx('minf', cheia('smhd', 0, 0, z(4)), cx('dinf', cheia('dref', 0, 0, u32(1), cheia('url ', 0, 1))), cx('stbl', cheia('stsd', 0, 0, u32(1), cx('mp4a', z(6), u16(1), z(8), u16(canais), u16(16), z(4), u32(som.taxa * 65536), esds(asc))), cheia('stts', 0, 0, u32(1), u32(som.tam.length), u32(1024)), cheia('stsc', 0, 0, u32(1), u32(1), u32(som.tam.length), u32(1)), cheia('stsz', 0, 0, u32(0), u32(som.tam.length), ...som.tam.map(u32)), cheia('stco', 0, 0, u32(1), u32(offA))))));\n    return cx('moov', cheia('mvhd', 0, 0, z(8), u32(MS), u32(dur * MS), u32(65536), u16(256), z(10), matriz, z(24), u32(3)), trakV, trakA);\n  };\n  const ftyp = cx('ftyp', Buffer.from('isom'), u32(512), Buffer.from('isomiso2avc1mp41')), V = Buffer.concat(dados), A = som ? Buffer.from(som.dados, 'base64') : z(0), tm = monta(0, 0).length, ini = ftyp.length + tm + 8;\n  return Buffer.concat([ftyp, monta(ini, ini + V.length), u32(V.length + A.length + 8), Buffer.from('mdat'), V, A]);\n}\n"
+    "jsCode": "// 🎬 JUNTAR TUDO: cola as cenas e a trilha num vídeo MP4 só (sem recomprimir, por isso é rápido e leve)\nconst saida = [];\nfor (const [i, item] of $input.all().entries()) {\n  const c = item.json, ler = async n => JSON.parse((await this.helpers.getBinaryDataBuffer(i, n)).toString('utf8'));\n  const partes = []; for (const k of Object.keys(item.binary).filter(k => k.startsWith('parte_')).sort()) partes.push(await ler(k));\n  const mp4 = juntaMP4(partes, await ler('trilha'), 720, 1280, 30), quadros = partes.reduce((a, p) => a + p.tam.length, 0);\n  if (mp4.length < 500000 || mp4.toString('latin1', 4, 8) !== 'ftyp') throw new Error('O vídeo saiu com problema');\n  const nome = `Semana ${String(c.semana).padStart(2, '0')} - ${c.plano === 'cronologica' ? 'Cronológica' : 'Alfabética'} - ${c.titulo}.mp4`.replace(/[\\\\/:*?\"<>|]/g, '');\n  saida.push({ json: { nome, plano: c.plano, semana: c.semana, titulo: c.titulo, duracao_s: +(quadros / 30).toFixed(1), tamanho_mb: +(mp4.length / 1048576).toFixed(2), cenas: c.cenas, faltaram: c.faltaram, avisos: c.avisos || '',\n    minutos_para_fazer: +((Date.now() - c.comecou) / 60000).toFixed(1), segundos_filmando: c.segundos_filmando, memoria_mb: c.memoria_mb }, binary: { data: await this.helpers.prepareBinaryData(mp4, nome, 'video/mp4') } });\n}\nreturn saida;\n\n// JUNTA TUDO: cola os pedaços de vídeo (H.264) e a trilha (AAC) num MP4 só, sem recomprimir nada\nfunction juntaMP4(partes, som, W, H, fps) {\n  const u32 = n => { const b = Buffer.alloc(4); b.writeUInt32BE(n >>> 0); return b; }, u16 = n => { const b = Buffer.alloc(2); b.writeUInt16BE(n & 65535); return b; }, z = n => Buffer.alloc(n);\n  const cx = (t, ...p) => { const c = Buffer.concat(p); return Buffer.concat([u32(c.length + 8), Buffer.from(t, 'latin1'), c]); }, cheia = (t, v, f, ...p) => cx(t, Buffer.from([v, f >> 16 & 255, f >> 8 & 255, f & 255]), ...p);\n  const matriz = Buffer.concat([65536, 0, 0, 0, 65536, 0, 0, 0, 0x40000000].map(u32)), ESC = fps * 512, DQ = 512;\n  // vídeo: uma descrição (avcC) para cada configuração diferente\n  const descs = [], tam = [], chaves = [], trechos = [], dados = []; let q = 0;\n  for (const p of partes) { let d = descs.findIndex(x => x === p.avcC); if (d < 0) { descs.push(p.avcC); d = descs.length - 1; } trechos.push({ n: p.tam.length, d: d + 1 }); for (const c of p.chaves) chaves.push(q + c + 1); for (const t of p.tam) tam.push(t); q += p.tam.length; dados.push(Buffer.from(p.dados, 'base64')); }\n  const durV = tam.length / fps, durA = som ? som.tam.length * 1024 / som.taxa : 0, dur = Math.max(durV, durA), MS = 1000;\n  const avc1 = d => cx('avc1', z(6), u16(1), z(16), u16(W), u16(H), u32(0x480000), u32(0x480000), z(4), u16(1), z(32), u16(24), u16(0xffff), cx('avcC', Buffer.from(d, 'base64')), cx('colr', Buffer.from('nclx'), u16(1), u16(1), u16(1), Buffer.from([0])));\n  const esds = asc => { const t = (n, ...p) => { const c = Buffer.concat(p); return Buffer.concat([Buffer.from([n, c.length]), c]); }; return cheia('esds', 0, 0, t(3, u16(2), Buffer.from([0]), t(4, Buffer.from([0x40, 0x15, 0, 0, 0]), u32(som.bitrate), u32(som.bitrate), t(5, asc)), t(6, Buffer.from([2])))); };\n  const monta = (offV, offA) => {\n    const stsc = [], stco = []; let o = offV, i = 0; trechos.forEach((t, k) => { stsc.push(Buffer.concat([u32(k + 1), u32(t.n), u32(t.d)])); stco.push(u32(o)); for (let j = 0; j < t.n; j++) o += tam[i++]; });\n    const trakV = cx('trak', cheia('tkhd', 0, 3, z(8), u32(1), z(4), u32(durV * MS), z(8), u16(0), u16(0), u16(0), z(2), matriz, u32(W * 65536), u32(H * 65536)), cx('mdia', cheia('mdhd', 0, 0, z(8), u32(ESC), u32(tam.length * DQ), u16(0x55c4), z(2)), cheia('hdlr', 0, 0, z(4), Buffer.from('vide'), z(12), Buffer.from('Video\\0')), cx('minf', cheia('vmhd', 0, 1, z(8)), cx('dinf', cheia('dref', 0, 0, u32(1), cheia('url ', 0, 1))), cx('stbl', cheia('stsd', 0, 0, u32(descs.length), ...descs.map(avc1)), cheia('stts', 0, 0, u32(1), u32(tam.length), u32(DQ)), cheia('stss', 0, 0, u32(chaves.length), ...chaves.map(u32)), cheia('stsc', 0, 0, u32(stsc.length), ...stsc), cheia('stsz', 0, 0, u32(0), u32(tam.length), ...tam.map(u32)), cheia('stco', 0, 0, u32(stco.length), ...stco)))));\n    if (!som) return cx('moov', cheia('mvhd', 0, 0, z(8), u32(MS), u32(dur * MS), u32(65536), u16(256), z(10), matriz, z(24), u32(3)), trakV);\n    const asc = Buffer.from(som.asc, 'base64'), canais = som.canais; const trakA = cx('trak', cheia('tkhd', 0, 3, z(8), u32(2), z(4), u32(durA * MS), z(8), u16(0), u16(1), u16(256), z(2), matriz, z(8)), cx('mdia', cheia('mdhd', 0, 0, z(8), u32(som.taxa), u32(som.tam.length * 1024), u16(0x55c4), z(2)), cheia('hdlr', 0, 0, z(4), Buffer.from('soun'), z(12), Buffer.from('Audio\\0')), cx('minf', cheia('smhd', 0, 0, z(4)), cx('dinf', cheia('dref', 0, 0, u32(1), cheia('url ', 0, 1))), cx('stbl', cheia('stsd', 0, 0, u32(1), cx('mp4a', z(6), u16(1), z(8), u16(canais), u16(16), z(4), u32(som.taxa * 65536), esds(asc))), cheia('stts', 0, 0, u32(1), u32(som.tam.length), u32(1024)), cheia('stsc', 0, 0, u32(1), u32(1), u32(som.tam.length), u32(1)), cheia('stsz', 0, 0, u32(0), u32(som.tam.length), ...som.tam.map(u32)), cheia('stco', 0, 0, u32(1), u32(offA))))));\n    return cx('moov', cheia('mvhd', 0, 0, z(8), u32(MS), u32(dur * MS), u32(65536), u16(256), z(10), matriz, z(24), u32(3)), trakV, trakA);\n  };\n  const ftyp = cx('ftyp', Buffer.from('isom'), u32(512), Buffer.from('isomiso2avc1mp41')), V = Buffer.concat(dados), A = som ? Buffer.from(som.dados, 'base64') : z(0), tm = monta(0, 0).length, ini = ftyp.length + tm + 8;\n  return Buffer.concat([ftyp, monta(ini, ini + V.length), u32(V.length + A.length + 8), Buffer.from('mdat'), V, A]);\n}\n"
    }
   },
   {
@@ -433,13 +433,13 @@
      "value": {
       "arquivo": "={{ $('🎬 Juntar tudo').item.json.nome }}",
       "cenas": "={{ $('🎬 Juntar tudo').item.json.cenas }}",
-      "cenas_que_faltaram": "={{ $('🎬 Juntar tudo').item.json.sem_pintura }}",
+      "cenas_que_faltaram": "={{ $('🎬 Juntar tudo').item.json.avisos }}",
       "duracao_s": "={{ $('🎬 Juntar tudo').item.json.duracao_s }}",
       "link": "={{ $json.webViewLink || ('https://drive.google.com/file/d/' + $json.id + '/view') }}",
       "memoria_mb": "={{ $('🎬 Juntar tudo').item.json.memoria_mb }}",
       "minutos_para_fazer": "={{ $('🎬 Juntar tudo').item.json.minutos_para_fazer }}",
       "plano": "={{ $('🎬 Juntar tudo').item.json.plano }}",
-      "quando": "={{ $now.setZone('America/Sao_Paulo').toFormat('dd/MM/yyyy HH:mm') }}",
+      "quando": "={{ $now.setZone('America/Sao_Paulo').toFormat('dd/MM/yyyy HH:mm') + ($('📅 Qual é a semana?').first().json.testando ? ' (teste)' : '') }}",
       "semana": "={{ $('🎬 Juntar tudo').item.json.semana }}",
       "tamanho_mb": "={{ $('🎬 Juntar tudo').item.json.tamanho_mb }}",
       "titulo": "={{ $('🎬 Juntar tudo').item.json.titulo }}"
@@ -511,7 +511,7 @@
     580
    ],
    "parameters": {
-    "jsonBody": "={{ JSON.stringify({ model: 'tts-1', input: $json.fala_voz, voice: $json.voz, response_format: 'mp3', speed: $json.velocidade }) }}",
+    "jsonBody": "={{ JSON.stringify({ model: 'tts-1', input: $json.fala, voice: $json.voz, response_format: 'mp3', speed: $json.velocidade }) }}",
     "method": "POST",
     "options": {
      "response": {
@@ -531,38 +531,12 @@
    "waitBetweenTries": 5000
   },
   {
-   "id": "20d56aaf-9b5d-4687-b145-e7d716b7bc6a",
-   "name": "⬇️ Baixar a pintura",
+   "id": "96233381-6f85-40cb-8cdf-74911ef1b19b",
+   "name": "⬇️ Baixar os desenhos",
    "type": "n8n-nodes-base.httpRequest",
    "typeVersion": 4.2,
    "position": [
     720,
-    580
-   ],
-   "parameters": {
-    "method": "GET",
-    "options": {
-     "response": {
-      "response": {
-       "outputPropertyName": "pintura",
-       "responseFormat": "file"
-      }
-     },
-     "timeout": 60000
-    },
-    "url": "={{ $('📥 Recebe uma cena').first().json.pintura }}"
-   },
-   "retryOnFail": true,
-   "maxTries": 5,
-   "waitBetweenTries": 5000
-  },
-  {
-   "id": "96233381-6f85-40cb-8cdf-74911ef1b19b",
-   "name": "⬇️ Baixar papel e letras",
-   "type": "n8n-nodes-base.httpRequest",
-   "typeVersion": 4.2,
-   "position": [
-    940,
     580
    ],
    "parameters": {
@@ -588,11 +562,11 @@
    "type": "n8n-nodes-base.code",
    "typeVersion": 2,
    "position": [
-    1160,
+    940,
     580
    ],
    "parameters": {
-    "jsCode": "// 🧩 MONTAR A PÁGINA: junta pintura + papel + letras + voz numa página que o Browserless vai \"filmar\"\nconst c = $('📥 Recebe uma cena').first().json;\nconst ler = async n => await this.helpers.getBinaryDataBuffer(0, n);\nconst cena = JSON.parse((await ler('pintura')).toString('utf8'));\nconst { css, motor, ...base } = JSON.parse((await ler('papel')).toString('utf8'));\nconst voz = await ler('voz');\nif (voz.length < 2000) throw new Error('A voz veio vazia');\nconst troca = v => typeof v === 'string' && v.length < 300 ? v.replace(/\\{(\\w+)\\}/g, (m, k) => c.troca[k] ?? m) : v;\ncena.etiqueta = troca(cena.etiqueta);\nfor (const k of ['titulo', 'cartaz', 'rodape']) if (cena[k]) for (const q in cena[k]) cena[k][q] = troca(cena[k][q]);\nObject.assign(cena, { base, falas: [{ texto: c.fala, audio: voz.toString('base64') }], bitrate: c.qualidade * 1000, semVirada: c.ultima });\n// só a 1ª cena tem capa: ela vira a miniatura do vídeo no WhatsApp\nif (c.capa) cena.capa = { url: c.capa, titulo: c.troca.titulo, alto: `Resumo da semana ${c.troca.semana}`, baixo: c.troca.lido };\nconst seguro = o => JSON.stringify(o).replace(/</g, '\\\\u003c').replace(/[\\u0100-\\uffff]/g, x => '\\\\u' + x.charCodeAt(0).toString(16).padStart(4, '0'));\nconst pagina = `<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>${css}</style></head><body><script>${motor}</script><script>\n(async () => { let r; try {\n  await Promise.all(['700 40px \"Baloo 2\"', '900 40px \"Londrina Solid\"'].map(f => document.fonts.load(f, 'aA')));\n  r = await Motor(${seguro(cena)});\n} catch (e) { r = { ok: false, erro: String(e && e.stack || e).slice(0, 900) }; }\ndocument.body.innerHTML = ''; const p = document.createElement('pre'); p.id = 'resultado'; p.textContent = JSON.stringify(r); document.body.appendChild(p); })();\n</script></body></html>`;\nreturn [{ json: { pagina_kb: Math.round(pagina.length / 1024), browserless_body: {\n  url: 'https://video-da-semana.local/',\n  requestInterceptors: [{ pattern: '^https://video-da-semana\\\\.local/', response: { status: 200, contentType: 'text/html; charset=utf-8', body: pagina } }],\n  gotoOptions: { waitUntil: ['load'], timeout: 20000 }, waitForSelector: { selector: '#resultado', timeout: 100000 }, bestAttempt: true,\n} }, binary: { voz: $input.first().binary.voz } }];\n"
+    "jsCode": "// 🧩 MONTAR A PÁGINA: junta o roteiro da cena + o motor do desenho + a voz numa página que o Browserless vai \"filmar\"\nconst c = $('📥 Recebe uma cena').first().json;\nconst ler = async n => await this.helpers.getBinaryDataBuffer(0, n);\nconst { css, motor } = JSON.parse((await ler('papel')).toString('utf8'));\nconst voz = await ler('voz');\nif (voz.length < 2000) throw new Error('A voz veio vazia');\nconst cena = { ...c.cena, anterior: c.anterior, audio: voz.toString('base64'), bitrate: c.qualidade * 1000 };\nconst seguro = o => JSON.stringify(o).replace(/</g, '\\\\u003c').replace(/[\\u0100-\\uffff]/g, x => '\\\\u' + x.charCodeAt(0).toString(16).padStart(4, '0'));\nconst pagina = `<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>${css}</style></head><body><script>${motor}</script><script>\n(async () => { let r; try {\n  await Promise.all(['700 40px \"Baloo 2\"', '800 40px \"Baloo 2\"'].map(f => document.fonts.load(f, 'aÃ')));\n  r = await Papel.Motor(${seguro(cena)});\n} catch (e) { r = { ok: false, erro: String(e && e.stack || e).slice(0, 900) }; }\ndocument.body.innerHTML = ''; const p = document.createElement('pre'); p.id = 'resultado'; p.textContent = JSON.stringify(r); document.body.appendChild(p); })();\n</script></body></html>`;\nreturn [{ json: { pagina_kb: Math.round(pagina.length / 1024), browserless_body: {\n  url: 'https://video-da-semana.local/',\n  requestInterceptors: [{ pattern: '^https://video-da-semana\\\\.local/', response: { status: 200, contentType: 'text/html; charset=utf-8', body: pagina } }],\n  gotoOptions: { waitUntil: ['load'], timeout: 20000 }, waitForSelector: { selector: '#resultado', timeout: 100000 }, bestAttempt: true,\n} }, binary: { voz: $input.first().binary.voz } }];\n"
    }
   },
   {
@@ -601,7 +575,7 @@
    "type": "n8n-nodes-browserless.browserless",
    "typeVersion": 2,
    "position": [
-    1380,
+    1160,
     580
    ],
    "parameters": {
@@ -628,11 +602,11 @@
    "type": "n8n-nodes-base.code",
    "typeVersion": 2,
    "position": [
-    1600,
+    1380,
     580
    ],
    "parameters": {
-    "jsCode": "// ✅ CONFERIR A CENA: tira o vídeo da página e guarda como arquivo (não pesa na memória do n8n)\nconst c = $('📥 Recebe uma cena').first().json;\nconst html = String($input.first().json.data || '');\nconst m = html.match(/<pre id=\"resultado\">([\\s\\S]*?)<\\/pre>/);\nif (!m) throw new Error(`A cena ${c.ref} não terminou de ser filmada`);\nconst r = JSON.parse(m[1].replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'));\nif (!r.ok) throw new Error(`A cena ${c.ref} falhou: ${r.erro || 'sem detalhes'}`);\nif (!r.dados || !r.tam || r.tam.length < 24) throw new Error(`A cena ${c.ref} veio vazia`);\nconst parte = await this.helpers.prepareBinaryData(Buffer.from(JSON.stringify({ avcC: r.avcC, tam: r.tam, chaves: r.chaves, dados: r.dados })), `cena_${c.ordem}.json`, 'application/json');\nreturn [{ json: { plano: c.plano, semana: c.semana, titulo: c.titulo, comecou: c.comecou, ordem: c.ordem, total: c.total, ref: c.ref, fala: c.fala, dur: r.info.dur, capa: r.info.capa || 0, vozes: r.info.vozes, sons: c.sons, som: c.som, musica: c.musica, sem_pintura: c.sem_pintura,\n  kb: r.info.kb, quadros: r.info.quadros, ms_por_quadro: r.info.por_quadro, segundos: +(r.info.total / 1000).toFixed(1), memoria_mb: r.info.heap },\n  binary: { parte, voz: $('🧩 Montar a página').first().binary.voz } }];\n"
+    "jsCode": "// ✅ CONFERIR A CENA: tira o vídeo da página e guarda como arquivo (não pesa na memória do n8n)\nconst c = $('📥 Recebe uma cena').first().json;\nconst m = String($input.first().json.data || '').match(/<pre id=\"resultado\">([\\s\\S]*?)<\\/pre>/);\nif (!m) throw new Error(`A cena ${c.ref} não terminou de ser filmada`);\nconst r = JSON.parse(m[1].replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'));\nif (!r.ok) throw new Error(`A cena ${c.ref} falhou: ${r.erro || 'sem detalhes'}`);\nif (!r.dados || !r.tam || r.tam.length < 24) throw new Error(`A cena ${c.ref} veio vazia`);\nconst parte = await this.helpers.prepareBinaryData(Buffer.from(JSON.stringify({ avcC: r.avcC, tam: r.tam, chaves: r.chaves, dados: r.dados })), `cena_${c.ordem}.json`, 'application/json');\nconst { dur, vozes, toques, lugar, erros, kb, quadros, por_quadro, total, heap } = r.info;\nreturn [{ json: { plano: c.plano, semana: c.semana, titulo: c.titulo, comecou: c.comecou, ordem: c.ordem, total: c.total, ref: c.ref, fala: c.fala, faltam: c.faltam, som: c.som, musica: c.musica,\n  dur, vozes, toques, lugar, avisos: erros, kb, quadros, ms_por_quadro: por_quadro, segundos: +(total / 1000).toFixed(1), memoria_mb: heap },\n  binary: { parte, voz: $('🧩 Montar a página').first().binary.voz } }];\n"
    }
   },
   {
@@ -697,7 +671,7 @@
     820
    ],
    "parameters": {
-    "jsCode": "// 🎼 MONTAR A TRILHA: voz + música + sons do lugar, mixados numa página do Browserless\nconst c = $('📥 Recebe uma cena').first().json;\nconst ler = async n => await this.helpers.getBinaryDataBuffer(0, n);\nconst P = JSON.parse((await ler('som')).toString('utf8')), sons = {};\nfor (const q of [...c.toques, ...c.lugar]) if (P.sons[q.k]) sons[q.k] = P.sons[q.k];\nconst vozes = []; for (const v of c.vozes) vozes.push({ t: v.t, audio: (await ler(v.arq)).toString('base64') });\nconst T = { dur: c.dur, vozes, toques: c.toques.filter(q => sons[q.k]), lugar: c.lugar.filter(q => sons[q.k]), sons, musica: (await ler('musica')).toString('base64'), volMusica: 0.42 };\nconst pagina = `<!DOCTYPE html><html><head><meta charset=\"utf-8\"></head><body><script>${P.bib1}</script><script>${P.bib2}</script><script>${P.trilha}</script><script>\n(async () => { let r; try { r = await Trilha(${JSON.stringify(T)}); } catch (e) { r = { ok: false, erro: String(e && e.stack || e).slice(0, 900) }; }\ndocument.body.innerHTML = ''; const p = document.createElement('pre'); p.id = 'resultado'; p.textContent = JSON.stringify(r); document.body.appendChild(p); })();\n</script></body></html>`;\nreturn [{ json: { pagina_kb: Math.round(pagina.length / 1024), browserless_body: {\n  url: 'https://video-da-semana.local/',\n  requestInterceptors: [{ pattern: '^https://video-da-semana\\\\.local/', response: { status: 200, contentType: 'text/html; charset=utf-8', body: pagina } }],\n  gotoOptions: { waitUntil: ['load'], timeout: 20000 }, waitForSelector: { selector: '#resultado', timeout: 100000 }, bestAttempt: true,\n} } }];\n"
+    "jsCode": "// 🎼 MONTAR A TRILHA: voz + música + sons do lugar, mixados numa página do Browserless\nconst c = $('📥 Recebe uma cena').first().json;\nconst ler = async n => await this.helpers.getBinaryDataBuffer(0, n);\nconst P = JSON.parse((await ler('som')).toString('utf8')), sons = {};\nfor (const q of [...c.toques, ...c.lugar]) if (P.sons[q.k]) sons[q.k] = P.sons[q.k];\nconst vozes = []; for (const v of c.vozes) vozes.push({ t: v.t, audio: (await ler(v.arq)).toString('base64') });\nconst T = { dur: c.dur, vozes, toques: c.toques.filter(q => sons[q.k]), lugar: c.lugar.filter(q => sons[q.k]), sons, musica: (await ler('musica')).toString('base64'), volMusica: 0.4 };\nconst pagina = `<!DOCTYPE html><html><head><meta charset=\"utf-8\"></head><body><script>${P.bib1}</script><script>${P.bib2}</script><script>${P.trilha}</script><script>\n(async () => { let r; try { r = await Trilha(${JSON.stringify(T)}); } catch (e) { r = { ok: false, erro: String(e && e.stack || e).slice(0, 900) }; }\ndocument.body.innerHTML = ''; const p = document.createElement('pre'); p.id = 'resultado'; p.textContent = JSON.stringify(r); document.body.appendChild(p); })();\n</script></body></html>`;\nreturn [{ json: { pagina_kb: Math.round(pagina.length / 1024), browserless_body: {\n  url: 'https://video-da-semana.local/',\n  requestInterceptors: [{ pattern: '^https://video-da-semana\\\\.local/', response: { status: 200, contentType: 'text/html; charset=utf-8', body: pagina } }],\n  gotoOptions: { waitUntil: ['load'], timeout: 20000 }, waitForSelector: { selector: '#resultado', timeout: 100000 }, bestAttempt: true,\n} } }];\n"
    }
   },
   {
@@ -751,8 +725,8 @@
    ],
    "parameters": {
     "color": 4,
-    "content": "## 🎬 Vídeo da Semana · Leitura Bíblica\n\n**Todo sábado cria um desenho animado para cada plano** (cronológico e alfabético), relembrando o que foi lido na semana e convidando o grupo para o debate.\n\n**Este fluxo é separado dos outros:** ele **não manda nada no WhatsApp**. O vídeo pronto fica no Google Drive, na pasta *vídeos prontos*, e o link aparece na tabela *Histórico dos vídeos da semana*.\n\n**O vídeo conta, nesta ordem:**\n1. A capa do livro com o título da semana (é a miniatura no WhatsApp)\n2. Abertura: hoje o grupo vai ser aberto para conversar\n3. O trecho lido na semana\n4. De 7 a 10 cenas, uma para cada parte da leitura\n5. O que fica para nós\n6. A pergunta para o debate\n7. \"Agora é com você!\"\n\n**Como testar:** em ⚙️ **Ajustes**, escolha a semana e o plano. Depois clique em **Execute workflow** no nó ▶️ **Testar agora**. Leva uns 4 minutos por vídeo.\n\n**Custo:** zero. A voz é a mesma do áudio diário e a filmagem é no seu Browserless.\n",
-    "height": 620,
+    "content": "## 🎬 Vídeo da Semana · Leitura Bíblica\n\n**Todo sábado cria um desenho animado de papel recortado para cada plano** (cronológico e alfabético). Ele conta em tópicos o que foi lido na semana e abre o grupo para a conversa.\n\n**Este fluxo é separado dos outros:** ele **não manda nada no WhatsApp**. O vídeo pronto fica no Google Drive, na pasta *vídeos prontos*, e o link aparece na tabela *Histórico dos vídeos da semana*.\n\n**O vídeo conta, nesta ordem:**\n1. Abertura: \"Imagina...\" e três momentos curiosos da semana\n2. O aviso: hoje o grupo vai ser aberto para conversar\n3. De 7 a 9 histórias da leitura, uma cena para cada\n4. \"Pensa comigo\": uma pergunta tirada do próprio texto, sem opinião\n5. \"O grupo está aberto!\"\n\n**Como testar:** em ⚙️ **Ajustes**, escolha a semana e o plano. Depois clique em **Execute workflow** no nó ▶️ **Testar agora**. Leva uns 6 minutos por vídeo.\n\n**Para valer todo sábado:** publique o fluxo (botão *Publish*). Enquanto não publicar, ele só roda quando você testa.\n\n**Custo:** nenhum serviço pago. A voz é a mesma do áudio diário e a filmagem é no seu Browserless.\n",
+    "height": 680,
     "width": 860
    }
   },
@@ -767,7 +741,7 @@
    ],
    "parameters": {
     "color": 6,
-    "content": "### ⚙️ O que cada ajuste faz\n- **data_inicio**: o dia 1 do plano. Manda no calendário dos sábados\n- **testar_semana**: semana usada no ▶️ Testar agora (1 a 26)\n- **testar_plano**: `cronologica`, `alfabetica` ou `os dois`\n- **voz** e **velocidade_voz**: a voz do vídeo. `1` é o normal; `0.95` fala mais devagar\n- **qualidade_kbps**: quanto maior, mais nítido e mais pesado o arquivo\n- **pasta_videos**: o código da pasta do Google Drive\n- **biblioteca**: o endereço no GitHub de onde saem pinturas, textos e músicas\n- **tts_url**: o endereço do gerador de voz, o mesmo do áudio diário\n\n`testar_semana` e `testar_plano` só valem no teste. No sábado, o fluxo descobre a semana sozinho e faz os dois planos.\n\nÀs **10h10** ele confere de novo e só refaz o que tiver faltado.\n",
+    "content": "### ⚙️ O que cada ajuste faz\n- **data_inicio**: o dia 1 do plano. Manda no calendário dos sábados\n- **testar_semana**: semana usada no ▶️ Testar agora (1 a 26)\n- **testar_plano**: `cronologica`, `alfabetica` ou `os dois`\n- **voz** e **velocidade_voz**: a voz do vídeo. `1` é o normal, `1.15` é mais animado, `0.95` fala mais devagar\n- **qualidade_kbps**: quanto maior, mais nítido e mais pesado. Com `600` o vídeo fica com uns 10 MB\n- **pasta_videos**: o código da pasta do Google Drive\n- **biblioteca**: o endereço no GitHub de onde saem roteiros, desenhos, sons e músicas\n- **tts_url**: o endereço do gerador de voz, o mesmo do áudio diário\n\n`testar_semana` e `testar_plano` só valem no teste. No sábado, o fluxo descobre a semana sozinho e faz os dois planos.\n\nÀs **10h10** ele confere de novo e só refaz o plano que tiver faltado. Vídeos de teste não contam.\n",
     "height": 620,
     "width": 760
    }
@@ -783,8 +757,8 @@
    ],
    "parameters": {
     "color": 5,
-    "content": "### ✏️ Onde mudar os textos e as cenas\nTudo fica no GitHub, na pasta `dados`:\n- **video-semanas.json**: título, cenas, lição e pergunta de cada semana\n- **video-cenas.json**: a frase que a voz fala em cada cena\n\nMudou lá, o próximo vídeo já sai com o texto novo. Não precisa mexer aqui no n8n.\n\n🗺️ Na pasta `mapa` dá para conferir as 52 semanas com miniaturas.\n",
-    "height": 300,
+    "content": "### ✏️ Onde conferir e mudar os textos\nTudo fica no GitHub, em `dhqdev/teste-envio-mcp-n8n-evolution`:\n- **mapa**: as 52 semanas em imagens, com tudo o que é falado. É o melhor lugar para conferir antes de sair\n- **oficina/roteiros**: os textos de cada história, abertura e pergunta\n- **oficina/LEIA-ME.md**: ensina a mudar um texto ou criar uma cena\n\nDepois que a mudança sobe para o GitHub, o próximo vídeo já sai com ela. Não precisa mexer aqui no n8n.\n",
+    "height": 340,
     "width": 560
    }
   },
@@ -799,7 +773,7 @@
    ],
    "parameters": {
     "color": 3,
-    "content": "### 🧠 Memória e segurança\n- Só **uma cena por vez**: o navegador usa uns 350 MB durante a filmagem e solta tudo no fim de cada cena\n- Os pedaços ficam em arquivo no disco, não na memória do n8n\n- As pinturas já estão prontas. O servidor **não gera imagem**, só anima\n- Se uma cena falhar, ele tenta mais 2 vezes. Se faltarem mais de 2 cenas, o vídeo não sai pela metade: o fluxo para e mostra o erro\n- Execuções que dão certo não ficam guardadas, para não encher o banco\n",
+    "content": "### 🧠 Memória e segurança\n- Só **uma cena por vez**: o navegador usa uns 400 MB durante a filmagem, com pico de 600 MB, e solta tudo no fim de cada cena\n- Os pedaços ficam em arquivo no disco, não na memória do n8n\n- Os desenhos já estão prontos em código. O servidor **não gera imagem por inteligência artificial**, só anima\n- Se uma cena falhar, ele tenta mais 2 vezes. Se faltarem mais de 2 cenas, o vídeo não sai pela metade: o fluxo para e mostra o erro\n- Execuções que dão certo não ficam guardadas, para não encher o banco\n",
     "height": 420,
     "width": 640
    }
@@ -815,7 +789,7 @@
    ],
    "parameters": {
     "color": 7,
-    "content": "### 🏭 Fábrica de cenas (o fluxo chama a si mesmo)\nA linha de cima manda **uma cena por vez** para cá:\n1. 🗣️ grava a voz da frase\n2. ⬇️ baixa a pintura (cenário e personagens recortados)\n3. 🧩 monta uma página com a pintura, o papel e o motor da animação\n4. 🎥 o Browserless anima e filma a página\n5. ✅ confere e devolve o pedaço de vídeo\n\nNo fim, a mesma fábrica recebe a **trilha** e mistura voz, música e sons do lugar.\n",
+    "content": "### 🏭 Fábrica de cenas (o fluxo chama a si mesmo)\nA linha de cima manda **uma cena por vez** para cá:\n1. 🗣️ grava a voz da frase\n2. ⬇️ baixa os desenhos (personagens, cenários, objetos e letras)\n3. 🧩 monta uma página com o roteiro da cena, os desenhos e a voz\n4. 🎥 o Browserless desenha quadro por quadro e grava o vídeo da cena\n5. ✅ confere e devolve o pedaço de vídeo\n\nNo fim, a mesma fábrica recebe a **trilha** e mistura voz, música e efeitos.\n",
     "height": 360,
     "width": 860
    }
@@ -972,39 +946,6 @@
     ]
    ]
   },
-  "🗣️ Gravar a voz": {
-   "main": [
-    [
-     {
-      "node": "⬇️ Baixar a pintura",
-      "type": "main",
-      "index": 0
-     }
-    ]
-   ]
-  },
-  "⬇️ Baixar a pintura": {
-   "main": [
-    [
-     {
-      "node": "⬇️ Baixar papel e letras",
-      "type": "main",
-      "index": 0
-     }
-    ]
-   ]
-  },
-  "⬇️ Baixar papel e letras": {
-   "main": [
-    [
-     {
-      "node": "🧩 Montar a página",
-      "type": "main",
-      "index": 0
-     }
-    ]
-   ]
-  },
   "🧩 Montar a página": {
    "main": [
     [
@@ -1092,6 +1033,28 @@
      }
     ]
    ]
+  },
+  "⬇️ Baixar os desenhos": {
+   "main": [
+    [
+     {
+      "node": "🧩 Montar a página",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🗣️ Gravar a voz": {
+   "main": [
+    [
+     {
+      "node": "⬇️ Baixar os desenhos",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
   }
  },
  "settings": {
@@ -1142,13 +1105,12 @@
    "name": "Filmar uma cena",
    "nodeNames": [
     "🗣️ Gravar a voz",
-    "⬇️ Baixar a pintura",
-    "⬇️ Baixar papel e letras",
+    "⬇️ Baixar os desenhos",
     "🧩 Montar a página",
     "🎥 Filmar no Browserless",
     "✅ Conferir a cena"
    ],
-   "description": "Voz, pintura e animação de uma cena só."
+   "description": "Voz, desenho e animação de uma cena só."
   },
   {
    "id": "2082389a-3b85-4fee-86cc-ed3b223cb1ca",
