@@ -10,7 +10,7 @@ const [, , modo, saida, arg, extra] = process.argv;
   const f64 = p => fs.readFileSync(P + '/letras/baloo-2-latin-' + p + '-normal.woff2').toString('base64');
   await pg.setContent(`<style>@font-face{font-family:"Baloo 2";font-weight:800;src:url(data:font/woff2;base64,${f64(800)})}@font-face{font-family:"Baloo 2";font-weight:700;src:url(data:font/woff2;base64,${f64(700)})}body{margin:0;background:#EAD9B8}</style><canvas id=c></canvas>`);
   await pg.evaluate(async () => { await document.fonts.load('800 40px "Baloo 2"'); await document.fonts.load('700 40px "Baloo 2"'); });
-  for (const f of ['motor', 'gente', 'bichos', 'coisas', 'fundos']) await pg.addScriptTag({ content: fs.readFileSync(`${P}/desenho/${f}.js`, 'utf8').replace('const Papel =', 'window.Papel =') });
+  for (const f of ['motor', 'gente', 'bichos', 'coisas', 'extras', 'fundos']) await pg.addScriptTag({ content: fs.readFileSync(`${P}/desenho/${f}.js`, 'utf8').replace('const Papel =', 'window.Papel =') });
   const op = { arg, extra, roteiro: ['cena', 'quadro'].includes(modo) ? JSON.parse(fs.readFileSync(arg, 'utf8')) : null };
   const r = await pg.evaluate(async ([modo, op]) => {
     const { GENTE, GRUPO, COISA, FUNDO, POSE, fazGente, fazCoisa, fazGrupo, receita, nova, prepara, W, H } = Papel, C = document.getElementById('c'), x0 = (w, h) => { C.width = w; C.height = h; const x = C.getContext('2d'); x.fillStyle = '#EFE0C0'; x.fillRect(0, 0, w, h); return x; };

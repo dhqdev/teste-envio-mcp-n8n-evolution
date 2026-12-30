@@ -263,9 +263,9 @@ const Papel = (() => {
         const passo = anda * (corre ? 1.5 : 1); if (r.capa) { x.save(); x.translate(0, sub * .7); x.rotate(sen(T * 1.9) * .02 + (anda ? -Math.sign(s.vx) * .07 * anda : 0)); if (sub) { x.beginPath(); x.rect(-80, -140, 160, 142 - sub * .7); x.clip(); } poe(x, r.capa); x.restore(); }
         if (!baixa || baixa < 12) { pe(-17, max(0, sen(ph)) * 13 * passo, cos(ph) * 8 * passo); pe(17, max(0, -sen(ph)) * 13 * passo, -cos(ph) * 8 * passo); }
         const bal = anda ? sen(ph) * 13 * anda : 0, Mv = (h, s2) => h && [h[0] + bal * (pb.item ? .3 : 1), h[1] + sub - abs(bal) * .2, h[2]], E = Mv(q.E), D = Mv(q.D), ke = pb.ke || 0, kd = pb.kd || 0, omb = -113 + sub;
-        const item = s.item || (pb.item && ITEMPADRAO[s.pose]), pegar = z => { if (!item || !pb.item) return; const I = s.itens[item]; if (!I) return; const g = pb.item; x.save(); x.translate(g[0] + bal * .3, g[1] + sub); x.rotate(g[2] * Math.PI / 180); I(x, s); x.restore(); };
-        const itemFrente = kd > 0 || ke > 0; if (!itemFrente) pegar();
-        if (!ke) braco(x, -25, omb, E, r, pb.dedo === -1); if (!kd) braco(x, 25, omb, D, r, pb.dedo === 1);
+        const item = s.item || (pb.item && ITEMPADRAO[s.pose]), pegar = z => { const g = pb.item || (s.item && D && [D[0] - bal * .3, D[1] - sub - 5, 0]); if (!item || !g) return; const I = s.itens[item]; if (!I) return; x.save(); x.translate(g[0] + bal * .3, g[1] + sub); x.rotate(g[2] * Math.PI / 180); I(x, s); x.restore(); };
+        const itemFrente = kd > 0 || ke > 0; if (!itemFrente && pb.item) pegar();
+        if (!ke) braco(x, -25, omb, E, r, pb.dedo === -1); if (!kd) braco(x, 25, omb, D, r, pb.dedo === 1); if (!itemFrente && !pb.item) pegar();
         const ci = ((q.cab || 0) + sen(T * 1.3 + 2) * 1.4 - (anda ? sen(ph) * 3 * anda : 0)) * Math.PI / 180, naCabeca = () => { x.translate(0, -124 + sub + (q.dyc || 0) - (s.up < .5 && s.up > 0 ? sen(s.up * TAU) * 2 : 0)); x.rotate(ci); x.translate(0, -28); }; if (r.cabeca0) { x.save(); naCabeca(); poe(x, r.cabeca0); x.restore(); }
         x.save(); if (sub) { x.beginPath(); x.rect(-90, -260, 180, 262); x.clip(); } x.translate(0, sub); poe(x, r.corpo1); x.restore();
         if (baixa > 12) { { const ab = r.manto.find(m => m[0] === 'aberto'); x.fillStyle = pano(r.tipo === 'camisa' ? cor(r.corB || 'azule') : ab ? tom(cor(ab[1]), .9) : r.barra ? cor(r.barra) : tom(cor(r.roupa), .84)); } x.beginPath(); x.ellipse(0, -5, 49, 11, 0, 0, TAU); x.fill(); if (pb.pes) { pe(-22, 0, 0); pe(22, 0, 0); } }
@@ -273,7 +273,7 @@ const Papel = (() => {
         if (ke === 1) braco(x, -25, omb, E, r, pb.dedo === -1); if (kd === 1) braco(x, 25, omb, D, r, pb.dedo === 1);
         // cabeça
         x.save(); naCabeca(); poe(x, r.cabeca1); rosto(x, r, ex, { olha: lim(olha || 0, -1, 1), cima: pb.cima || (pb.baixo ? -1 : 0), pisca, t: s.T, fala: s.fala ? s.boca : 0 }); x.restore();
-        if (depois) { if (pb.item2) { const I = s.itens[pb.item2[0]]; if (I) { x.save(); x.translate(pb.item2[1], pb.item2[2] + sub); I(x, s); x.restore(); } } if (s.pose !== 'escreve') pegar(); } if (ke === 2) braco(x, -25, omb, E, r, false); if (kd === 2) braco(x, 25, omb, D, r, false); if (s.pose === 'escreve') pegar();
+        if (depois) { if (pb.item2) { const I = s.itens[pb.item2[0]]; if (I) { x.save(); x.translate(pb.item2[1], pb.item2[2] + sub); I(x, s); x.restore(); } } if (s.pose !== 'escreve' && item !== 'bebe') pegar(); } if (ke === 2) braco(x, -25, omb, E, r, false); if (kd === 2) braco(x, 25, omb, D, r, false); if (s.pose === 'escreve' || (depois && item === 'bebe')) pegar();
         x.restore();
       }
     };

@@ -1,0 +1,119 @@
+# Jó 2 | 2 | ruinas
+[=jo@50.sentatriste; v:JÓ FICA DOENTE] Jó perde até a *saúde*. [<elifaz@18; >bildade@84; >zofar@70,-34; a:CHEGAM 3 AMIGOS] Aí três amigos vêm de longe visitar ele... [elifaz.sentatriste; bildade.sentatriste; zofar.sentatriste; limpa; !:SHHHH...; b:7 DIAS E 7 NOITES] e ficam *sete dias e sete noites* sentados no chão, sem dizer *uma palavra*!
+
+# Jó 19 | 3 | ruinas
+[=jo@36.sentatriste; =amigos_jo@78,-10.aponta; v:SÓ ACUSAÇÃO] Os amigos *acusam* Jó, e até os parentes se afastam. [-amigos_jo>; jo.chora; limpa; a:SOZINHO] Ele se sente *sozinho*. [jo@50.cima; limpa; g:MAS EU SEI!; fx luz jo; fala jo:O meu Redentor vive!] E é bem aí que Jó diz: eu *sei* que o meu Redentor *vive*!
+
+# Jó 38 | 3 | noite
+[=jo@50.susto; fx vento; fx raio; v:DEUS RESPONDE] Do meio da *tempestade*, Deus responde Jó. E com *perguntas*! [cena cosmos; *planeta@50,42x1.3; *interroga@82,35x.8; b:ONDE VOCÊ ESTAVA?] Onde você estava quando eu criei a *terra*? [cena noite; fx estrelas; =jo@22.cima; >leoa@52x.9; ~corvo@80,52x1.1; *interroga@42,38x.8; !:E AÍ, JÓ?] Você amarra as *estrelas*? Dá comida pra leoa e pro *corvo*?
+
+# Jó 42 | 3 | campo
+[=jo@28.ora; =amigos_jo@72.curva; v:JÓ ORA POR ELES] No fim, Jó *ora* pelos amigos que acusaram ele. [-jo; *jo_feliz@24.festa; -amigos_jo>; <ovelha&6@66,34x.52; >camelo&3@72,-56x.62; limpa; !:TUDO EM DOBRO!; fx brilhos] E Deus dá o *dobro* de tudo o que ele tinha! [_familia_jo@56x.95; g:+ 10 FILHOS; fx coracoes] Mais *dez* filhos, e vida longa pra ver os netos e os *bisnetos*!
+
+# Êx 1 | 2 | egito
+[=multidao@50.festa; v:ERAM SÓ 70] A família de *setenta* pessoas virou uma *multidão*! [-multidao>; ^farao@18.bravo; >pedra@62x1.5; >escravo@48.empurra; >capataz@84.bravo; limpa; a:ESCRAVOS!] Com medo deles, o novo Faraó faz todos de *escravos*. [cena casa_noite; =mulher@32.segura:bebe; =idosa@68.segura:bebe; b:ORDEM TERRÍVEL] E manda matar os meninos! [limpa; g:SIFRÁ E PUÁ; fx coracoes] Mas duas parteiras *desobedecem* e salvam os bebês.
+
+# Êx 2 | 3 | nilo
+[=mae@16.triste; =miria_menina@34; *cestinho_bebe@58,36x1.15; v:UM BEBÊ NO RIO] Imagina colocar o seu *bebê* num cestinho, no meio do *rio*! [-mae<; _arbusto@32,18x1.25; >princesa@80.susto; !:UM BEBÊ!; som boing] E quem encontra? Logo a *filha do Faraó*! [-cestinho_bebe; princesa.segura:bebe; -arbusto; miria_menina@52.fala; fala miria_menina:Quer que eu chame alguém?; limpa; g:MOISÉS] A irmã, esperta, oferece ajuda... e chama a própria *mãe* dele pra cuidar!
+
+# Êx 3 | 3 | deserto
+[=moises@20.cajado; =ovelha@40,18x.7; *sarca@74x1.15; v:FOGO NO ARBUSTO] Moisés vê um arbusto em *chamas* que não se *queima*! [moises@48.susto; fala moises:Eis-me aqui!; !:MOISÉS!] Chega perto, e ouve o próprio *nome*. [limpa; moises.adora; *sandalias@22,26; a:TIRE AS SANDÁLIAS] Tire as *sandálias*: este chão é santo! [moises.medo; limpa; g:VOLTA PRO EGITO!] E Deus manda ele *voltar* pro Egito, pra libertar o povo.
+
+# Êx 7 | 2 | palacio_egito
+[=farao@82.cruza; =moises@14; =arao@30.lanca; v:JOGA A VARA!] Na frente do Faraó, Arão joga a *vara* no chão... [*serpente@50,14; !:VIROU COBRA!; farao.susto] e ela vira uma *serpente*! [_serpente#2@67,20x.75; farao.aponta] Os magos do rei fazem *igual*... [-serpente#2; serpente@57x1.35; som boing; limpa; a:ENGOLIU TODAS!; farao.susto] mas a de Arão *engole* todas as outras!
+
+# Êx 8 | 2 | palacio_egito
+[=cama@24,-4; =farao@52.susto; <ra&5@24,34x.8; >ra#2&5@80,38x.8; v:RÃ PRA TODO LADO!] Imagina acordar com *rã* na cama, rã no forno, *rã* em cima de você! [ra.pula; ra#2.pula; farao.medo; fala farao:Eu deixo o povo ir!] O Faraó promete *soltar* o povo... [-ra<; -ra#2>; farao.cruza; limpa; a:MUDOU DE IDEIA] mas as rãs somem, e ele *muda de ideia*.
+
+# Êx 12 | 3 | noite
+[*porta_marcada@70,-4x1.25; <moises@28.mostra; v:A ÚLTIMA NOITE] A casa com a *marca* do cordeiro na porta seria *poupada*. [cena casa_noite; =homem@20.come:pao_chato; =menino@38.come:pao_chato; =mulher@62.come:pao_chato; =miria@80.cajado; =sandalias@50,26; b:COM PRESSA!] Todos comem de *pé*, sandália no pé e cajado na mão. [cena egito; <moises@80.cajado; <multidao@38x.88.festa; g:LIVRES!; !:430 ANOS!] E, depois de *quatrocentos e trinta* anos, o povo sai do *Egito*!
+
+# Êx 14 | 3 | praia
+[=povo@44.medo; =moises@78.cajado; v:NA FRENTE, O MAR] Na frente, o *mar*. [<egipcios@14,-40x.75.corre; a:ATRÁS, O EXÉRCITO; povo.susto] Atrás, o exército do *Faraó*! E agora? [cena praia; =mar_aberto@54,-10x1.02; =moises@16.cajadoalto; fx vento; som ondas .7; !:ABRIU!] Moisés estende a mão, e o mar se *abre*! [<multidao@58,18x.7; g:PASSARAM NO SECO] O povo passa a pé, com *parede de água* dos dois lados!
+
+# Êx 16 | 2 | acampamento
+[=povo@34.triste; =moises@80.pensa; v:CADÊ A COMIDA?] No deserto, acabou a *comida*. [limpa; fx mana; !:CAIU DO CÉU!; povo.susto; som magia .5] De manhã, o chão aparece coberto de *pão*! [povo.confuso; fala povo:O que é isso?; *cesto@62,24x.85] O povo pergunta: o que é isso? E o nome fica *maná*. [povo.festa; moises.festa; g:40 ANOS DE PÃO] Teve maná por *quarenta anos*!
+
+# Êx 17 | 2 | montes
+[=moises@50,-30.louvor; =soldados@16,34x.75; =filisteus@86,34x.75; v:MÃOS PRA CIMA!] Com as mãos de Moisés *levantadas*, Israel vence a batalha. [moises.cansado; soldados.medo; filisteus.festa; limpa; a:CANSOU...] Mas ele cansa, abaixa os braços, e o povo começa a *perder*! [<arao@34,-24.louvor; >hur@66,-24.louvor; moises.louvor; soldados.festa; -filisteus>; limpa; g:SEGURA FIRME!] Aí Arão e Hur *seguram* os braços dele até o pôr do sol.
+
+# Êx 20 | 3 | sinai
+[=povo@32,16.medo; fx raio; fx treme; fx fumaca; v:O MONTE TREMEU] Trovão, fumaça, e o monte inteiro *tremendo*! [-povo<; *tabuas@50x1.35; fx luz tabuas; limpa; g:10 MANDAMENTOS] Deus fala *dez mandamentos*: [limpa; lista:HONRE PAI E MÃE/NÃO MATE/NÃO ROUBE/NÃO MINTA; item+] honre pai e mãe, [item+] não mate, [item+] não *roube*, [item+] não *minta*...
+
+# Êx 32 | 2 | sinai
+[=povo@25x.86.confuso; =arao@84.pensa; v:MOISÉS DEMOROU] Moisés demora no monte, e o povo perde a *paciência*. [^bezerro_ouro@59,-4x1.05; povo.festa; arao.medo; limpa; a:UM BEZERRO DE OURO; fx brilhos bezerro_ouro] Juntam os *brincos* de ouro e fazem um *bezerro* pra adorar! [-arao>; >moises@84.lanca+bravo:tabuas; povo.susto; som baque; fx poeira; !:CRÁS!] Moisés desce, vê aquilo e *quebra* as tábuas da lei!
+
+# Êx 40 | 2 | acampamento
+[=tabernaculo@50,-14x1.3; =moises@16.mostra; v:A TENDA DE DEUS] A tenda fica *pronta*, do jeitinho que Deus mostrou. [*coluna_nuvem@50,-24x.95; <povo@22,30x.8.adora; -moises; a:DE DIA, NUVEM] Uma *nuvem* cobre tudo, e nem Moisés consegue entrar! [cena acampamento_noite; =tabernaculo@50,-14x1.3; =coluna_fogo@50,-24x.95; =povo@22,30x.8.cima; g:DE NOITE, FOGO] De noite, era *fogo*. E, quando a nuvem subia, o povo *seguia* viagem!
+
+# Lv 16 | 3 | acampamento
+[=sacerdote@22; =bode@54; =bode#2@80; v:DOIS BODES; b:UMA VEZ POR ANO] Uma vez por ano, o sacerdote separava *dois bodes*. [-bode#2; sacerdote@38.abencoa; limpa; a:OS PECADOS DO POVO] Punha as mãos na cabeça de um e *confessava* os pecados do povo todo. [cena deserto; =sacerdote@20.aponta; =bode@42; bode@120; g:PRA BEM LONGE!; som passos] E o bode ia pro *deserto*, levando tudo pra *longe*!
+
+# Lv 19 | 3 | trigal
+[=trabalhador@24.oferece:feixe; =feixe@44; =feixe#2@80; v:NÃO COLHA TUDO!] Tem uma lei curiosa: não colha a *beirada* do seu campo! [>viuva@62; >menina@76,16; >pobre@90,-10; limpa; a:É PRO POBRE] Ela era do *pobre* e do estrangeiro. [viuva.festa; menina.festa; pobre.festa; fx coracoes; limpa; g:AME O SEU PRÓXIMO; b:COMO A VOCÊ MESMO] E está bem ali, no mesmo capítulo: *ame o seu próximo* como a você mesmo!
+
+# Nm 6 | 3 | acampamento
+[=arao@22; =povo@68; v:UMA BÊNÇÃO PRONTA] Deus ensina Arão, *palavra por palavra*, a abençoar o povo: [arao.abencoa; povo.ora; limpa; a:O SENHOR TE ABENÇOE; b:E TE GUARDE] o Senhor te *abençoe* e te guarde! [*sol@50,40x.95; povo.cima; fx luz povo] O Senhor faça o rosto dele *brilhar* sobre você... [povo.festa; ~pomba@22,44x1.4; limpa; g:E TE DÊ A PAZ; fx coracoes] e te dê a *paz*!
+
+# Nm 13 | 3 | vinha
+[<espia1@20; <espia2@84; *cacho@52,-30x1.9; v:12 ESPIAS] Doze espias vão ver a terra, e voltam com um cacho de uva *gigante*! [cena montes; =espias@24.medo; =golias@76x.92; a:TEM GIGANTE LÁ!; fala espias:Somos gafanhotos!] Mas dez ficam com *medo*: perto deles, somos *gafanhotos*! [-golias>; <josue@56.festa; <calebe@78.festa; limpa; g:VAMOS SUBIR!] Só *Josué e Calebe* dizem: vamos, a terra é muito boa!
+
+# Nm 17 | 2 | tabernaculo
+[=vara#1@34,8x.9; =vara#2@42,14x.9; =vara#3@50,8x.9; =vara#4@58,14x.9; =vara#5@66,8x.9; =vara#6@74,14x.9; <moises@14; v:12 VARAS] Quem vai ser o *sacerdote*? Cada tribo traz uma *vara*, e elas passam a noite na tenda. [-vara#1; -vara#2; -vara#4; -vara#5; -vara#6; -vara#3; *vara_florida@50,8x1.15; moises.susto; fx petalas; limpa; !:BROTOU!] De manhã, uma delas tem *flor*, e até *amêndoa*! [>arao@80.festa; g:A VARA DE ARÃO] Era a de *Arão*.
+
+# Nm 20 | 2 | deserto
+[=povo@26.triste; =moises@54.cajado; =rocha@78x1.2; v:FALE COM A ROCHA] Sem água de novo! Deus manda Moisés *falar* com a rocha. [moises@62.bate+bravo; som baque; fx treme; limpa; a:MAS ELE BATEU] Mas ele, irritado, *bate* nela. Duas vezes! [-rocha; *rocha_agua@78x1.2; povo.festa; limpa; !:ÁGUA!] A água sai, [moises.triste; b:SÓ QUE...] só que, por causa disso, Moisés *não entra* na terra prometida.
+
+# Nm 21 | 3 | deserto
+[=povo@50.susto; <serpente@16,24; >serpente#2@88,28x.8; v:COBRAS!] O povo reclama, e aparecem *cobras* no caminho! [_moises@84,-20.ora; a:MOISÉS ORA] Moisés ora, e Deus manda fazer uma cobra de *bronze*... [-povo; -serpente<; -serpente#2>; *serpente_bronze@52,-10x1.15; <povo#2@22,14x.9.cima; fx luz serpente_bronze; limpa; g:OLHOU, VIVEU!] e levantar bem alto. Quem *olhava* pra ela, continuava *vivo*!
+
+# Nm 22 | 3 | vinha
+[<jumento@42; <balaao/jumento; v:A JUMENTA EMPACOU] Balaão vai pela estrada, e a jumenta *empaca*. Três vezes! [_anjo@84.espada; limpa; a:ELA VIU, ELE NÃO] É que ela viu um *anjo*, e ele não! [balaao@16.bravo; jumento@48; fala jumento:O que eu te fiz?; !:ELA FALOU!] Balaão bate nela, e a jumenta *fala*: o que foi que eu te fiz? [balaao.adora; anjo.mostra] Aí ele *enxerga* o anjo.
+
+# Nm 35 | 1 | montes
+[=muralha@74,-30; =porta@74,-4x1.1; v:SEIS CIDADES] Imagina uma cidade feita pra *proteger* gente! [<homem@38.corre; <guarda@12.bravo; a:FOI SEM QUERER!] Quem causava uma morte *sem querer* corria pra lá... [homem@74.festa; porta.abre; guarda.cruza; limpa; g:CIDADE DE REFÚGIO] e ninguém podia tocar nele até o *julgamento*.
+
+# Dt 6 | 3 | casa
+[=homem@20.mostra; =menino@40; =menina@60; =mulher@80; v:OUVE, ISRAEL!; *coracao@50,43x1.3] *Ame* o Senhor com todo o coração, toda a alma e toda a *força*. [fx coracoes; -coracao; limpa; b:ENSINE SEUS FILHOS] E quando ensinar isso aos *filhos*? [limpa; lista:EM CASA/NO CAMINHO/AO DEITAR/AO LEVANTAR; item+] Em casa, [item+] no caminho, [item+] ao deitar [item+; menino.festa; menina.festa] e ao *levantar*!
+
+# Dt 30 | 3 | estrada
+[=moises@18.fala; =placa@46x1.35; >povo@78.pensa; v:DOIS CAMINHOS] Antes de o povo entrar na terra, Moisés põe *duas opções* na frente deles: [a:VIDA OU MORTE; b:BÊNÇÃO OU MALDIÇÃO; povo.confuso] a vida e a morte, a bênção e a maldição. [moises.louvor; povo.festa; limpa; *sol@50,37; g:ESCOLHA A VIDA!; fx brilhos] E já diz qual *escolher*: a *vida*!
+
+# Dt 34 | 2 | montes
+[<moises@44,-20.cajado; v:120 ANOS] Com *cento e vinte* anos, Moisés sobe o monte Nebo. [*sol@80,36x.95; moises.cima; fx luz; limpa; a:A TERRA PROMETIDA] De lá, Deus mostra a terra *inteirinha*. [cena acampamento_noite; =povo@32.chora; =josue@76.triste; b:30 DIAS DE CHORO] Ele vê, mas não *entra*. E o povo chora por ele *trinta dias*.
+
+# Js 2 | 2 | casa_noite
+[=raabe@46.medo; =espias@20,-10x.95.medo; v:ESCONDE! ESCONDE!] Em Jericó, Raabe *esconde* dois espias no terraço da casa. [>soldado@84.bravo; raabe.aponta; fala raabe:Foram por ali!; limpa; !:TOC, TOC!] Os guardas batem na porta, e ela *despista*! [cena jerico; =muralha@50,-66x1.65; *janela_corda@36,-14x.8; =raabe@15.festa; =familia@80,14x.86; g:CORDÃO VERMELHO] O sinal era um *cordão vermelho* na janela. E a família dela toda foi *salva*!
+
+# Js 3 | 2 | jordao
+[=sacerdote@16; =arca_alianca@34,4; =sacerdote#2@52; fx ondas; v:RIO CHEIO!] O rio está *cheio*, e o povo inteiro precisa atravessar. [sacerdote@36; arca_alianca@54; sacerdote#2@72; limpa; a:PÉ NA ÁGUA...] Os sacerdotes põem o *pé* na água com a arca... [cena deserto; =sacerdote@72; =arca_alianca@84,-6; <multidao@34x.82.festa; =pedra&5@50,40x.6; g:O RIO PAROU!; som ondas .5] e o rio *para*! Todos passam no *seco*, e doze pedras ficam de lembrança.
+
+# Js 6 | 3 | jerico
+[=muralha@50,-78x1.65; <sacerdotes@30,16x.92.sopra; <arca_alianca@58,14; <josue@80,14; som trombeta .5; v:UMA VOLTA POR DIA] Que plano de guerra é esse? Dar *voltas* na cidade, tocando *trombeta*! [sacerdotes@44; arca_alianca@72; josue@94; limpa; a:NO 7º DIA, 7 VOLTAS] No último dia, *sete* voltas. [cena deserto; =muralha_caindo@50,-70x1.45; =povo@50,18.festa; fx treme; fx poeira muralha_caindo; som trovao .7; !:CAIU TUDO!] Aí o povo *grita*, e a muralha de Jericó vem *abaixo*!
+
+# Js 9 | 1 | acampamento
+[<viajante@20.oferece:pao_mofado; <pobre@38; =josue@76; v:PÃO MOFADO] Chegam uns viajantes com pão *mofado* e roupa rasgada: viemos de *muito longe*! [josue.oferece; limpa; a:JOSUÉ ACREDITOU] Josué acredita e faz um *acordo* de paz... [viajante.rindo; pobre.festa; josue.susto; !:VIZINHOS!; som boing] e, três dias depois, descobre: eram *vizinhos*! [josue.triste; b:NÃO PERGUNTARAM A DEUS] Ninguém tinha *perguntado* a Deus.
+
+# Js 10 | 3 | batalha
+[=josue@24.apontae; =filisteus@82,-10x.85.medo; =soldados@50,-20x.8; v:NO MEIO DA BATALHA] No meio da batalha, Josué faz um pedido *diferente*: [*sol@76,36x.95; *lua@22,38x.9; fala josue:Sol, fique parado!; limpa] *sol*, fique parado! E você, *lua*, também! [!:PAROU!; josue.festa; soldados.festa; filisteus@120.corre; g:DIA MAIS COMPRIDO] E o sol fica no meio do céu quase um *dia inteiro*, até a vitória.
+
+# Jz 4 | 3 | dia
+[=palmeira@16,-10; =debora@34; >baraque@72; v:DÉBORA, A JUÍZA] Quem *julgava* o povo, debaixo de uma palmeira? Uma mulher: *Débora*! [baraque.medo; fala baraque:Só vou se você for!; limpa; a:900 CARROS DE FERRO] Contra *novecentos* carros de ferro, Baraque diz: só vou se você for *comigo*. [debora@50.aponta; baraque.festa; fala debora:Eu vou!; fx confete; limpa; g:VITÓRIA!] Ela *vai*, e Israel vence!
+
+# Jz 7 | 3 | acampamento_noite
+[=gideao@18.susto; =trezentos@62; v:ERAM 32 MIL] Gideão junta *trinta e dois mil* soldados. E Deus diz: é gente *demais*! [limpa; a:FICARAM 300; gideao.confuso] Sobram *trezentos*, [trezentos.segura:tocha; gideao.sopra; b:TROMBETA, JARRO E TOCHA] com trombeta, jarro e *tocha*. [*cacos@40,30x1.3; *cacos#2@70,34x1.3; som baque; >filisteus@94,-30x.8.susto; limpa; !:CRÁS!; som trombeta .5] No meio da noite, *quebram* os jarros, e o inimigo sai *correndo*!
+
+# Jz 14 | 2 | vinha
+[=sansao@28; >leao@74.bravo; v:UM LEÃO!] Um *leão* pula na frente de Sansão, e ele vence só com as *mãos*. [cena vinha; <sansao@28.susto; *mel@66x1.25; ~abelha@52,52; ~abelha#2@80,47x.9; ~abelha#3@70,57x.8; a:DENTRO DO LEÃO!] Dias depois, tem *mel* de abelha dentro do leão! [sansao.come:mel; limpa; b:VIROU CHARADA; *interroga@28,42x.8] E ele faz uma *charada*: do que come, saiu comida; do *forte*, saiu doçura.
+
+# Jz 16 | 3 | casa
+[=sansao@32.dorme; =dalila@60; =moedas@84x1.2; v:QUAL O SEGREDO?] Dalila *insiste*, até Sansão contar o segredo da *força*: o cabelo nunca cortado. [dalila@46.mostra; >filisteu@84.festa; limpa; a:CORTARAM!; som boing] Cortam, e a força vai *embora*. [cena palacio; =coluna@34,-4; =coluna#2@66,-4; =sansao@50.ora; b:SÓ MAIS UMA VEZ] Preso, ele *ora*: Senhor, só mais *uma vez*! [sansao.empurra; -coluna<; -coluna#2>; ^pedra@16x1.7; ^pedra#2@84x1.9; fx treme; fx poeira; som trovao .7; !:CRÁS!] E *derruba* o templo dos filisteus.
+
+# Rt 2 | 2 | trigal
+[=rute@28.pega; =trabalhador@62,-20.carrega:feixe; v:O QUE SOBRAR SERVE] Rute cata as espigas que *sobram*, pra ela e a sogra terem o que *comer*. [>boaz@80.aponta; fala boaz:Deixem cair de propósito!; limpa; a:ESSE É O BOAZ] O dono do campo, Boaz, manda *deixar cair* espigas pra ela! [rute@48.oferece:feixe; -trabalhador; <noemi@18.festa; fx coracoes; limpa; g:BISAVÓ DE DAVI] Os dois se casam, e Rute vira a *bisavó* do rei Davi.
+
+# 1Sm 1 | 3 | tabernaculo
+[=ana@40.ora; v:SEM NENHUM SOM] Ana chora e ora *baixinho*, só mexendo os lábios. [>eli@78.aponta; fala eli:Você bebeu?; ana.susto; !:O QUÊ?] E o sacerdote acha que ela está *bêbada*! [ana.triste; limpa; a:ABRI O MEU CORAÇÃO] Não, senhor: eu abri o meu *coração* pra Deus. [cena casa; =ana@50.segura:bebe; fx coracoes; g:NASCEU SAMUEL!] Tempos depois, nasce *Samuel*.
+
+# 1Sm 3 | 3 | tabernaculo
+[=samuel_menino@26.dorme; =eli@80.dorme; v:SAMUEL! SAMUEL!] De noite, o menino Samuel ouve alguém *chamar*. [samuel_menino@58.corre; fala samuel_menino:O senhor me chamou?; eli.senta] Ele corre até *Eli*: me chamou? Não, volta a dormir! [!:3 VEZES!; samuel_menino@26.confuso; limpa; a:É DEUS CHAMANDO] Isso *três vezes*! Até que Eli entende. [samuel_menino.ora; fx luz samuel_menino; limpa; g:FALA, SENHOR!] E Samuel responde: *fala*, porque o teu servo ouve!

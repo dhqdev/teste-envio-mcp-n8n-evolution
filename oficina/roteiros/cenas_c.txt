@@ -1,0 +1,104 @@
+# 1Sm 10 | 2 | campo
+[<homem2@34.confuso; v:CADÊ AS JUMENTAS?] Saul sai pra procurar as *jumentas* perdidas do pai... [>samuel@66.mostra:chifre; limpa; a:ÓLEO NA CABEÇA; fx luz homem2] e Samuel derrama *óleo* na cabeça dele: você vai ser o *rei*! [cena acampamento; =povo@30x.95.confuso; =saco@70,20x1.3; =saco#2@88,16x1.5; fala povo:Cadê o rei?; !:SUMIU!] Na hora de apresentar pro povo, cadê o *rei*? [_saul@79,4.medo; g:ATRÁS DA BAGAGEM] *Escondido* no meio da bagagem!
+
+# 1Sm 16 | 3 | aldeia
+[=samuel@16.pensa; >homem2@44; >homem@62; >moco@80; v:QUEM VAI SER O REI?] Samuel vai escolher um *rei* entre os filhos de Jessé. [homem2.acena; homem.acena; moco.acena; limpa; !:NÃO É ESSE!; a:7 FILHOS, 7 NÃOS] Passa um, passa outro... *sete*, e nenhum! [-homem2>; -homem>; -moco>; <davi@52.festa; <ovelha@74,8x.75; limpa; g:O CAÇULA!] Falta o *menor*, que estava com as ovelhas: *Davi*! [samuel@34.mostra:chifre; fx luz davi; b:DEUS VÊ O CORAÇÃO] A gente vê a aparência. Deus vê o *coração*.
+
+# 1Sm 17 | 3 | batalha
+[=golias@76; =soldados@20,-10x.82.medo; v:QUASE 3 METROS!] Um gigante de quase *três metros*, e ninguém tem coragem de enfrentar. [<davi@42; fala golias:Você é só um menino!; limpa; a:5 PEDRINHAS] Aí vem o *Davi*, só com uma funda e cinco *pedrinhas*. [davi.gira; som vupt; !:ZUM!] Ele gira, gira... [golias.caido; fx treme; fx poeira golias; som baque .9; davi.festa; soldados.festa; limpa; g:CAIU O GIGANTE!] e *uma* pedra só derruba o gigante!
+
+# 1Sm 24 | 2 | caverna
+[=davi@18.medo; >saul@76; v:SHHH... É O SAUL!] Davi está escondido na caverna, e quem entra sozinho? O *rei Saul*, que quer matar ele! [davi@56.pega; som tic .8; limpa; a:SÓ UM PEDACINHO] Davi chega perto... e corta só um *pedaço* da capa. [cena montes; =davi@24.mostra:tunica; =saul@76.chora; fala davi:Eu podia, e não fiz!; g:DAVI NÃO SE VINGOU] Depois grita de longe: eu podia te matar, e *não matei*!
+
+# 2Sm 6 | 3 | jerusalem
+[<levitas@22x.88.toca; =arca_alianca@50,-6; =davi_rei@78.danca; fx notas; v:A ARCA CHEGOU!] A arca chega em Jerusalém, e o rei Davi *dança* com toda a força! [-levitas<; _moca@18.cruza+bravo; limpa; a:MICAL NÃO GOSTOU] A esposa olha da janela e *despreza* aquilo. [davi_rei.danca+rindo; fala davi_rei:Eu dancei pra Deus!; limpa; g:NA FRENTE DO SENHOR; fx confete] E Davi responde: foi na presença do *Senhor* que eu dancei!
+
+# 2Sm 9 | 2 | palacio
+[=davi_rei@24.fala; <mefibosete@68.medo; v:O NETO DE SAUL] Mefibosete, neto de Saul, não podia *andar*... e o rei manda *chamar* ele! [mefibosete.medo; fala davi_rei:Não tenha medo!; limpa; a:FILHO DO MEU AMIGO] Que *medo*! Mas o pai dele era o Jônatas, grande *amigo* de Davi. [cena palacio; =mesa_farta@50,14x1.25; =mefibosete@22.festa; =davi_rei@80.festa; fx coracoes; g:NA MESA DO REI] E ele passa a comer na mesa do rei *todo dia*!
+
+# 2Sm 12 | 2 | palacio
+[=trono@76,-8; =davi_rei/trono.trono; <nata@22.fala; v:UMA HISTÓRIA...] O profeta Natã conta uma *história* pro rei: [*cordeiro@46,16x1.1; limpa; a:SÓ UMA OVELHINHA] um rico, cheio de ovelhas, *rouba* a única ovelhinha de um pobre. [davi_rei.bravo; fala davi_rei:Quem fez isso?; !:QUEM FOI?] Davi fica *furioso*! E Natã responde: [nata.aponta; davi_rei.susto; som baque .9; limpa; v:É VOCÊ!] *é você*. [davi_rei.chora; b:PEQUEI CONTRA O SENHOR] E Davi reconhece: *pequei*.
+
+# 2Sm 18 | 2 | floresta
+[=carvalho@56,-110x1.75; <jumento@54; <absalao/jumento; v:ABSALÃO CONTRA O PAI] Absalão se revolta contra Davi, o próprio *pai*. Na batalha, passa debaixo de uma árvore... [absalao@56,-96.susto; jumento@118.corre; som boing; !:PRESO NO GALHO!] e fica *preso* pela cabeça! [cena jerusalem; =davi_rei@50.chora; a:MEU FILHO, MEU FILHO...] Ele morre ali. E Davi só *chora*: quem dera eu tivesse morrido no seu *lugar*!
+
+# 2Sm 22 | 2 | montes
+[=davi_rei@24.toca; fx notas; v:A MÚSICA DE DAVI] Depois de tanta guerra, Davi *canta*: [*rocha@74,-10x1.25; a:MINHA ROCHA] o Senhor é a minha *rocha*, [*escudo@50,2x1.1; b:MEU ESCUDO] o meu *escudo*, [*tocha@92,10; limpa; y:MINHA LUZ] a luz no meio da minha *escuridão*! [-tocha; -rocha; -escudo; =muralha@74,-20x.95; davi_rei@40.pula; limpa; g:EU PULO MURALHAS!] Com o meu Deus, eu até pulo *muralhas*!
+
+# 1Rs 3 | 3 | palacio
+[=salomao@50.dorme; fx estrelas; v:PEÇA O QUE QUISER] Num sonho, Deus diz pra Salomão: *peça* o que quiser! [salomao.ora; limpa; g:SABEDORIA] Riqueza? Não: *sabedoria*! [cena palacio; =salomao@50,-24.pensa; =mae1@18.triste; =mae2@82.bravo; =bebe@50,24x1.3; a:DUAS MÃES, UM BEBÊ] E já precisa usar: *duas mães* brigando por um bebê! [mae1.segura:bebe; -bebe; mae2.susto; salomao.aponta; fx coracoes mae1; limpa; g:ESSA É A MÃE!] A verdadeira é a que *abre mão* dele, pra ele viver.
+
+# 1Rs 10 | 2 | palacio
+[=salomao@80; <rainha_saba@46; <camelo&2@18,-20x.72; v:VEIO DE MUITO LONGE] A rainha de *Sabá* vem de longe, com camelos cheios de ouro e *perfume*. [*interroga@46,40x.8; *interroga#2@30,37x.6; limpa; a:SÓ PERGUNTA DIFÍCIL] Ela traz só perguntas *difíceis*... [salomao.fala; -interroga; -interroga#2; rainha_saba.susto; !:ACERTOU TODAS!] e Salomão responde *todas*! [rainha_saba.festa; fx brilhos; limpa; g:NEM A METADE!] E ela diz: não me contaram nem a *metade*!
+
+# 1Rs 17 | 3 | rio
+[=elias@28.senta; ~corvo_pao@58,48x1.3; ~corvo_pao#2@82,42x1.1; v:ENTREGA DE CORVO] Na seca, quem leva pão e carne pro profeta Elias? *Corvos*! De manhã e de tarde! [cena casa; =viuva@24.triste; =menino@44; =panela@62,16; >elias@84; a:SÓ UM PUNHADO] Depois, uma viúva divide com ele o último *punhado* de farinha... [viuva.festa; menino.festa; *pao@52,24x1.2; *pao#2@72,24x1.2; fx brilhos panela; limpa; g:NÃO ACABOU MAIS!] e a farinha não *acaba* mais!
+
+# 1Rs 18 | 3 | montes
+[=elias@16.cruza; =profetas_baal@78,-10x.95; =altar_pedra@44,-4x1.15; v:450 CONTRA 1] De um lado, *quatrocentos e cinquenta* profetas de Baal. Do outro, só *Elias*! [profetas_baal.danca; limpa; !:NADA...] Eles gritam e dançam o dia inteiro... e *nada* acontece. [profetas_baal.cansado; elias.oferece:jarro_agua; a:MOLHOU A LENHA] Elias ainda *molha* a lenha três vezes, [elias.cima; profetas_baal.susto; fx fogo altar_pedra; fx raio; limpa; g:FOGO DO CÉU!] ora, e desce *fogo* do céu!
+
+# 1Rs 19 | 3 | caverna
+[=elias@50.medo; v:CANSADO E COM MEDO] Elias foge e se esconde numa *caverna*. [fx vento; limpa; a:VENTO] Vem um vento que racha *pedra*, [fx treme; b:TERREMOTO] um *terremoto*, [fx fogo; y:FOGO] um *fogo*... [elias.confuso; limpa; !:NÃO ESTAVA ALI] e Deus não estava em *nenhum* deles. [fx -fogo; fx -vento; elias.cima; fx luz; limpa; g:UMA VOZ SUAVE] Aí vem uma voz bem *baixinha*. E era Deus!
+
+# 2Rs 2 | 3 | deserto
+[<elias@36; <eliseu@60; v:ANDANDO JUNTOS] Elias e Eliseu vão andando e *conversando*... [-elias; >carro_fogo@40; =elias#2/carro_fogo; >cavalo_fogo@64,-4; eliseu@88.susto; som baque; !:CARRO DE FOGO!] e aparece um *carro de fogo*, com cavalos de fogo! [carro_fogo@44,-330x.7; cavalo_fogo@66,-350x.7; fx vento; limpa; a:ELIAS SOBE] Elias sobe pro céu no meio do *redemoinho*. [^manto@56,6; eliseu.pega; limpa; g:O MANTO FICOU] Só cai o *manto* dele, e Eliseu continua a missão.
+
+# 2Rs 4 | 3 | casa
+[=viuva@28.triste; =menino@12,10; >eliseu@84; =jarro@48,14x.8; v:SÓ UM POUCO DE AZEITE] A viúva tem uma dívida enorme e só um pouquinho de *azeite*. [eliseu.fala; <jarro#2@58,22x.9; <jarro#3@68,14; <jarro#4@40,30x.9; limpa; a:PEÇA VASILHAS!] Eliseu diz: pede *vasilhas* pros vizinhos. Muitas! [viuva@34.oferece:jarro_agua; fx brilhos jarro#2; som riacho .4; limpa; !:NÃO PARA!] Ela derrama, derrama... e o azeite não *acaba*! [viuva.festa; menino.festa; g:DÍVIDA PAGA] Só para quando enche a *última*!
+
+# 2Rs 5 | 3 | casa
+[=naama@66.triste; <serva@30.fala; fala serva:Eu conheço um profeta!; v:UM GENERAL DOENTE] Naamã, um general famoso, está doente. E quem ajuda? Uma *menina escrava*! [cena jordao; =naama@50,-6.bravo; fala naama:Só isso?; a:7 MERGULHOS] O recado do profeta: mergulha *sete vezes* no Jordão. Ele fica *bravo*... [naama.lava; fx ondas; limpa; !:1, 2, 3...] mas vai. Um, dois, três... [naama.festa; fx brilhos; limpa; g:PELE DE CRIANÇA!] Na *sétima*, a pele fica novinha!
+
+# 2Rs 6 | 2 | aldeia
+[=eliseu@24; =moco@46.susto; >assirios@84,-6x.9; v:CERCADOS!] O ajudante de Eliseu acorda, olha pra fora, e a cidade está *cercada*! [eliseu.ora; fala eliseu:Abre os olhos dele!; limpa; a:TEM MAIS COM A GENTE] Eliseu ora: Senhor, *abre os olhos* dele! [cena montes; =moco@18.susto; =eliseu@36.festa; *carro_fogo@66,-120x.75; *cavalo_fogo@86,-130x.7; *cavalo_fogo#2@54,-230x.55; *carro_fogo#2@76,-240x.5; fx brilhos; g:CARROS DE FOGO!; !:UAU!] E ele vê o monte *cheio* de cavalos e carros de fogo!
+
+# 1Cr 4 | 2 | papel
+[=rolo@50,-150x2.6; v:NOME, NOME, NOME...] No meio de uma lista *enorme* de nomes, um homem chama a atenção: *Jabez*. [cena campo; =jabez@50.ora; limpa; lista:ME ABENÇOA/AUMENTA A MINHA TERRA/FICA COMIGO/ME GUARDA DO MAL; item+; som tic] Ele pede: me *abençoa*, [item+] aumenta a minha terra, [item+] fica *comigo* [item+] e me guarda do mal! [jabez.festa; fx luz; limpa; g:E DEUS ATENDEU!] E Deus deu o que ele *pediu*.
+
+# 1Cr 11 | 2 | caverna
+[=davi@50.senta+cansado; =homem@20; =homem2@80; fala davi:Que sede!; v:ÁGUA DE BELÉM] Davi suspira: quem me dera beber água do *poço de Belém*! [cena batalha; =filisteus@84,-20x.8.dorme; =poco@60,-10x.85; <homem@20.corre:jarro; <homem2@36.corre:jarro; a:3 VALENTES] E três valentes *atravessam* o acampamento inimigo só pra buscar! [cena caverna; =davi@50.oferece:jarro_agua; =homem@20.susto; =homem2@84.susto; !:NÃO BEBEU!] E Davi? Derrama a água como *oferta* pra Deus. Eles tinham arriscado a *vida*!
+
+# 1Cr 16 | 3 | jerusalem
+[=arca_alianca@50,-20; =cantores@20x.88.toca; =davi_rei@80.louvor; fx notas; v:DIA DE FESTA] A arca chega, e Davi organiza um *coral* pra cantar todo dia! [<musico@44,14x.95.sopra; >musica@63,14x.95.toca:pandeiro; limpa; a:HARPA! TROMBETA!] Tem harpa, *trombeta*, címbalo... [cena jerusalem; =povo@50x1.05.festa; *cesto@16,20; *cesto#2@86,20; g:PÃO PRA TODO MUNDO; fx confete] E cada pessoa volta pra casa com pão, carne e *bolo de passas*!
+
+# 1Cr 21 | 1 | trigal
+[=davi_rei@26; =arauna@78.oferece; =boi@52,-10x.9; v:PODE LEVAR DE GRAÇA] Davi precisa de um lugar pro altar, e Ornã oferece tudo de *graça*: terra, bois, lenha! [davi_rei.cruza; fala davi_rei:Não! Eu vou pagar.; limpa; a:600 MOEDAS DE OURO] Davi responde: não vou dar pra Deus o que não me *custou nada*. [-boi>; *altar@52,-6x1.1; fx fogo altar; davi_rei.ora; g:O LUGAR DO TEMPLO] E é *ali* que, depois, fica o templo.
+
+# 1Cr 29 | 2 | jerusalem
+[=davi_rei@20.oferece:saco; =bau@48,6x1.15; =povo@80,-10x.92; v:PRA CASA DE DEUS] Davi dá o próprio *ouro* pra construção do templo... [^moedas@48,-76; povo.festa; som sino .5; limpa; a:TODO MUNDO AJUDOU] e o povo inteiro entra junto, com *alegria*! [davi_rei.cima; fala davi_rei:Tudo vem de ti!; fx luz; limpa; g:TUDO VEM DE TI] E ele ora: tudo vem de *ti*, e das tuas *mãos* é que nós te damos.
+
+# 2Cr 5 | 3 | templo
+[=sacerdotes@17x.84.sopra; =cantores@84x.84.louvor; =arca_alianca@50,-14x.95; som trombeta .6; v:120 TROMBETAS] *Cento e vinte* trombetas, e os cantores todos numa *voz* só: [fala cantores:Ele é bom!; fx notas; limpa; a:ELE É BOM!] Deus é *bom*, e o amor dele dura pra sempre! [*nuvem_ouro@50,43x2.4; *nuvem_ouro#2@22,47x1.7; *nuvem_ouro#3@80,46x1.8; sacerdotes.adora; cantores.adora; fx luz; limpa; !:ENCHEU TUDO!] Aí uma *nuvem* enche o templo, e ninguém consegue ficar de *pé*.
+
+# 2Cr 10 | 1 | palacio
+[=trono@50,-24; =roboao/trono.trono; <povo@16,14x.8.triste; v:DEIXA MAIS LEVE!] O povo pede pro novo rei: deixa o nosso *peso* mais leve! [-povo<; <anciaos@20x.9.mostra; limpa; a:OS MAIS VELHOS: SIM] Os mais velhos dizem: *atende*. [>corredores@80x.9.cruza; b:OS AMIGOS: NÃO] Os amigos dizem: aperta *mais*! [roboao.bravo; anciaos.triste; corredores.festa; som trovao .5; limpa; !:RACHOU!] Ele ouve os *amigos*... e o reino se divide em *dois*.
+
+# 2Cr 14 | 2 | batalha
+[=asa@20.medo; =soldados@44,-10x.75.medo; >egipcios@76,-30x.8.bravo; >egipcios#2@92,10x.8.bravo; v:1 MILHÃO CONTRA ELE] Um exército de *um milhão* de homens marcha contra o rei Asa! [asa.ora; fala asa:Nós confiamos em ti!; limpa; a:FORTE OU FRACO...] Ele ora: Senhor, pra te ajudar, tanto faz ser *forte* ou fraco! [egipcios@130.corre; egipcios#2@140.corre; asa.festa; soldados.festa; som trombeta .5; limpa; g:FUGIRAM TODOS!] E aquele exército enorme sai *correndo*.
+
+# 2Cr 20 | 3 | campo
+[=josafa@16.aponta; =soldados@84,-20x.8; =cantores@48x.95; v:3 EXÉRCITOS CONTRA] Três exércitos vêm atacar Judá. E quem o rei põe na *frente* da tropa? Os *cantores*! [cantores.louvor; fx notas; limpa; a:CANTANDO?] Sem espada, só *cantando*! [cena batalha; =filisteus@30.briga; =assirios@72.briga!; fx poeira; !:ENTRE ELES!] E, quando começam, os inimigos brigam *entre si*. [cena campo; =josafa@20.festa; =cantores@62.festa; fx confete; g:NEM PRECISOU LUTAR] O povo nem precisou *lutar*!
+
+# 2Cr 34 | 2 | templo
+[=josias@50; v:REI COM 8 ANOS] Um rei de *oito anos*! Josias cresce, manda consertar o templo, [>sacerdote@80.mostra:rolo; !:ACHEI!; josias.susto] e acham o *livro da lei*, esquecido! [josias.triste; sacerdote.le; limpa; a:RASGOU A ROUPA] Ele ouve e *rasga* a roupa: ninguém estava *obedecendo*! [cena jerusalem; =josias@20.le; =povo@66; g:LEU PRO POVO TODO] Aí reúne o povo e lê *tudo*, do começo ao fim.
+
+# Ed 3 | 2 | obras
+[=construtores@24.martela; =pedra&4@56,14x1.1; v:DE VOLTA PRA CASA] O povo volta do exílio e põe o *alicerce* do novo templo. [-construtores; -pedra; <criancas@24.festa; <sacerdotes@50,-26x.9.sopra; fx confete; limpa; a:GRITO DE ALEGRIA] Uns gritam de *alegria*... [>anciaos@80.chora; b:CHORO ALTO] e os velhinhos, que viram o *primeiro*, choram alto! [!:QUE BARULHO!] De longe, ninguém sabia o que era *festa* e o que era *choro*.
+
+# Ne 4 | 3 | obras
+[=neemias@20.martela; =construtores@52.martela; v:RECONSTRUINDO O MURO] Todo mundo reconstruindo o *muro* de Jerusalém, e os inimigos zombando: [>raposa@86; fala raposa:Até eu derrubo!; limpa; a:ATÉ RAPOSA DERRUBA?] isso aí, até uma *raposa* derruba! [-raposa>; neemias.espada; construtores.espada; limpa; b:FERRAMENTA NUMA MÃO; !:ESPADA NA OUTRA] Eles seguem, com ferramenta numa mão e *espada* na outra. [cena jerusalem; =neemias@24.festa; =construtores@64.festa; fx confete; g:52 DIAS!] Em *cinquenta e dois* dias, pronto!
+
+# Ne 8 | 3 | jerusalem
+[=esdras@18.le; =multidao@66x.88; v:DE MANHÃ AO MEIO-DIA] Esdras lê a lei em voz alta, e o povo ouve de *pé*, por *horas*! [multidao.chora; limpa; a:TODO MUNDO CHORA] E começa a *chorar*. [esdras.fala; fala esdras:Não chorem!; multidao.confuso] Não chorem! Vão comer, *repartir* e fazer festa! [multidao.festa; esdras.festa; fx confete; limpa; g:A ALEGRIA DO SENHOR; b:É A FORÇA DE VOCÊS] A *alegria* do Senhor é a força de vocês!
+
+# Et 2 | 2 | palacio
+[=mardoqueu@24; =moca@50; v:UMA MENINA ÓRFÃ] Ester era *órfã*. Quem criou ela foi o primo, *Mardoqueu*. [-moca; *ester@50.festa; >assuero@80.acena; fx brilhos; limpa; a:RAINHA DA PÉRSIA!] E adivinha? Ela vira *rainha* da Pérsia! [ester.confuso; mardoqueu.cochicha; fala mardoqueu:Não conte a ninguém!; limpa; b:UM SEGREDO] Só tem um *segredo*: o rei não sabe que ela é *judia*.
+
+# Et 4 | 3 | palacio
+[=hama@76.bravo; =mardoqueu@24.cruza; v:MARDOQUEU NÃO SE CURVA] Hamã quer acabar com *todos* os judeus! [-hama>; >ester@66.medo; fala ester:Sem ser chamada, eu posso morrer!; limpa; a:PROIBIDO ENTRAR] E a Ester? Entrar na sala do rei sem ser chamada podia dar *morte*. [mardoqueu.fala; ester.pensa; fx luz ester; limpa; g:PRA UM TEMPO COMO ESTE] Mardoqueu diz: quem sabe não foi pra um *tempo como este* que você virou rainha?
+
+# Et 5 | 2 | palacio
+[=trono@76,-8; =assuero/trono.trono; <ester@24.medo; v:SEM SER CHAMADA] Depois de três dias de *jejum*, Ester entra na sala do rei... sem ser *chamada*. [assuero.oferece:cetro; ester.susto; fx brilhos; limpa; a:O CETRO DE OURO!] E o rei *estende* o cetro pra ela! [ester@44.festa; fala assuero:Peça o que quiser!; b:ATÉ METADE DO REINO] Pode pedir até a *metade* do reino! [ester.fala; fala ester:Venha jantar comigo!; limpa; !:UM JANTAR?] E o que ela pede? Um *jantar*!
+
+# Et 6 | 1 | palacio
+[=hama@26.festa; =assuero@76; v:QUEM MERECE HONRA?] O rei quer homenagear alguém, e Hamã pensa: só pode ser *eu*! Sugere roupa real, *cavalo*, desfile... [assuero.fala; fala assuero:Faça isso com o Mardoqueu!; hama.susto; som boing; !:O QUÊ?!] Só que a homenagem é pro *Mardoqueu*! [cena aldeia; <cavalo_branco@60; <mardoqueu#2/cavalo_branco.acena; <hama@84.triste; g:HAMÃ PUXOU O CAVALO; fx confete] E é o próprio Hamã quem *puxa* o cavalo dele pela cidade!
