@@ -1,0 +1,71 @@
+# Gn 1 | 3 | trevas
+Imagina tudo *escuro*, sem nada, só água. [*luz@50,44; !:HAJA LUZ!; fx brilhos; som magia .6] Aí Deus diz: *haja luz*! E a luz aparece! [cena jardim; *sol@82,31; ~nuvem@24,33x.7; _arvore_fruto@13] Vêm o mar, as plantas, [<elefante@28x.9; >girafa@76x.95; ~passaro@44,45; <leao@50,14x.8] os *animais*... [-leao<; -elefante<; _adao@40.acena; _eva@58.acena; v:NO SEXTO DIA; fx coracoes] e, no *sexto* dia, o homem e a mulher!
+
+# Gn 3 | 3 | jardim
+[=adao@24; =eva@42; _arvore_fruto@78x1.15; v:SÓ UMA NÃO PODIA] Eles podiam comer de *tudo*, menos de *uma* árvore. [_serpente@66x.95; som vupt; fala serpente:Pode comer!] Aí a serpente chega de conversa... [eva.come:fruto; adao.come:fruto; zoom eva 1.25] e eles comem! [zoom; limpa; adao.susto; eva.susto; som baque; adao@20.medo; eva@38.medo; _arbusto@20,14x1.3; _arbusto#2@39,16x1.3; a:ONDE VOCÊ ESTÁ?] Aí se *escondem* de Deus, atrás das árvores.
+
+# Gn 7 | 3 | dia
+[<noe@22.martela; _arca_obra@66,-6x.94; v:3 ANDARES] Agora pensa num barco de *três andares*! [fx poeira arca_obra; som baque; -arca_obra; *arca@66,-6x.98; noe.aponta; <elefante&2@16,30x.56; <girafa&2@38,38x.56; <ovelha&2@62,46x.6; a:DE DOIS EM DOIS] Entram os bichos, de *dois em dois*, [cena tempestade; =arca.balanca@50,20x1.06; fx chuva; fx raio; v:40 DIAS; b:E 40 NOITES] e chove *quarenta dias*! [cena campo; =noe@30.festa; =mulher_noe@50.festa; =filho_noe@68.festa; *arcoiris@50,57x.98; g:PROMESSA; fx brilhos] Depois, Deus põe o *arco-íris* no céu e promete: dilúvio assim, nunca mais.
+
+# Gn 9 | 2 | aguas
+[=arca.balanca@50,16x1.02; ~pomba_ramo@64,41x1.3; !:OLHA O RAMO!] Quando a água baixa, a pomba volta com um *raminho* no bico. [cena campo; =noe@30.festa; =mulher_noe@50.festa; =filho_noe@68.festa; *arcoiris@50,57x.98; v:PROMESSA; fx brilhos] E Deus põe o *arco-íris* no céu: nunca mais um dilúvio vai destruir a terra!
+
+# Gn 11 | 1 | deserto
+[<construtores@24; *torre_babel@66,-6x.95; v:ATÉ O CÉU!] Todo mundo falava a *mesma língua*, e resolveram fazer uma torre até o *céu*. [fx poeira torre_babel; construtores.confuso; fala construtores:Hã? O quê?; *interroga@20,42; limpa; a:QUE CONFUSÃO] De repente, *ninguém* entende mais ninguém! Deus confundiu as línguas, e eles se *espalharam* pela terra.
+
+# Gn 12 | 3 | deserto
+[<abraao@36.cajado; <sara@56; <camelo@80,-8; v:SAI DA TUA TERRA] Imagina ouvir: *sai da sua terra*, e vai pra um lugar que eu ainda vou te mostrar! [abraao.pensa; *interroga@22,44; a:PRA ONDE?] Pra onde? Deus *não disse*. [-interroga; abraao@52.cajado; sara@72; camelo@98; fx vento; !:75 ANOS] E Abrão, com *setenta e cinco anos*, arruma tudo e vai!
+
+# Gn 15 | 3 | deserto_noite
+[=abraao@36.triste; =sara@62.triste; v:SEM FILHOS] Abrão e Sarai, já idosos, não têm *nenhum* filho. [limpa; abraao.cima; sara.cima; fx estrelas; a:CONTA AS ESTRELAS] Aí Deus diz: olha pro céu e *conta as estrelas*, se você conseguir! [!:NÃO DÁ!; abraao.festa; sara.festa; fx brilhos] Assim vai ser a *sua* família!
+
+# Gn 18 | 2 | dia
+[=tenda@80,-14; =abraao@34; >visitantes@62x.86; v:VISITA!] Três visitantes chegam na tenda de Abraão com uma *notícia*. [abraao.oferece:pao; a:VAI NASCER UM FILHO] Daqui a um ano, Sara vai ter um *filho*! [_sara@14.parado+rindo; fala sara:Eu? Nessa idade?; !:RI, RI, RI] Sara, escondida na tenda, *ri* sozinha. [fala visitantes:Para Deus, nada é difícil!] E ouve: existe alguma coisa *difícil* demais pro Senhor?
+
+# Gn 19 | 1 | noite
+[<lo@52.corre; <moca@32.corre; <moca#2@16.corre; v:CORRE, LÓ!] De noite, os anjos avisam: *corre*, e não olha pra trás! [=casab2@22,-70x.9; =casab@80,-76; =casab3@50,-84x.8; fx incendio; fx treme; a:SODOMA] Ló foge com as filhas, e a cidade fica pra trás, em chamas. [lo@74.corre; moca@56.corre; moca#2@40.corre; *coluna@14x.8; !:VIROU SAL] Mas a mulher dele *olha*, e vira uma estátua de sal!
+
+# Gn 21 | 2 | acampamento
+[_abraao@30.festa; _sara@58.segura:bebe; v:NASCEU ISAQUE; fx confete] Cem anos! Essa é a idade de Abraão quando nasce *Isaque*. [abraao.mostra; !:100 ANOS; fx coracoes sara] E Sara, já velhinha, com o bebê no colo, diz: Deus me fez *rir*! [sara.segura+rindo:bebe; b:ISAQUE = RISO] Sabe o que quer dizer Isaque? *Riso*!
+
+# Gn 22 | 3 | montes
+[=abraao@30.cajado; =isaque@54.carrega:lenha; v:SUBINDO O MONTE] Subindo o monte, Isaque pergunta: [fala isaque:Cadê o cordeiro?; *interroga@78,45] pai, *cadê o cordeiro*? [-interroga; abraao.fala; fala abraao:Deus vai prover!; limpa; g:DEUS PROVERÁ] Deus vai *prover*, meu filho. [_arbusto@84x1.2; *carneiro@78,6x.95; !:OLHA ALI!; isaque.festa; fx luz carneiro] E, na hora certa, olha lá: um *carneiro*, preso no arbusto!
+
+# Gn 24 | 2 | deserto
+[=poco@50,-8; <servo@20; >camelo@88,-10x.94; v:PROCURA-SE NOIVA] Já pensou em achar uma noiva do lado de um *poço*? O servo de Abraão ora pedindo um *sinal*. [servo.ora; >rebeca@68.carrega:jarro_agua; a:REBECA] Nem termina a oração, e chega *Rebeca*! [rebeca.oferece:jarro_agua; servo.festa; !:10 CAMELOS] Ela dá água pra ele, e *corre* pra dar água pros dez camelos!
+
+# Gn 27 | 1 | casa_noite
+[=isaque_velho@70.trono; =esteira@70,6; <jaco@28.oferece:tigela; v:O DISFARCE] Isaque está velhinho e quase não *enxerga*. Aí Jacó entra vestido com a roupa do irmão, [_cabrito@50,14x.7; !:PELE DE CABRITO] com pele de *cabrito* nos braços! [isaque_velho.confuso; fala isaque_velho:A voz é de Jacó...] A voz é de Jacó, mas os braços parecem de *Esaú*! [isaque_velho.abencoa; >esau@94.bravo; a:E A BÊNÇÃO?] E a bênção foi pra quem? Pro *Jacó*.
+
+# Gn 28 | 3 | deserto_noite
+[=jaco@34.dorme; =pedra@13,8x.8; v:DORMIU NA PEDRA] Já pensou em dormir com uma *pedra* de travesseiro? Jacó dormiu, e *sonhou*! [*escada@72,-2x.98; fx luz escada; ~anjo#1@72,-130x.5; ~anjo#2@72,-330x.42; a:ESCADA ATÉ O CÉU] Uma *escada* até o céu, com anjos subindo e descendo! [anjo#1@72,-400x.4; anjo#2@72,-110x.5; limpa; g:EU ESTOU COM VOCÊ] E Deus promete: *eu estou com você*.
+
+# Gn 29 | 1 | campo
+[=poco@20,-10x.9; <jaco@44; >raquel@68; >ovelha@88,8x.8; v:AMOR DE POÇO] Jacó vê *Raquel* perto do poço e se apaixona na hora. [fx coracoes jaco; jaco.parado+amor; !:7 ANOS] Trabalha *sete anos* pra casar com ela... [_mulher@86.acena; jaco.susto; a:ERA A LIA!] e acorda casado com a *irmã*! [jaco.triste; b:+ 7 ANOS] Resultado: mais *sete anos* de trabalho!
+
+# Gn 32 | 2 | noite
+[=jaco@36.briga; =visitante@62.briga; v:LUTA A NOITE TODA; fx poeira] Imagina *lutar* a noite inteira com alguém e não soltar! [jaco.abraca; fala jaco:Só solto se me abençoar!] Jacó diz: não te deixo ir se você não me *abençoar*! [cena manha; =jaco@36.triste; =visitante@66.abencoa; g:AGORA É ISRAEL; fx luz] Quando amanhece, ele sai *mancando*, com a bênção e com um nome novo: *Israel*.
+
+# Gn 33 | 2 | campo
+[=jaco@74.medo; =familia@94,-20x.6; <esau@14.corre; v:LÁ VEM ESAÚ] Vinte anos depois, lá vem *Esaú*, com quatrocentos homens! [!:400 HOMENS; jaco.curva] Jacó, com medo, se *abaixa* até o chão. E o que o irmão faz? [esau@58.abraca; jaco.abracae; fx coracoes; limpa; g:QUE ABRAÇO!] Sai *correndo*, abraça, beija, e os dois *choram* juntos!
+
+# Gn 37 | 3 | campo
+[_jaco_velho@22.mostra; _jose@46.festa; v:TÚNICA NOVA; fx brilhos jose] José ganha do pai uma *túnica* muito especial. [>irmaos_jose@80.bravo; som baque; a:INVEJA] Os irmãos ficam com *inveja*... [cena cisterna; ^jose@50.triste; som baque .7; b:DENTRO DO POÇO] jogam ele num *poço* vazio, [^moedas@80x1.2; som sino .5; !:20 MOEDAS] e *vendem* o próprio irmão por vinte moedas de prata!
+
+# Gn 40 | 2 | prisao
+[=jose_preso@50; <copeiro@20.triste; >padeiro@80.triste; v:NA PRISÃO] Preso *sem ter culpa*, José conhece o copeiro e o padeiro do rei. [copeiro.pensa; padeiro.pensa; *cacho@20,44x.8; *cesto@80,-300x.6; a:QUE SONHOS!] Os dois sonharam! Um com *uvas*, o outro com *cestos* de pão. [jose_preso.cima; fx luz jose_preso; limpa; g:VEM DE DEUS] E José explica: quem dá o significado dos sonhos é *Deus*.
+
+# Gn 41 | 3 | palacio_egito
+[=trono@72,-10; =farao/trono.trono; <vaca&7@24,-26x.5; <vaca_magra&7@26,40x.5; v:7 VACAS GORDAS; a:7 VACAS MAGRAS] O Faraó sonha com sete vacas gordas, e sete vacas *magras* que comem as gordas! [-vaca; -vaca_magra; <jose_egito@34.fala; limpa; !:7 + 7 ANOS] José explica: vêm sete anos de *fartura* e sete de *fome*. [farao.festa; *feixe@12x1.1; *feixe#2@54x.9; g:GOVERNADOR!; fx confete] E, num dia só, ele sai da prisão e vira *governador* do Egito!
+
+# Gn 45 | 3 | palacio_egito
+[=jose_egito@24; v:O GOVERNADOR] Anos depois, adivinha quem *manda* no Egito? O *José*! [>irmaos_jose@72.medo; a:COM FOME] Os irmãos vêm atrás de comida e nem *reconhecem* ele. [jose_egito.chora; fala jose_egito:Eu sou o José!; irmaos_jose.susto] Aí ele conta: *eu sou o José*! [jose_egito@38.abraca; irmaos_jose.festa; fx coracoes; limpa; g:PERDÃO] E *abraça* todos eles, chorando.
+
+# Gn 46 | 1 | egito
+[<carruagem@30,4; <jaco_velho/carruagem; v:A CAMINHO DO EGITO] Jacó achava que José tinha *morrido*. Agora, já bem velhinho, ele viaja até o *Egito*! [>jose_egito@80.corre; !:SETENTA!] Vai a família toda: *setenta* pessoas! [-carruagem<; jaco_velho@50.abraca; jose_egito@68.abracae; fx coracoes; g:PAI E FILHO] E os dois se abraçam, e *choram* por um bom tempo.
+
+# Gn 50 | 2 | palacio_egito
+[=jose_egito@28; >irmaos_jose@72.curva; v:E AGORA?] Depois que o pai morre, os irmãos ficam com *medo*: e se José resolver se vingar? [jose_egito.chora; irmaos_jose.medo] Ele ouve isso e *chora*. E responde: [jose_egito.mostra; limpa; a:VOCÊS QUERIAM O MAL; g:DEUS FEZ O BEM; irmaos_jose.festa; fx luz] vocês planejaram o *mal* contra mim, mas Deus transformou em *bem*, pra salvar muita gente!
+
+# Jó 1 | 3 | dia
+[=jo_feliz@24.festa; =familia_jo@56x.9; =camelo&3@84,-60x.6; =ovelha&5@50,46x.56; v:JÓ TINHA TUDO] Jó tinha rebanhos, casa cheia e *dez filhos*. [fx vento; fx raio; -camelo^; -ovelha^; -familia_jo~; jo_feliz.susto; som trovao .6; limpa; a:PERDEU TUDO] Num dia só, ele perde *tudo*. [cena ruinas; =jo@50.joelho; b:E AGORA?] Ele chora... e, mesmo assim, diz: [jo.adora; fx luz jo; fala jo:Bendito seja o nome do Senhor!] *bendito seja o nome do Senhor*!

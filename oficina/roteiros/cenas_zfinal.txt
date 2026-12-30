@@ -1,0 +1,11 @@
+# FINAL 1 | 3 | festa
+[=turma@50,-6.festa; g:O GRUPO ESTÁ ABERTO!; fx confete; ~balao1@20,45; ~balao2@82,43; ~balao3@50,41x.9] O grupo está *aberto*! [turma.acena; !:COMENTA AÍ!; ~pomba@84,36] Conta pra gente: qual parte mais te *chamou a atenção*?
+
+# FINAL 2 | 3 | sala
+[=vovo@20.festa; =jovem_hoje@40.festa; =menina_hoje@60.festa; =papai@80.festa; g:O GRUPO ESTÁ ABERTO!; fx confete; *celular@50,43x.95; ~balao1@20,45x.9; ~balao2@80,43x.9] Pronto, o grupo está *aberto*! [vovo.acena; jovem_hoje.acena; menina_hoje.pula; papai.acena; !:SUA VEZ!] Agora é com *você*: escreve ou manda um áudio, e bora *conversar*!
+
+# FINAL 3 | 3 | festa
+[=vovozinho@18.festa; =moca_hoje@39.festa; =menino_hoje@59.festa; =mamae@80.festa; g:O GRUPO ESTÁ ABERTO!; fx confete; ~balao3@50,43; ~balao1@18,46x.85; ~balao2@84,45x.85] E aí? O grupo está *aberto*! [vovozinho.acena; moca_hoje.acena; menino_hoje.pula; mamae.acena; !:MANDA AÍ!; ~pomba@20,36] Manda a sua *resposta* e lê a dos seus *amigos* também!
+
+# FINAL 4 | 3 | sala
+[=turma@50,-6.festa; g:O GRUPO ESTÁ ABERTO!; fx confete; *celular@50,42x.9; ~balao1@19,44x.9; ~balao2@81,42x.9] O grupo está *aberto*, e todo mundo pode *falar*! [turma.acena; !:PARTICIPA!; fx coracoes] Qual dessas histórias *você* quer comentar primeiro?

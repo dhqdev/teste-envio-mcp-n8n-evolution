@@ -1,0 +1,6 @@
+oficina/.lab
+.env
+*.env
+segredo*
+node_modules/
+__pycache__/
