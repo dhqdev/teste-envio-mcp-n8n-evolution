@@ -12,7 +12,7 @@ Este repositório guarda duas coisas:
 | Pasta | O que tem |
 | --- | --- |
 | [`mapa/`](mapa) | As 52 semanas em imagens, com tudo o que é falado: [plano cronológico](mapa/cronologica.md) e [plano alfabético](mapa/alfabetica.md) |
-| `fluxos/` | Os fluxos do n8n em JSON, prontos para importar |
+| `fluxos/` | Os fluxos do n8n em JSON, prontos para importar. O de teste de 10 dias já foi desligado e fica só como registro |
 | `dados/` | Os 180 dias de leitura nas duas ordens e os roteiros do vídeo já montados |
 | `video/` | O que o fluxo baixa na hora de criar: motor do desenho, sons e músicas |
 | `oficina/` | Os roteiros, os desenhos e os programas que montam tudo ([como mexer](oficina/LEIA-ME.md)) |
@@ -42,9 +42,11 @@ O fluxo `fluxos/3-video-da-semana.json` não usa inteligência artificial para d
 1. Antes de mandar, ele lê o grupo e confere: é o grupo do plano certo? O número que manda é administrador? O vídeo desta semana já está lá?
 2. Se só os administradores falam, ele **abre o grupo** para todos. Se já estiver aberto, não mexe
 3. Mostra "digitando" e manda o vídeo com a legenda, que traz a pergunta por escrito e até que horas o grupo fica aberto
-4. **Às 9h e às 10h10** ele confere. Se o WhatsApp estava fora do ar, pega o vídeo pronto no Drive e manda. Nunca repete um vídeo que já chegou
-5. **Às 20h** fecha o grupo que ele mesmo abriu. Se não conseguir, continua tentando de meia em meia hora
+4. **Às 9h e às 10h10** ele confere. Se o WhatsApp estava fora do ar, pega o vídeo pronto no Drive e manda. Nunca repete um vídeo que já chegou, porque olha o grupo por dois números antes de mandar
+5. **Às 20h** fecha o grupo que ele mesmo abriu. Se não conseguir, continua tentando de meia em meia hora, trocando de número
 6. Se algo falhar, uma pessoa recebe o motivo por e-mail e por WhatsApp
+
+**A ordem dos números** é a da lista `numeros_whatsapp`. O primeiro abre, manda e fecha. Se ele estiver desligado, o segundo faz tudo na mesma hora. Se ele falhar ao mandar, o segundo tenta às 9h, e o terceiro às 10h10.
 
 Um plano com problema não atrapalha o outro. A hora de fechar, os grupos e quem recebe o aviso ficam nos nós ⚙️.
 
@@ -62,9 +64,9 @@ Os fluxos foram limpos: não têm senhas, chaves, telefones nem códigos de grup
 2. Crie uma tabela de dados para o histórico e escolha essa tabela em todos os nós 📒. As colunas são:
    - **texto**: `quando`, `sabado`, `plano`, `titulo`, `arquivo`, `link`, `cenas`, `cenas_que_faltaram`, `grupo`, `conexao`, `aberto_em`, `fechar_em`, `fechado_em`, `enviado_em`, `enviado_por`, `mensagem_id`, `erro_envio`
    - **número**: `semana`, `duracao_s`, `tamanho_mb`, `minutos_para_fazer`, `memoria_mb`
-3. No nó **⚙️ Ajustes**, preencha `pasta_videos`, `tts_url`, `numeros_whatsapp` (o nome da sua conexão na Evolution, que precisa ser administradora dos grupos), `grupo_cronologica` e `grupo_alfabetica`
+3. No nó **⚙️ Ajustes**, preencha `pasta_videos`, `tts_url`, `numeros_whatsapp` (os nomes das suas conexões na Evolution, na ordem de uso e separados por vírgula; todas precisam ser administradoras dos grupos), `grupo_cronologica` e `grupo_alfabetica`
 4. No nó **⚙️ Quem recebe o aviso**, preencha o e-mail, o número e a conexão
-5. Coloque o seu número em `testar_whatsapp` e clique em **▶️ Testar agora**. Quando estiver tudo certo, publique o fluxo
+5. Coloque o seu número em `testar_whatsapp`, escolha em `testar_pela_conexao` de qual número sai o teste (vazio: o primeiro da lista) e clique em **▶️ Testar agora**. Quando estiver tudo certo, publique o fluxo
 
 ## Licenças
 

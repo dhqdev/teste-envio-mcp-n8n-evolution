@@ -1,5 +1,5 @@
 // ✉️ PREPARAR A MENSAGEM: quem recebe, o que vai escrito e até que horas o grupo fica aberto.
-// No sábado, cada vídeo vai para o grupo do seu plano. No ▶️ Testar agora, vai só para o número de testar_whatsapp (uma pessoa, nunca um grupo).
+// No sábado, cada vídeo vai para o grupo do seu plano. No ▶️ Testar agora, vai só para o número de testar_whatsapp (uma pessoa, nunca um grupo), pela conexão de testar_pela_conexao.
 const A = $('⚙️ Ajustes').first().json, { testando, sabado } = $('📅 Qual é a semana?').first().json, limpo = v => String(v ?? '').trim();
 const grupos = { cronologica: limpo(A.grupo_cronologica), alfabetica: limpo(A.grupo_alfabetica) }; let pessoa = '';
 if (testando) {
@@ -15,6 +15,7 @@ const agora = $now.setZone('America/Sao_Paulo'), hm = limpo(A.fechar_as).match(/
 if (limpo(A.fechar_as) && !hm) throw new Error('Em ⚙️ Ajustes, escreva fechar_as assim: 20:00');
 if (hm) { fim = agora.set({ hour: +hm[1], minute: +(hm[2] || 0), second: 0, millisecond: 0 }); if (fim.diff(agora, 'minutes').minutes < 60) { fim = agora.plus({ hours: 3 }).startOf('minute'); fim = fim.plus({ minutes: (30 - fim.minute % 30) % 30 }); } }
 const lida = t => DateTime.fromFormat(t, 'dd/MM/yyyy HH:mm', { zone: 'America/Sao_Paulo' }), escrita = f => f.hour === 0 && !f.minute ? 'a meia-noite' : (f.hour < 2 ? 'a ' : 'as ') + f.toFormat(f.minute ? "H'h'mm" : "H'h'");
+const nomes = t => String(t || '').split(/[,;\n]+/).map(s => s.trim()).filter(Boolean);
 const semanas = $('📚 Ler as semanas').all().map(i => i.json), novas = $('📒 Anotar no histórico').isExecuted ? $('📒 Anotar no histórico').all().map(i => i.json) : [];
 const antes = testando ? [] : $('📒 Ler o que já foi feito').all().map(i => i.json).filter(f => f.sabado === sabado); // tentativas anteriores deste mesmo sábado
 const falado = t => t.replace(/\[[^\]]*\]/g, ' ').replace(/[*{}]/g, '').replace(/\s+/g, ' ').replace(/ ([,.!?;:])/g, '$1').trim();
@@ -30,6 +31,7 @@ return $input.all().filter(i => i.binary && i.binary.data && (testando || grupos
     '💬 *Hoje o grupo está aberto!* Assista ao vídeo e conte pra gente.',
     ...(testando ? [`🧪 _Teste · grupo da ordem ${v.plano === 'cronologica' ? 'cronológica' : 'alfabética'}_`] : []),
   ].join('\n\n');
-  return { json: { tipo: 'envio', linha: v.linha || (novas.find(l => l.plano === v.plano) || {}).id || 0, plano: v.plano, semana: v.semana, titulo: v.titulo, destino: testando ? pessoa : grupos[v.plano], instancias: limpo(A.numeros_whatsapp), legenda,
+  return { json: { tipo: 'envio', linha: v.linha || (novas.find(l => l.plano === v.plano) || {}).id || 0, plano: v.plano, semana: v.semana, titulo: v.titulo, destino: testando ? pessoa : grupos[v.plano], instancias: (testando && limpo(A.testar_pela_conexao)) || limpo(A.numeros_whatsapp), legenda,
+    falharam: [...new Set(a.filter(f => !f.enviado_em && f.erro_envio).flatMap(f => nomes(f.enviado_por)))], // números que já tentaram neste sábado e não conseguiram
     abrir: !testando && /^s/i.test(limpo(A.abrir_grupos)), ate: fecha ? escrita(fecha) : '', fechar_em: fecha ? fecha.toFormat('dd/MM/yyyy HH:mm') : '', ja_aberto: !!aberta, ja_fecha: aberta ? aberta.fechar_em || '' : '', ja_tentou: a.length > 0, delay_ms: 6000 + Math.floor(Math.random() * 4000) }, binary: { data: i.binary.data } };
 });

@@ -4,6 +4,8 @@ const abertos = $input.all().map(i => i.json).filter(l => l && l.aberto_em && !l
 for (const l of abertos) {
   // se o mesmo grupo foi aberto mais de uma vez, vale a última hora marcada
   const fim = Math.max(...abertos.filter(x => x.grupo === l.grupo).map(x => lida(x.fechar_em).toMillis())), atraso = Math.floor((agora.toMillis() - fim) / 60000);
-  if (atraso >= 0 && atraso < 2880) saida.push({ json: { tipo: 'fechar', linha: l.id, plano: l.plano, grupo: l.grupo, conexao: l.conexao, atraso_min: atraso } });
+  // a fila de números de quem abriu. A cada nova tentativa, o próximo vai na frente
+  const fila = String(l.conexao || '').split(/[,;\n]+/).map(s => s.trim()).filter(Boolean), v = Math.floor(atraso / 30) % (fila.length || 1);
+  if (atraso >= 0 && atraso < 2880) saida.push({ json: { tipo: 'fechar', linha: l.id, plano: l.plano, grupo: l.grupo, conexoes: [...fila.slice(v), ...fila.slice(0, v)].join(', '), atraso_min: atraso } });
 }
 return saida;

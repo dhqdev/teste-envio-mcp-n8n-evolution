@@ -78,7 +78,7 @@
        "id": "a11",
        "name": "numeros_whatsapp",
        "type": "string",
-       "value": "nome-da-sua-conexao"
+       "value": "primeira-conexao, segunda-conexao, terceira-conexao"
       },
       {
        "id": "a16",
@@ -101,6 +101,12 @@
       {
        "id": "a10",
        "name": "testar_whatsapp",
+       "type": "string",
+       "value": ""
+      },
+      {
+       "id": "a17",
+       "name": "testar_pela_conexao",
        "type": "string",
        "value": ""
       },
@@ -685,7 +691,7 @@
   },
   {
    "parameters": {
-    "content": "## 🎬 Vídeo da Semana · Leitura Bíblica\n\n**Todo sábado cria um desenho animado de papel recortado para cada plano** (cronológico e alfabético), abre o grupo para a conversa e manda o vídeo lá.\n\n**O sábado, passo a passo:**\n1. **8h10**: faz os dois vídeos, um de cada vez. Leva uns 10 minutos\n2. Quando ficam prontos, **abre cada grupo** para todos falarem e **manda o vídeo** do plano dele\n3. **9h e 10h10**: confere. Só refaz ou manda o que tiver faltado e nunca repete um vídeo que já chegou\n4. **20h**: fecha o grupo que ele mesmo abriu\n5. Se algo falhar, **você recebe um aviso** por e-mail e por WhatsApp, com o motivo\n\n**O vídeo conta, nesta ordem:** a abertura (\"Imagina...\"), o convite para conversar, de 7 a 9 histórias da leitura, a pergunta \"Pensa comigo\" (tirada do próprio texto, sem opinião) e \"O grupo está aberto!\".\n\n**▶️ Testar agora:** faz a semana e o plano que você escolher em ⚙️ **Ajustes** e manda só para o número de `testar_whatsapp`. Nunca manda em grupo.\n\n**🎭 Ensaiar um sábado em outro dia:** escreva a data de um sábado em `fingir_sabado` e execute pelo nó ⏰. **Atenção: ele abre e manda de verdade** nos grupos que estiverem em ⚙️ Ajustes. Depois, apague a data.\n\n**Para valer todo sábado:** publique o fluxo (botão *Publish*). Enquanto não publicar, ele só roda quando você executa.\n\n**Ele é separado dos fluxos das leituras diárias.** Os grupos que recebem são só os dois que estão em ⚙️ Ajustes.\n\n**Custo:** nenhum serviço pago. A voz é a mesma do áudio diário e a filmagem é no seu Browserless.",
+    "content": "## 🎬 Vídeo da Semana · Leitura Bíblica\n\n**Todo sábado cria um desenho animado de papel recortado para cada plano** (cronológico e alfabético), abre o grupo para a conversa e manda o vídeo lá.\n\n**O sábado, passo a passo:**\n1. **8h10**: faz os dois vídeos, um de cada vez. Leva uns 10 minutos\n2. Quando ficam prontos, **abre cada grupo** para todos falarem e **manda o vídeo** do plano dele\n3. **9h e 10h10**: confere. Só refaz ou manda o que tiver faltado e nunca repete um vídeo que já chegou. Se um número falhou, o **próximo da lista** assume\n4. **20h**: fecha o grupo que ele mesmo abriu\n5. Se algo falhar, **você recebe um aviso** por e-mail e por WhatsApp, com o motivo\n\n**O vídeo conta, nesta ordem:** a abertura (\"Imagina...\"), o convite para conversar, de 7 a 9 histórias da leitura, a pergunta \"Pensa comigo\" (tirada do próprio texto, sem opinião) e \"O grupo está aberto!\".\n\n**▶️ Testar agora:** faz a semana e o plano que você escolher em ⚙️ **Ajustes** e manda só para o número de `testar_whatsapp`. Nunca manda em grupo.\n\n**🎭 Ensaiar um sábado em outro dia:** escreva a data de um sábado em `fingir_sabado` e execute pelo nó ⏰. **Atenção: ele abre e manda de verdade** nos grupos que estiverem em ⚙️ Ajustes. Para ensaiar, troque antes pelos grupos de teste. Depois, volte os grupos e apague a data.\n\n**Só vale o que está publicado.** Depois de mudar qualquer coisa, clique em *Publish* de novo.\n\n**Ele trabalha ao lado do 📖 Leitura Bíblica Diária**, nos mesmos grupos e com a mesma ordem de números. Fica num fluxo só dele para que um problema no vídeo nunca atrapalhe a leitura das 7h. Se trocar um grupo ou um número lá, troque também em ⚙️ Ajustes.\n\n**Custo:** nenhum serviço pago. A voz é a mesma do áudio diário e a filmagem é no seu Browserless.",
     "height": 860,
     "width": 860,
     "color": 4
@@ -701,7 +707,7 @@
   },
   {
    "parameters": {
-    "content": "### ⚙️ O que cada ajuste faz\n**O calendário e os grupos**\n- **data_inicio**: o dia 1 do plano. Manda no calendário dos sábados\n- **grupo_cronologica** e **grupo_alfabetica**: o código do grupo de cada plano, que termina em `@g.us`. Vazio: o vídeo é feito, mas não é mandado\n- **abrir_grupos**: `sim` abre o grupo antes de mandar. `não` só manda o vídeo. Se o grupo já estiver aberto, ele não mexe\n- **fechar_as**: a hora de fechar, por exemplo `20:00`. Vazio: deixa aberto\n- **numeros_whatsapp**: a conexão da Evolution que abre, manda e fecha. Ela precisa ser **administradora** dos dois grupos. Deixe só o seu número aqui\n\n**Para testar**\n- **fingir_sabado**: a data de um sábado, assim: `2027-01-09`. Só vale quando você executa o ⏰ na mão. No automático é ignorado\n- **testar_semana** (1 a 26) e **testar_plano** (`cronologica`, `alfabetica` ou `os dois`): o que o ▶️ Testar agora vai fazer\n- **testar_whatsapp**: quem recebe esse teste, com DDD. Vazio: ninguém. Não aceita grupo\n\n**O vídeo**\n- **voz** e **velocidade_voz**: `1` é o normal, `1.15` é mais animado, `0.95` fala mais devagar\n- **qualidade_kbps**: quanto maior, mais nítido e mais pesado. Com `600` o vídeo fica com uns 10 MB\n- **pasta_videos**: o código da pasta do Google Drive\n- **biblioteca**: o endereço no GitHub de onde saem roteiros, desenhos, sons e músicas\n- **tts_url**: o endereço do gerador de voz, o mesmo do áudio diário",
+    "content": "### ⚙️ O que cada ajuste faz\n**O calendário e os grupos**\n- **data_inicio**: o dia 1 do plano. Manda no calendário dos sábados\n- **grupo_cronologica** e **grupo_alfabetica**: o código do grupo de cada plano, que termina em `@g.us`. Vazio: o vídeo é feito, mas não é mandado\n- **abrir_grupos**: `sim` abre o grupo antes de mandar. `não` só manda o vídeo. Se o grupo já estiver aberto, ele não mexe\n- **fechar_as**: a hora de fechar, por exemplo `20:00`. Vazio: deixa aberto\n- **numeros_whatsapp**: as conexões da Evolution, separadas por vírgula, **na mesma ordem do fluxo diário**. A primeira abre, manda e fecha. Se ela falhar às 8h10, a segunda tenta às 9h, e a terceira às 10h10. Todas precisam ser **administradoras** dos dois grupos\n\n**Para testar**\n- **fingir_sabado**: a data de um sábado, assim: `2027-01-09`. Só vale quando você executa o ⏰ na mão. No automático é ignorado\n- **testar_semana** (1 a 26) e **testar_plano** (`cronologica`, `alfabetica` ou `os dois`): o que o ▶️ Testar agora vai fazer\n- **testar_whatsapp**: quem recebe esse teste, com DDD. Vazio: ninguém. Não aceita grupo\n- **testar_pela_conexao**: de qual número sai esse teste. Vazio: segue a ordem de cima\n\n**O vídeo**\n- **voz** e **velocidade_voz**: `1` é o normal, `1.15` é mais animado, `0.95` fala mais devagar\n- **qualidade_kbps**: quanto maior, mais nítido e mais pesado. Com `600` o vídeo fica com uns 10 MB\n- **pasta_videos**: o código da pasta do Google Drive\n- **biblioteca**: o endereço no GitHub de onde saem roteiros, desenhos, sons e músicas\n- **tts_url**: o endereço do gerador de voz, o mesmo do áudio diário",
     "height": 860,
     "width": 760,
     "color": 6
@@ -749,7 +755,7 @@
   },
   {
    "parameters": {
-    "content": "### 🏭 O que o fluxo pede para ele mesmo\nA linha de cima manda **uma tarefa por vez** para o 📥:\n\n**Cena:** 🗣️ grava a voz, ⬇️ baixa os desenhos, 🧩 monta uma página com o roteiro, 🎥 o Browserless filma quadro por quadro e ✅ confere\n\n**Trilha:** mistura voz, música e sons do lugar\n\n**Envio:** 📡 escolhe o número conectado. Se for uma pessoa, manda direto. Se for um grupo:\n1. 👥 lê o grupo e 🔎 vê se o vídeo já chegou\n2. 🔓 abre, se estiver fechado, e anota no histórico\n3. 📤 mostra \"digitando\" e manda o vídeo com a legenda\n\n**Fechar:** 🔒 fecha o grupo e lê de novo para ter certeza",
+    "content": "### 🏭 O que o fluxo pede para ele mesmo\nA linha de cima manda **uma tarefa por vez** para o 📥:\n\n**Cena:** 🗣️ grava a voz, ⬇️ baixa os desenhos, 🧩 monta uma página com o roteiro, 🎥 o Browserless filma quadro por quadro e ✅ confere\n\n**Trilha:** mistura voz, música e sons do lugar\n\n**Envio:** 📱 escolhe o número: segue a ordem da lista, pula quem está fora do ar e deixa por último quem já falhou neste sábado. Se for uma pessoa, manda direto. Se for um grupo:\n1. 👥 lê o grupo e 🔎 vê, por dois números, se o vídeo já chegou\n2. 🔓 abre, se estiver fechado, e anota no histórico\n3. 📤 mostra \"digitando\" e manda o vídeo com a legenda\n\n**Fechar:** 🔒 fecha pelo número que abriu (ou pelo próximo, se ele caiu) e lê de novo para ter certeza",
     "height": 496,
     "width": 560,
     "color": 7
@@ -897,7 +903,7 @@
   },
   {
    "parameters": {
-    "jsCode": "// 📱 ESCOLHER O NÚMERO: usa o primeiro da lista numeros_whatsapp que estiver conectado (os outros são reserva)\nconst p = $('📥 Recebe uma cena').first(), r = $input.first().json || {}, chave = v => String(v ?? '').trim().normalize('NFC').toLowerCase();\nconst lista = (Array.isArray(r.data) ? r.data : [r.data]).filter(Boolean).map(x => x.instance || x);\nconst nomes = [...new Set(String(p.json.instancias).split(/[,;\\n]+/).map(s => s.trim()).filter(Boolean))];\nif (!nomes.length) throw new Error('Preencha numeros_whatsapp em ⚙️ Ajustes');\nconst numeros = nomes.map(n => { const x = lista.find(i => chave(i.name || i.instanceName) === chave(n)); return { nome: x ? (x.name || x.instanceName) : n, numero: x ? String(x.ownerJid || x.owner || '').split('@')[0].split(':')[0] : '', estado: r.success !== true ? 'sem resposta' : x ? String(x.connectionStatus || x.status || x.state || '') : 'não encontrado' }; });\nconst livre = numeros.find(n => n.estado === 'open');\nif (!livre) throw new Error('Nenhum número de WhatsApp conectado: ' + numeros.map(n => `${n.nome} (${n.estado})`).join(', '));\nconst { instancias, ...resto } = p.json;\nreturn [{ json: { ...resto, instancia: livre.nome, numero: livre.numero }, binary: { data: p.binary.data } }];\n"
+    "jsCode": "// 📱 ESCOLHER O NÚMERO: segue a ordem da lista numeros_whatsapp. O primeiro é o principal e os outros são reserva.\n// Número fora do ar é pulado. Número que falhou na tentativa anterior deste sábado vai para o fim da fila.\nconst p = $('📥 Recebe uma cena').first(), r = $input.first().json || {}, chave = v => String(v ?? '').trim().normalize('NFC').toLowerCase();\nconst lista = (Array.isArray(r.data) ? r.data : [r.data]).filter(Boolean).map(x => x.instance || x);\nconst nomes = [...new Set(String(p.json.instancias).split(/[,;\\n]+/).map(s => s.trim()).filter(Boolean))];\nif (!nomes.length) throw new Error('Preencha numeros_whatsapp em ⚙️ Ajustes');\nconst numeros = nomes.map(n => { const x = lista.find(i => chave(i.name || i.instanceName) === chave(n)); return { nome: x ? (x.name || x.instanceName) : n, numero: x ? String(x.ownerJid || x.owner || '').split('@')[0].split(':')[0] : '', estado: r.success !== true ? 'sem resposta' : x ? String(x.connectionStatus || x.status || x.state || '') : 'não encontrado' }; });\nconst falharam = (p.json.falharam || []).map(chave), noAr = numeros.filter(n => n.estado === 'open'), livre = noAr.find(n => !falharam.includes(chave(n.nome))) || noAr[0];\nif (!livre) throw new Error('Nenhum número de WhatsApp conectado: ' + numeros.map(n => `${n.nome} (${n.estado})`).join(', '));\n// outro: por onde olhar o grupo mais uma vez antes de mandar (o último que falhou, ou o próximo da lista). conexoes: a fila para fechar o grupo à noite\nconst { instancias, ...resto } = p.json, demais = numeros.filter(n => n !== livre), outro = demais.find(n => chave(n.nome) === falharam[falharam.length - 1]) || demais.find(n => n.estado === 'open') || livre;\nreturn [{ json: { ...resto, instancia: livre.nome, numero: livre.numero, outro: outro.nome, conexoes: [livre, ...demais].map(n => n.nome).join(', ') }, binary: { data: p.binary.data } }];\n"
    },
    "id": "9db21c9d-aa44-4fc3-b6f1-2dc1debd6e1f",
    "name": "📱 Escolher o número",
@@ -917,7 +923,7 @@
    "type": "n8n-nodes-base.code",
    "typeVersion": 2,
    "position": [
-    2816,
+    3040,
     1424
    ]
   },
@@ -938,7 +944,7 @@
    "type": "n8n-nodes-evolution-api.evolutionApi",
    "typeVersion": 1,
    "position": [
-    3040,
+    3264,
     1424
    ],
    "onError": "continueRegularOutput",
@@ -950,20 +956,20 @@
   },
   {
    "parameters": {
-    "jsCode": "// ✅ CONFERIR O ENVIO: a Evolution só confirma com success = true e o código da mensagem\nconst g = $('🚦 O que fazer?').isExecuted ? $('🚦 O que fazer?').first().json : null, p = g || $('📱 Escolher o número').first().json, agora = $now.setZone('America/Sao_Paulo').toFormat('dd/MM/yyyy HH:mm');\nconst base = { linha: p.linha, plano: p.plano, semana: p.semana, titulo: p.titulo, enviado_por: p.instancia, para: g ? g.grupo_nome : p.destino.replace(/^(\\d{4})\\d+(\\d{4})$/, '$1•••••$2') };\nif (g && g.acao === 'pronto') return [{ json: { ...base, enviado: true, ja_estava: true, enviado_em: g.ja_hora, mensagem_id: g.ja_id, erro: '' } }];\nconst it = $input.first() || {}, r = it.json || {}, id = (r.data && r.data.key && r.data.key.id) || '', ok = r.success === true && !!id;\nconst motivo = () => { let e = it.error || r.error || {}; e = e.error || e; return String((typeof e === 'string' ? e : e.details || e.description || e.message) || 'sem resposta da Evolution').slice(0, 300); };\nreturn [{ json: { ...base, enviado: ok, ja_estava: false, enviado_em: ok ? agora : '', mensagem_id: id, erro: ok ? '' : motivo() } }];\n"
+    "jsCode": "// ✅ CONFERIR O ENVIO: a Evolution só confirma com success = true e o código da mensagem\nconst g = $('🚦 O que fazer?').isExecuted ? $('🚦 O que fazer?').first().json : null, p = g || $('📱 Escolher o número').first().json, agora = $now.setZone('America/Sao_Paulo').toFormat('dd/MM/yyyy HH:mm');\nconst base = { linha: p.linha, plano: p.plano, semana: p.semana, titulo: p.titulo, enviado_por: p.instancia, para: g ? g.grupo_nome : p.destino.replace(/^(\\d{4})\\d+(\\d{4})$/, '$1•••••$2') };\nif (g && g.acao === 'pronto') return [{ json: { ...base, enviado_por: g.ja_por || p.instancia, enviado: true, ja_estava: true, enviado_em: g.ja_hora, mensagem_id: g.ja_id, erro: '' } }];\nconst it = $input.first() || {}, r = it.json || {}, id = (r.data && r.data.key && r.data.key.id) || '', ok = r.success === true && !!id;\nconst motivo = i => { let e = (i && (i.error || (i.json || {}).error)) || ''; e = e.error || e; const t = typeof e === 'string' ? e : [e.details, e.description, e.message].filter(Boolean).join(' · '); return /not-authorized|forbidden/i.test(t) ? 'esse número não é administrador do grupo' : t.slice(0, 250); }; // o que a Evolution respondeu\nreturn [{ json: { ...base, enviado: ok, ja_estava: false, enviado_em: ok ? agora : '', mensagem_id: id, erro: ok ? '' : (motivo(it) || 'sem resposta da Evolution') + ` (pelo número ${p.instancia})` } }];\n"
    },
    "id": "f67cd5dd-ac0f-4deb-99c4-c42e7630f405",
    "name": "✅ Conferir o envio",
    "type": "n8n-nodes-base.code",
    "typeVersion": 2,
    "position": [
-    3264,
+    3488,
     1424
    ]
   },
   {
    "parameters": {
-    "jsCode": "// ✉️ PREPARAR A MENSAGEM: quem recebe, o que vai escrito e até que horas o grupo fica aberto.\n// No sábado, cada vídeo vai para o grupo do seu plano. No ▶️ Testar agora, vai só para o número de testar_whatsapp (uma pessoa, nunca um grupo).\nconst A = $('⚙️ Ajustes').first().json, { testando, sabado } = $('📅 Qual é a semana?').first().json, limpo = v => String(v ?? '').trim();\nconst grupos = { cronologica: limpo(A.grupo_cronologica), alfabetica: limpo(A.grupo_alfabetica) }; let pessoa = '';\nif (testando) {\n  const texto = limpo(A.testar_whatsapp); if (!texto) return [];\n  pessoa = texto.replace(/\\D/g, ''); if (pessoa.length === 10 || pessoa.length === 11) pessoa = '55' + pessoa;\n  if (/@g\\.us/i.test(texto) || !/^55\\d{10,11}$/.test(pessoa)) throw new Error('Em ⚙️ Ajustes, testar_whatsapp precisa ser o número de uma pessoa, com DDD (exemplo: 11999999999)');\n} else {\n  for (const p in grupos) if (grupos[p] && !/^\\d{10,}(-\\d+)?@g\\.us$/.test(grupos[p])) throw new Error(`Em ⚙️ Ajustes, grupo_${p} precisa ser o código do grupo, que termina em @g.us`);\n  if (grupos.cronologica && grupos.cronologica === grupos.alfabetica) throw new Error('Em ⚙️ Ajustes, os dois planos estão com o mesmo grupo');\n}\n// a hora de fechar. Se faltar menos de 1 hora (vídeo que saiu tarde), o grupo fica aberto por mais 3 (acertando na meia hora, que é quando o 🌙 confere)\nconst agora = $now.setZone('America/Sao_Paulo'), hm = limpo(A.fechar_as).match(/^([01]?\\d|2[0-3])(?:[:h]([0-5]\\d)?)?$/); let fim = null;\nif (limpo(A.fechar_as) && !hm) throw new Error('Em ⚙️ Ajustes, escreva fechar_as assim: 20:00');\nif (hm) { fim = agora.set({ hour: +hm[1], minute: +(hm[2] || 0), second: 0, millisecond: 0 }); if (fim.diff(agora, 'minutes').minutes < 60) { fim = agora.plus({ hours: 3 }).startOf('minute'); fim = fim.plus({ minutes: (30 - fim.minute % 30) % 30 }); } }\nconst lida = t => DateTime.fromFormat(t, 'dd/MM/yyyy HH:mm', { zone: 'America/Sao_Paulo' }), escrita = f => f.hour === 0 && !f.minute ? 'a meia-noite' : (f.hour < 2 ? 'a ' : 'as ') + f.toFormat(f.minute ? \"H'h'mm\" : \"H'h'\");\nconst semanas = $('📚 Ler as semanas').all().map(i => i.json), novas = $('📒 Anotar no histórico').isExecuted ? $('📒 Anotar no histórico').all().map(i => i.json) : [];\nconst antes = testando ? [] : $('📒 Ler o que já foi feito').all().map(i => i.json).filter(f => f.sabado === sabado); // tentativas anteriores deste mesmo sábado\nconst falado = t => t.replace(/\\[[^\\]]*\\]/g, ' ').replace(/[*{}]/g, '').replace(/\\s+/g, ' ').replace(/ ([,.!?;:])/g, '$1').trim();\nreturn $input.all().filter(i => i.binary && i.binary.data && (testando || grupos[i.json.plano])).map(i => {\n  const v = i.json, s = semanas.find(x => x.plano === v.plano && Number(x.semana) === Number(v.semana)), a = antes.filter(f => f.plano === v.plano), aberta = a.find(f => f.aberto_em && !f.fechado_em);\n  // se este fluxo já tinha aberto o grupo hoje, continua valendo a hora marcada naquela vez\n  const fecha = aberta && (!aberta.fechar_em || lida(aberta.fechar_em).diff(agora, 'minutes').minutes >= 60) ? (aberta.fechar_em ? lida(aberta.fechar_em) : null) : fim;\n  // a pergunta do vídeo por escrito, com a última frase em negrito\n  const frases = falado(s.pergunta.roteiro).replace(/^.*?pensa comigo[:,.]?\\s*/i, '').split(/(?<=[.!?])\\s+/), ultima = frases.pop();\n  const legenda = [\n    `🎬 *Resumo da semana ${v.semana}*\\n${v.titulo}`,\n    `🤔 *Pensa comigo:* ${[...frases, `*${ultima}*`].join(' ')}`,\n    '💬 *Hoje o grupo está aberto!* Assista ao vídeo e conte pra gente.',\n    ...(testando ? [`🧪 _Teste · grupo da ordem ${v.plano === 'cronologica' ? 'cronológica' : 'alfabética'}_`] : []),\n  ].join('\\n\\n');\n  return { json: { tipo: 'envio', linha: v.linha || (novas.find(l => l.plano === v.plano) || {}).id || 0, plano: v.plano, semana: v.semana, titulo: v.titulo, destino: testando ? pessoa : grupos[v.plano], instancias: limpo(A.numeros_whatsapp), legenda,\n    abrir: !testando && /^s/i.test(limpo(A.abrir_grupos)), ate: fecha ? escrita(fecha) : '', fechar_em: fecha ? fecha.toFormat('dd/MM/yyyy HH:mm') : '', ja_aberto: !!aberta, ja_fecha: aberta ? aberta.fechar_em || '' : '', ja_tentou: a.length > 0, delay_ms: 6000 + Math.floor(Math.random() * 4000) }, binary: { data: i.binary.data } };\n});\n"
+    "jsCode": "// ✉️ PREPARAR A MENSAGEM: quem recebe, o que vai escrito e até que horas o grupo fica aberto.\n// No sábado, cada vídeo vai para o grupo do seu plano. No ▶️ Testar agora, vai só para o número de testar_whatsapp (uma pessoa, nunca um grupo), pela conexão de testar_pela_conexao.\nconst A = $('⚙️ Ajustes').first().json, { testando, sabado } = $('📅 Qual é a semana?').first().json, limpo = v => String(v ?? '').trim();\nconst grupos = { cronologica: limpo(A.grupo_cronologica), alfabetica: limpo(A.grupo_alfabetica) }; let pessoa = '';\nif (testando) {\n  const texto = limpo(A.testar_whatsapp); if (!texto) return [];\n  pessoa = texto.replace(/\\D/g, ''); if (pessoa.length === 10 || pessoa.length === 11) pessoa = '55' + pessoa;\n  if (/@g\\.us/i.test(texto) || !/^55\\d{10,11}$/.test(pessoa)) throw new Error('Em ⚙️ Ajustes, testar_whatsapp precisa ser o número de uma pessoa, com DDD (exemplo: 11999999999)');\n} else {\n  for (const p in grupos) if (grupos[p] && !/^\\d{10,}(-\\d+)?@g\\.us$/.test(grupos[p])) throw new Error(`Em ⚙️ Ajustes, grupo_${p} precisa ser o código do grupo, que termina em @g.us`);\n  if (grupos.cronologica && grupos.cronologica === grupos.alfabetica) throw new Error('Em ⚙️ Ajustes, os dois planos estão com o mesmo grupo');\n}\n// a hora de fechar. Se faltar menos de 1 hora (vídeo que saiu tarde), o grupo fica aberto por mais 3 (acertando na meia hora, que é quando o 🌙 confere)\nconst agora = $now.setZone('America/Sao_Paulo'), hm = limpo(A.fechar_as).match(/^([01]?\\d|2[0-3])(?:[:h]([0-5]\\d)?)?$/); let fim = null;\nif (limpo(A.fechar_as) && !hm) throw new Error('Em ⚙️ Ajustes, escreva fechar_as assim: 20:00');\nif (hm) { fim = agora.set({ hour: +hm[1], minute: +(hm[2] || 0), second: 0, millisecond: 0 }); if (fim.diff(agora, 'minutes').minutes < 60) { fim = agora.plus({ hours: 3 }).startOf('minute'); fim = fim.plus({ minutes: (30 - fim.minute % 30) % 30 }); } }\nconst lida = t => DateTime.fromFormat(t, 'dd/MM/yyyy HH:mm', { zone: 'America/Sao_Paulo' }), escrita = f => f.hour === 0 && !f.minute ? 'a meia-noite' : (f.hour < 2 ? 'a ' : 'as ') + f.toFormat(f.minute ? \"H'h'mm\" : \"H'h'\");\nconst nomes = t => String(t || '').split(/[,;\\n]+/).map(s => s.trim()).filter(Boolean);\nconst semanas = $('📚 Ler as semanas').all().map(i => i.json), novas = $('📒 Anotar no histórico').isExecuted ? $('📒 Anotar no histórico').all().map(i => i.json) : [];\nconst antes = testando ? [] : $('📒 Ler o que já foi feito').all().map(i => i.json).filter(f => f.sabado === sabado); // tentativas anteriores deste mesmo sábado\nconst falado = t => t.replace(/\\[[^\\]]*\\]/g, ' ').replace(/[*{}]/g, '').replace(/\\s+/g, ' ').replace(/ ([,.!?;:])/g, '$1').trim();\nreturn $input.all().filter(i => i.binary && i.binary.data && (testando || grupos[i.json.plano])).map(i => {\n  const v = i.json, s = semanas.find(x => x.plano === v.plano && Number(x.semana) === Number(v.semana)), a = antes.filter(f => f.plano === v.plano), aberta = a.find(f => f.aberto_em && !f.fechado_em);\n  // se este fluxo já tinha aberto o grupo hoje, continua valendo a hora marcada naquela vez\n  const fecha = aberta && (!aberta.fechar_em || lida(aberta.fechar_em).diff(agora, 'minutes').minutes >= 60) ? (aberta.fechar_em ? lida(aberta.fechar_em) : null) : fim;\n  // a pergunta do vídeo por escrito, com a última frase em negrito\n  const frases = falado(s.pergunta.roteiro).replace(/^.*?pensa comigo[:,.]?\\s*/i, '').split(/(?<=[.!?])\\s+/), ultima = frases.pop();\n  const legenda = [\n    `🎬 *Resumo da semana ${v.semana}*\\n${v.titulo}`,\n    `🤔 *Pensa comigo:* ${[...frases, `*${ultima}*`].join(' ')}`,\n    '💬 *Hoje o grupo está aberto!* Assista ao vídeo e conte pra gente.',\n    ...(testando ? [`🧪 _Teste · grupo da ordem ${v.plano === 'cronologica' ? 'cronológica' : 'alfabética'}_`] : []),\n  ].join('\\n\\n');\n  return { json: { tipo: 'envio', linha: v.linha || (novas.find(l => l.plano === v.plano) || {}).id || 0, plano: v.plano, semana: v.semana, titulo: v.titulo, destino: testando ? pessoa : grupos[v.plano], instancias: (testando && limpo(A.testar_pela_conexao)) || limpo(A.numeros_whatsapp), legenda,\n    falharam: [...new Set(a.filter(f => !f.enviado_em && f.erro_envio).flatMap(f => nomes(f.enviado_por)))], // números que já tentaram neste sábado e não conseguiram\n    abrir: !testando && /^s/i.test(limpo(A.abrir_grupos)), ate: fecha ? escrita(fecha) : '', fechar_em: fecha ? fecha.toFormat('dd/MM/yyyy HH:mm') : '', ja_aberto: !!aberta, ja_fecha: aberta ? aberta.fechar_em || '' : '', ja_tentou: a.length > 0, delay_ms: 6000 + Math.floor(Math.random() * 4000) }, binary: { data: i.binary.data } };\n});\n"
    },
    "id": "dc91eb82-3afa-4eb8-b1e8-3255dbc9a3e4",
    "name": "✉️ Preparar a mensagem",
@@ -976,7 +982,7 @@
   },
   {
    "parameters": {
-    "jsCode": "// 📮 RESULTADO DO ENVIO: junta o que voltou de cada vídeo com a linha dele no histórico (certo ou com o motivo da falha)\nconst M = $('✉️ Preparar a mensagem').all().map(i => i.json);\nreturn $input.all().map((i, k) => {\n  const par = Array.isArray(i.pairedItem) ? i.pairedItem[0] : i.pairedItem, m = M[par && par.item !== undefined ? par.item : k] || {}, r = i.json || {}, ok = r.enviado === true;\n  return { json: { linha: m.linha, plano: m.plano, semana: m.semana, titulo: m.titulo, para: r.para || '', grupo: /@g\\.us$/.test(m.destino) ? m.destino : '', enviado_por: r.enviado_por || '', ja_estava: r.ja_estava === true,\n    enviado_em: ok ? r.enviado_em : '', mensagem_id: ok ? r.mensagem_id : '', erro_envio: ok ? '' : String(r.erro || r.error || 'sem resposta').replace(/\\s*\\[line \\d+[^\\]]*\\]\\s*$/, '').slice(0, 300) } };\n});\n"
+    "jsCode": "// 📮 RESULTADO DO ENVIO: junta o que voltou de cada vídeo com a linha dele no histórico (certo ou com o motivo da falha)\nconst M = $('✉️ Preparar a mensagem').all().map(i => i.json);\nreturn $input.all().map((i, k) => {\n  const par = Array.isArray(i.pairedItem) ? i.pairedItem[0] : i.pairedItem, m = M[par && par.item !== undefined ? par.item : k] || {}, r = i.json || {}, ok = r.enviado === true;\n  // quando falha, enviado_por guarda quem já tentou: na próxima tentativa, outro número vai na frente\n  const erro = ok ? '' : String(r.erro || r.error || 'sem resposta').replace(/\\s*\\[line \\d+[^\\]]*\\]\\s*$/, ''), tentou = r.enviado_por || (erro.match(/\\(pelo número ([^()]+)\\)$/) || [])[1] || '';\n  return { json: { linha: m.linha, plano: m.plano, semana: m.semana, titulo: m.titulo, para: r.para || '', grupo: /@g\\.us$/.test(m.destino) ? m.destino : '', enviado_por: ok ? r.enviado_por : [...new Set([...(m.falharam || []), tentou])].filter(Boolean).join(', '), ja_estava: r.ja_estava === true,\n    enviado_em: ok ? r.enviado_em : '', mensagem_id: ok ? r.mensagem_id : '', erro_envio: erro.slice(0, 300) } };\n});\n"
    },
    "id": "44814b8e-fab6-45aa-b9d1-49005151e715",
    "name": "📮 Resultado do envio",
@@ -1311,11 +1317,11 @@
    "type": "n8n-nodes-base.code",
    "typeVersion": 2,
    "position": [
-    1696,
+    1920,
     1648
    ],
    "parameters": {
-    "jsCode": "// 🚦 O QUE FAZER? Confere o grupo antes de mandar qualquer coisa: é o grupo certo? está fechado? o vídeo já está lá?\nconst p = $('📱 Escolher o número').first().json, txt = v => String(v ?? ''), r = $('👥 Ver o grupo').first().json || {}, m = $('🔎 Já chegou no grupo?').first().json || {};\nconst g = (Array.isArray(r.data) ? r.data[0] : r.data) || {}, e = r.error || {};\nif (r.success !== true || !g.subject) throw new Error('Não consegui ler o grupo no WhatsApp: ' + txt((typeof e === 'string' ? e : e.message) || 'sem resposta').slice(0, 200));\n// proteção: o código de um grupo não pode ir parar no lugar do outro\nconst nome = txt(g.subject).normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase(), cron = /cronolog/.test(nome), alfa = /alfabet/.test(nome);\nif (p.plano === 'cronologica' ? alfa && !cron : cron && !alfa) throw new Error(`O grupo \"${g.subject}\" parece ser do outro plano. Confira grupo_cronologica e grupo_alfabetica em ⚙️ Ajustes`);\nconst so = v => txt(v).split('@')[0].split(':')[0].replace(/^55(\\d\\d)9(\\d{8})$/, '55$1$2'), eu = (g.participants || []).find(x => [x.phoneNumber, x.id, x.jid, x.pn].some(v => v && so(v) === so(p.numero)));\nconst fechado = g.announce === true;\nif (fechado && eu && !eu.admin) throw new Error(`No grupo \"${g.subject}\" só os administradores falam, e o número que manda o vídeo não é administrador`);\n// o vídeo desta semana já chegou hoje? (a Evolution às vezes diz que falhou, mas a mensagem foi)\nconst hoje = DateTime.now().setZone('America/Sao_Paulo').startOf('day').toSeconds(), regs = m.success === true && m.data && m.data.messages && m.data.messages.records;\nconst leu = Array.isArray(regs) && (regs.length < 200 || regs.some(x => Number(x.messageTimestamp) < hoje));\nconst legendaDe = x => { let k = x.message || {}; k = (k.ephemeralMessage && k.ephemeralMessage.message) || k; return txt(k.videoMessage && k.videoMessage.caption); };\nconst ja = (regs || []).find(x => x && x.key && Number(x.messageTimestamp) >= hoje && legendaDe(x).includes(`Resumo da semana ${p.semana}*`) && legendaDe(x).includes(p.titulo));\nif (!ja && !leu && p.ja_tentou) throw new Error('Não consegui conferir se o vídeo já tinha chegado no grupo, então não mandei de novo');\n// abre se estiver fechado. Se já estava aberto por este fluxo e a hora de fechar mudou, passa por lá só para anotar a hora nova\nconst abrir = p.abrir && (fechado || (p.ja_aberto && p.ja_fecha !== p.fechar_em)), comHora = p.ate && (abrir || (p.ja_aberto && !fechado));\nreturn [{ json: { ...p, grupo_nome: g.subject, acao: ja ? 'pronto' : abrir ? 'abrir' : 'enviar', ja_id: ja ? ja.key.id : '', ja_hora: ja ? DateTime.fromSeconds(Number(ja.messageTimestamp), { zone: 'America/Sao_Paulo' }).toFormat('dd/MM/yyyy HH:mm') : '',\n  legenda: comHora ? p.legenda.replace('Hoje o grupo está aberto!', `O grupo está aberto até ${p.ate}!`) : p.legenda }, binary: { data: $('📥 Recebe uma cena').first().binary.data } }];\n"
+    "jsCode": "// 🚦 O QUE FAZER? Confere o grupo antes de mandar qualquer coisa: é o grupo certo? está fechado? o vídeo já está lá?\nconst p = $('📱 Escolher o número').first().json, txt = v => String(v ?? ''), i = $('👥 Ver o grupo').first() || {}, r = i.json || {}, m = $('🔎 Já chegou no grupo?').first().json || {}, m2 = $input.first().json || {}, por = ` (pelo número ${p.instancia})`;\nconst g = (Array.isArray(r.data) ? r.data[0] : r.data) || {};\nconst motivo = i => { let e = (i && (i.error || (i.json || {}).error)) || ''; e = e.error || e; const t = typeof e === 'string' ? e : [e.details, e.description, e.message].filter(Boolean).join(' · '); return /not-authorized|forbidden/i.test(t) ? 'esse número não é administrador do grupo' : t.slice(0, 250); }; // o que a Evolution respondeu\nif (r.success !== true || !g.subject) throw new Error('Não consegui ler o grupo no WhatsApp: ' + (motivo(i) || 'sem resposta da Evolution') + por);\n// proteção: o código de um grupo não pode ir parar no lugar do outro\nconst nome = txt(g.subject).normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase(), cron = /cronolog/.test(nome), alfa = /alfabet/.test(nome);\nif (p.plano === 'cronologica' ? alfa && !cron : cron && !alfa) throw new Error(`O grupo \"${g.subject}\" parece ser do outro plano. Confira grupo_cronologica e grupo_alfabetica em ⚙️ Ajustes`);\nconst so = v => txt(v).split('@')[0].split(':')[0].replace(/^55(\\d\\d)9(\\d{8})$/, '55$1$2'), eu = (g.participants || []).find(x => [x.phoneNumber, x.id, x.jid, x.pn].some(v => v && so(v) === so(p.numero)));\nconst fechado = g.announce === true;\nif (fechado && eu && !eu.admin) throw new Error(`No grupo \"${g.subject}\" só os administradores falam, e o número que manda o vídeo não é administrador${por}`);\n// o vídeo desta semana já chegou hoje? (a Evolution às vezes diz que falhou, mas a mensagem foi)\n// olha por dois números, porque o vídeo pode ter saído pelo outro\nconst hoje = DateTime.now().setZone('America/Sao_Paulo').startOf('day').toSeconds(), lista = x => (x.success === true && x.data && x.data.messages && x.data.messages.records) || null;\nconst vistas = [[p.instancia, lista(m)], [p.outro, lista(m2)]].filter(([, L]) => Array.isArray(L)), leu = vistas.some(([, L]) => L.length < 200 || L.some(x => Number(x.messageTimestamp) < hoje));\nconst legendaDe = x => { let k = x.message || {}; k = (k.ephemeralMessage && k.ephemeralMessage.message) || k; return txt(k.videoMessage && k.videoMessage.caption); };\nconst achados = vistas.flatMap(([quem, L]) => L.filter(x => x && x.key && Number(x.messageTimestamp) >= hoje && legendaDe(x).includes(`Resumo da semana ${p.semana}*`) && legendaDe(x).includes(p.titulo)).map(x => ({ ...x, quem })));\nconst ja = achados.find(x => x.key.fromMe) || achados[0];\nif (!ja && !leu && p.ja_tentou) throw new Error('Não consegui conferir se o vídeo já tinha chegado no grupo, então não mandei de novo' + por);\n// abre se estiver fechado. Se já estava aberto por este fluxo e a hora de fechar mudou, passa por lá só para anotar a hora nova\nconst abrir = p.abrir && (fechado || (p.ja_aberto && p.ja_fecha !== p.fechar_em)), comHora = p.ate && (abrir || (p.ja_aberto && !fechado));\nreturn [{ json: { ...p, grupo_nome: g.subject, acao: ja ? 'pronto' : abrir ? 'abrir' : 'enviar', ja_id: ja ? ja.key.id : '', ja_por: !ja ? '' : ja.key.fromMe ? ja.quem : (p.falharam || []).slice(-1)[0] || '', ja_hora: ja ? DateTime.fromSeconds(Number(ja.messageTimestamp), { zone: 'America/Sao_Paulo' }).toFormat('dd/MM/yyyy HH:mm') : '',\n  legenda: comHora ? p.legenda.replace('Hoje o grupo está aberto!', `O grupo está aberto até ${p.ate}!`) : p.legenda }, binary: { data: $('📥 Recebe uma cena').first().binary.data } }];\n"
    }
   },
   {
@@ -1324,7 +1330,7 @@
    "type": "n8n-nodes-base.switch",
    "typeVersion": 3.2,
    "position": [
-    1920,
+    2144,
     1648
    ],
    "parameters": {
@@ -1413,7 +1419,7 @@
    "type": "n8n-nodes-base.dataTable",
    "typeVersion": 1.1,
    "position": [
-    2144,
+    2368,
     1872
    ],
    "parameters": {
@@ -1466,7 +1472,7 @@
      ],
      "value": {
       "aberto_em": "={{ $now.setZone('America/Sao_Paulo').toFormat('dd/MM/yyyy HH:mm') }}",
-      "conexao": "={{ $json.instancia }}",
+      "conexao": "={{ $json.conexoes }}",
       "fechado_em": "",
       "fechar_em": "={{ $json.fechar_em }}",
       "grupo": "={{ $json.destino }}"
@@ -1502,7 +1508,7 @@
    "type": "n8n-nodes-evolution-api.evolutionApi",
    "typeVersion": 1,
    "position": [
-    2368,
+    2592,
     1872
    ],
    "parameters": {
@@ -1528,11 +1534,11 @@
    "type": "n8n-nodes-base.code",
    "typeVersion": 2,
    "position": [
-    2592,
+    2816,
     1872
    ],
    "parameters": {
-    "jsCode": "// ✅ CONFERIR SE ABRIU: se o grupo não abriu, o vídeo não vai agora (ele diz que o grupo está aberto)\nconst r = $input.first().json || {}, e = r.error || {}, g = $('🚦 O que fazer?').first();\nif (r.success !== true) throw new Error(`Não consegui abrir o grupo \"${g.json.grupo_nome}\": ` + String((typeof e === 'string' ? e : e.message) || 'sem resposta').slice(0, 200));\nreturn [{ json: g.json, binary: g.binary }];\n"
+    "jsCode": "// ✅ CONFERIR SE ABRIU: se o grupo não abriu, o vídeo não vai agora (ele diz que o grupo está aberto)\nconst i = $input.first() || {}, g = $('🚦 O que fazer?').first();\nconst motivo = i => { let e = (i && (i.error || (i.json || {}).error)) || ''; e = e.error || e; const t = typeof e === 'string' ? e : [e.details, e.description, e.message].filter(Boolean).join(' · '); return /not-authorized|forbidden/i.test(t) ? 'esse número não é administrador do grupo' : t.slice(0, 250); }; // o que a Evolution respondeu\nif ((i.json || {}).success !== true) throw new Error(`Não consegui abrir o grupo \"${g.json.grupo_nome}\": ` + (motivo(i) || 'sem resposta da Evolution') + ` (pelo número ${g.json.instancia})`);\nreturn [{ json: g.json, binary: g.binary }];\n"
    }
   },
   {
@@ -1541,7 +1547,7 @@
    "type": "n8n-nodes-evolution-api.evolutionApi",
    "typeVersion": 1,
    "position": [
-    576,
+    1024,
     2160
    ],
    "parameters": {
@@ -1567,12 +1573,12 @@
    "type": "n8n-nodes-evolution-api.evolutionApi",
    "typeVersion": 1,
    "position": [
-    800,
+    1248,
     2160
    ],
    "parameters": {
-    "groupJid": "={{ $('📥 Recebe uma cena').first().json.grupo }}",
-    "instanceName": "={{ $('📥 Recebe uma cena').first().json.conexao }}",
+    "groupJid": "={{ $('📱 Escolher quem fecha').first().json.grupo }}",
+    "instanceName": "={{ $('📱 Escolher quem fecha').first().json.conexao }}",
     "operation": "fetch-groups",
     "resource": "groups-api",
     "searchMethod": "groupJid"
@@ -1593,11 +1599,11 @@
    "type": "n8n-nodes-base.code",
    "typeVersion": 2,
    "position": [
-    1024,
+    1472,
     2160
    ],
    "parameters": {
-    "jsCode": "// ✅ CONFERIR SE FECHOU: lê o grupo de novo para ter certeza de que só os administradores falam\nconst c = $('📥 Recebe uma cena').first().json, a = $('🔒 Fechar o grupo').first().json || {}, r = $input.first().json || {}, g = (Array.isArray(r.data) ? r.data[0] : r.data) || {}, e = a.error || r.error || {};\nif (g.announce !== true) throw new Error('o WhatsApp não confirmou: ' + String((typeof e === 'string' ? e : e.message) || 'o grupo continua aberto').slice(0, 200));\nreturn [{ json: { linha: c.linha, plano: c.plano, grupo_nome: g.subject, fechado_em: $now.setZone('America/Sao_Paulo').toFormat('dd/MM/yyyy HH:mm') } }];\n"
+    "jsCode": "// ✅ CONFERIR SE FECHOU: lê o grupo de novo para ter certeza de que só os administradores falam\nconst c = $('📱 Escolher quem fecha').first().json, i = $input.first() || {}, r = i.json || {}, g = (Array.isArray(r.data) ? r.data[0] : r.data) || {};\nconst motivo = i => { let e = (i && (i.error || (i.json || {}).error)) || ''; e = e.error || e; const t = typeof e === 'string' ? e : [e.details, e.description, e.message].filter(Boolean).join(' · '); return /not-authorized|forbidden/i.test(t) ? 'esse número não é administrador do grupo' : t.slice(0, 250); }; // o que a Evolution respondeu\nif (g.announce !== true) throw new Error((motivo($('🔒 Fechar o grupo').first()) || motivo(i) || 'o WhatsApp não confirmou') + ` · número: ${c.conexao}`);\nreturn [{ json: { linha: c.linha, plano: c.plano, grupo_nome: g.subject, fechado_em: $now.setZone('America/Sao_Paulo').toFormat('dd/MM/yyyy HH:mm') } }];\n"
    }
   },
   {
@@ -1606,7 +1612,7 @@
    "type": "n8n-nodes-base.dataTable",
    "typeVersion": 1.1,
    "position": [
-    1248,
+    1696,
     2160
    ],
    "parameters": {
@@ -1705,7 +1711,7 @@
     2480
    ],
    "parameters": {
-    "jsCode": "// 🔒 JÁ ESTÁ NA HORA DE FECHAR? Só fecha o grupo que este fluxo abriu, na hora marcada em fechar_as\nconst TZ = 'America/Sao_Paulo', agora = DateTime.now().setZone(TZ), lida = t => DateTime.fromFormat(t, 'dd/MM/yyyy HH:mm', { zone: TZ }), saida = [];\nconst abertos = $input.all().map(i => i.json).filter(l => l && l.aberto_em && !l.fechado_em && l.fechar_em && l.grupo);\nfor (const l of abertos) {\n  // se o mesmo grupo foi aberto mais de uma vez, vale a última hora marcada\n  const fim = Math.max(...abertos.filter(x => x.grupo === l.grupo).map(x => lida(x.fechar_em).toMillis())), atraso = Math.floor((agora.toMillis() - fim) / 60000);\n  if (atraso >= 0 && atraso < 2880) saida.push({ json: { tipo: 'fechar', linha: l.id, plano: l.plano, grupo: l.grupo, conexao: l.conexao, atraso_min: atraso } });\n}\nreturn saida;\n"
+    "jsCode": "// 🔒 JÁ ESTÁ NA HORA DE FECHAR? Só fecha o grupo que este fluxo abriu, na hora marcada em fechar_as\nconst TZ = 'America/Sao_Paulo', agora = DateTime.now().setZone(TZ), lida = t => DateTime.fromFormat(t, 'dd/MM/yyyy HH:mm', { zone: TZ }), saida = [];\nconst abertos = $input.all().map(i => i.json).filter(l => l && l.aberto_em && !l.fechado_em && l.fechar_em && l.grupo);\nfor (const l of abertos) {\n  // se o mesmo grupo foi aberto mais de uma vez, vale a última hora marcada\n  const fim = Math.max(...abertos.filter(x => x.grupo === l.grupo).map(x => lida(x.fechar_em).toMillis())), atraso = Math.floor((agora.toMillis() - fim) / 60000);\n  // a fila de números de quem abriu. A cada nova tentativa, o próximo vai na frente\n  const fila = String(l.conexao || '').split(/[,;\\n]+/).map(s => s.trim()).filter(Boolean), v = Math.floor(atraso / 30) % (fila.length || 1);\n  if (atraso >= 0 && atraso < 2880) saida.push({ json: { tipo: 'fechar', linha: l.id, plano: l.plano, grupo: l.grupo, conexoes: [...fila.slice(v), ...fila.slice(0, v)].join(', '), atraso_min: atraso } });\n}\nreturn saida;\n"
    }
   },
   {
@@ -1868,9 +1874,70 @@
    ],
    "parameters": {
     "color": 2,
-    "content": "### 🌙 Fechar o grupo na hora\nDe meia em meia hora ele olha no histórico se tem grupo para fechar. Só fecha **o grupo que este fluxo abriu**, na hora de `fechar_as`. Se o WhatsApp estiver fora do ar, continua tentando e avisa você uma vez.\n\nPara fechar antes, feche pelo celular. Na hora marcada ele só confirma.\n\n### 🚨 Aviso quando algo falha\nO n8n chama esta linha sozinho quando o fluxo **publicado** falha. Ela explica o motivo e diz se ele ainda vai tentar de novo.\n\n- **avisar_email** e **avisar_whatsapp**: quem recebe. Vazio: não manda por ali\n- **conexao**: a conexão da Evolution que manda o aviso\n\nPara testar o aviso, execute pelo nó 🚨 **Se o fluxo falhar**.",
+    "content": "### 🌙 Fechar o grupo na hora\nDe meia em meia hora ele olha no histórico se tem grupo para fechar. Só fecha **o grupo que este fluxo abriu**, na hora de `fechar_as`. Se não conseguir, tenta de novo a cada meia hora, trocando de número, e avisa você uma vez.\n\nPara fechar antes, feche pelo celular. Na hora marcada ele só confirma.\n\n### 🚨 Aviso quando algo falha\nO n8n chama esta linha sozinho quando o fluxo **publicado** falha. Ela explica o motivo e diz se ele ainda vai tentar de novo.\n\n- **avisar_email** e **avisar_whatsapp**: quem recebe. Vazio: não manda por ali\n- **conexao**: a conexão da Evolution que manda o aviso\n\nPara testar o aviso, execute pelo nó 🚨 **Se o fluxo falhar**.",
     "height": 480,
     "width": 640
+   }
+  },
+  {
+   "id": "e367b195-3674-4c46-844c-064389ed2e39",
+   "name": "🔎 E pelo outro número?",
+   "type": "n8n-nodes-evolution-api.evolutionApi",
+   "typeVersion": 1,
+   "position": [
+    1696,
+    1648
+   ],
+   "parameters": {
+    "instanceName": "={{ $('📱 Escolher o número').first().json.outro }}",
+    "offset": 200,
+    "operation": "find-messages",
+    "remoteJid": "={{ $('📱 Escolher o número').first().json.destino }}",
+    "resource": "chat-api"
+   },
+   "onError": "continueRegularOutput",
+   "retryOnFail": true,
+   "maxTries": 3,
+   "waitBetweenTries": 5000,
+   "credentials": {
+    "evolutionApi": {
+     "name": "Evolution API"
+    }
+   }
+  },
+  {
+   "id": "9fee9cf9-a0bc-4b6c-a840-91e353931321",
+   "name": "📡 Quem está no ar?",
+   "type": "n8n-nodes-evolution-api.evolutionApi",
+   "typeVersion": 1,
+   "position": [
+    576,
+    2160
+   ],
+   "parameters": {
+    "operation": "fetch-instances"
+   },
+   "onError": "continueRegularOutput",
+   "retryOnFail": true,
+   "maxTries": 3,
+   "waitBetweenTries": 5000,
+   "credentials": {
+    "evolutionApi": {
+     "name": "Evolution API"
+    }
+   }
+  },
+  {
+   "id": "3b868660-27fb-4383-814f-edc35d7f7597",
+   "name": "📱 Escolher quem fecha",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    800,
+    2160
+   ],
+   "parameters": {
+    "jsCode": "// 📱 ESCOLHER QUEM FECHA: o primeiro número da fila que estiver conectado\nconst c = $('📥 Recebe uma cena').first().json, r = $input.first().json || {}, chave = v => String(v ?? '').trim().normalize('NFC').toLowerCase();\nconst lista = (Array.isArray(r.data) ? r.data : [r.data]).filter(Boolean).map(x => x.instance || x), fila = String(c.conexoes || '').split(/[,;\\n]+/).map(s => s.trim()).filter(Boolean);\nconst noAr = n => lista.some(i => chave(i.name || i.instanceName) === chave(n) && (i.connectionStatus || i.status || i.state) === 'open');\nreturn [{ json: { ...c, conexao: fila.find(noAr) || fila[0] || '' } }];\n"
    }
   }
  ],
@@ -2256,7 +2323,7 @@
     ],
     [
      {
-      "node": "🔒 Fechar o grupo",
+      "node": "📡 Quem está no ar?",
       "type": "main",
       "index": 0
      }
@@ -2297,17 +2364,6 @@
     [
      {
       "node": "🔎 Já chegou no grupo?",
-      "type": "main",
-      "index": 0
-     }
-    ]
-   ]
-  },
-  "🔎 Já chegou no grupo?": {
-   "main": [
-    [
-     {
-      "node": "🚦 O que fazer?",
       "type": "main",
       "index": 0
      }
@@ -2497,6 +2553,50 @@
      }
     ]
    ]
+  },
+  "🔎 Já chegou no grupo?": {
+   "main": [
+    [
+     {
+      "node": "🔎 E pelo outro número?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔎 E pelo outro número?": {
+   "main": [
+    [
+     {
+      "node": "🚦 O que fazer?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "📡 Quem está no ar?": {
+   "main": [
+    [
+     {
+      "node": "📱 Escolher quem fecha",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "📱 Escolher quem fecha": {
+   "main": [
+    [
+     {
+      "node": "🔒 Fechar o grupo",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
   }
  },
  "settings": {
@@ -2603,17 +2703,7 @@
     "📡 Números no ar",
     "📱 Escolher o número"
    ],
-   "description": "Usa o primeiro número da lista que estiver conectado."
-  },
-  {
-   "id": "9be4972d-cf3e-44b0-a97a-2666f7b03b22",
-   "name": "Preparar o grupo",
-   "nodeNames": [
-    "👥 Ver o grupo",
-    "🔎 Já chegou no grupo?",
-    "🚦 O que fazer?"
-   ],
-   "description": "Confere se é o grupo certo, se está fechado e se o vídeo já chegou lá."
+   "description": "Segue a ordem de numeros_whatsapp. Quem está fora do ar é pulado e quem já falhou hoje vai para o fim da fila."
   },
   {
    "id": "7c057fbc-1a52-4a64-bb21-1b6cfb2459f6",
@@ -2638,12 +2728,14 @@
    "id": "7a1c1eee-03e7-4647-9c55-d5ed1a075644",
    "name": "Fechar um grupo",
    "nodeNames": [
+    "📡 Quem está no ar?",
+    "📱 Escolher quem fecha",
     "🔒 Fechar o grupo",
     "👥 Ver como ficou",
     "✅ Conferir se fechou",
     "📒 Anotar que fechou"
    ],
-   "description": "Fecha, lê o grupo de novo para ter certeza e anota."
+   "description": "Fecha pelo número que abriu (ou pelo próximo da lista), lê o grupo de novo para ter certeza e anota."
   },
   {
    "id": "63ea8051-bc82-494b-ab81-9223a8d0c81c",
@@ -2665,6 +2757,17 @@
     "📲 Avisar no WhatsApp"
    ],
    "description": "Explica o motivo e diz se ele ainda vai tentar de novo."
+  },
+  {
+   "id": "870bfdb7-0bba-4400-8f0e-586ffd7387f6",
+   "name": "Preparar o grupo",
+   "nodeNames": [
+    "👥 Ver o grupo",
+    "🔎 Já chegou no grupo?",
+    "🔎 E pelo outro número?",
+    "🚦 O que fazer?"
+   ],
+   "description": "Confere se é o grupo certo, se está fechado e, por dois números, se o vídeo já chegou lá."
   }
  ]
 }
