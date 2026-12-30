@@ -809,13 +809,13 @@
    "ref": "ABERTURA",
    "fundo": "telhado",
    "etiqueta": "Resumo da semana 15",
-   "roteiro": "[v:JESUS PARA; a:E CUIDA; =homem@30.martela; =homem2@56,-10.martela; som baque .5; fx poeira] Imagina abrir um *telhado* por causa de um amigo, [cena campo; =jesus@14.oferece:pao; =multidao@68,-10x.85.festa; =menino@33,22.oferece:cesto; !:5 MIL!] cinco pães pra *cinco mil* homens [cena festa; =pai@42.abraca; =filho@58.abracae; fx confete; som festa .4] e uma *festa* pro filho que voltou! [cena festa; =turma@50,-6.acena; *calendario@50,39.5x1.05; g:HOJE O GRUPO ABRE] Tudo isso estava na nossa *leitura*! E, como hoje é sábado, o grupo vai ser *aberto* pra conversa. [turma.festa; ~balao1@18,44x.8; ~balao2@84,42x.8; !:VEM VER!] Vem *relembrar* comigo!"
+   "roteiro": "[v:JESUS PARA; a:E CUIDA; =trabalhador@8,-14x.86.segura:pedra; =homem@25.martela; =irmao3@60,-14x.86.segura:cesto_vazio; =homem2@80.martela; =cacos@42,20x1.1; som baque .5; fx poeira] Imagina abrir um *telhado* por causa de um amigo, [cena campo; =jesus@14.oferece:pao; =multidao@68,-10x.85.festa; =menino@33,22.oferece:cesto; !:5 MIL!] cinco pães pra *cinco mil* homens [cena festa; =pai@42.abraca; =filho@58.abracae; fx confete; som festa .4] e uma *festa* pro filho que voltou! [cena festa; =turma@50,-6.acena; *calendario@50,39.5x1.05; g:HOJE O GRUPO ABRE] Tudo isso estava na nossa *leitura*! E, como hoje é sábado, o grupo vai ser *aberto* pra conversa. [turma.festa; ~balao1@18,44x.8; ~balao2@84,42x.8; !:VEM VER!] Vem *relembrar* comigo!"
   },
   "pergunta": {
    "ref": "PERGUNTA",
    "fundo": "telhado",
    "etiqueta": "Pergunta da semana",
-   "roteiro": "[=homem@30.martela; =homem2@56,-10.martela; fx poeira; som baque .4; v:PENSA COMIGO] Pensa comigo: quatro amigos *quebram* o telhado, [cena casa; =jesus@24; ^esteira@54,8; ^paralitico/esteira; som vupt] só pra deixar um homem na frente de *Jesus*. [jesus.fala; -esteira; paralitico@58.pula; fx confete] E ele sai *andando*! [cena casa; =vovo@20.pensa; =menino_hoje@40.pensa; =mamae@60.pensa; =papai@81.pensa; ~balao2@28,41; ~balao1@74,39; a:E VOCÊ?] Quem já *carregou* você até Jesus?"
+   "roteiro": "[=trabalhador@8,-14x.86.segura:pedra; =homem@25.martela; =irmao3@60,-14x.86.segura:cesto_vazio; =homem2@80.martela; =cacos@42,20x1.1; fx poeira; som baque .4; v:PENSA COMIGO] Pensa comigo: quatro amigos *quebram* o telhado, [cena casa; =jesus@24; ^esteira@54,8; ^paralitico/esteira; som vupt] só pra deixar um homem na frente de *Jesus*. [jesus.fala; -esteira; paralitico@58.pula; fx confete] E ele sai *andando*! [cena casa; =vovo@20.pensa; =menino_hoje@40.pensa; =mamae@60.pensa; =papai@81.pensa; ~balao2@28,41; ~balao1@74,39; a:E VOCÊ?] Quem já *carregou* você até Jesus?"
   },
   "final": "FINAL 2"
  },

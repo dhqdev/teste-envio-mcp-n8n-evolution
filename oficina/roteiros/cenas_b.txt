@@ -2,7 +2,7 @@
 [=jo@50.sentatriste; v:JÓ FICA DOENTE] Jó perde até a *saúde*. [<elifaz@18; >bildade@84; >zofar@70,-34; a:CHEGAM 3 AMIGOS] Aí três amigos vêm de longe visitar ele... [elifaz.sentatriste; bildade.sentatriste; zofar.sentatriste; limpa; !:SHHHH...; b:7 DIAS E 7 NOITES] e ficam *sete dias e sete noites* sentados no chão, sem dizer *uma palavra*!
 
 # Jó 19 | 3 | ruinas
-[=jo@36.sentatriste; =amigos_jo@78,-10.aponta; v:SÓ ACUSAÇÃO] Os amigos *acusam* Jó, e até os parentes se afastam. [-amigos_jo>; jo.chora; limpa; a:SOZINHO] Ele se sente *sozinho*. [jo@50.cima; limpa; g:MAS EU SEI!; fx luz jo; fala jo:O meu Redentor vive!] E é bem aí que Jó diz: eu *sei* que o meu Redentor *vive*!
+[=jo@36.sentatriste; =amigos_jo@74,-10x.88.aponta; v:SÓ ACUSAÇÃO] Os amigos *acusam* Jó, e até os parentes se afastam. [-amigos_jo>; jo.chora; limpa; a:SOZINHO] Ele se sente *sozinho*. [jo@50.cima; limpa; g:MAS EU SEI!; fx luz jo; fala jo:O meu Redentor vive!] E é bem aí que Jó diz: eu *sei* que o meu Redentor *vive*!
 
 # Jó 38 | 3 | noite
 [=jo@50.susto; fx vento; fx raio; v:DEUS RESPONDE] Do meio da *tempestade*, Deus responde Jó. E com *perguntas*! [cena cosmos; *planeta@50,42x1.3; *interroga@82,35x.8; b:ONDE VOCÊ ESTAVA?] Onde você estava quando eu criei a *terra*? [cena noite; fx estrelas; =jo@22.cima; >leoa@52x.9; ~corvo@80,52x1.1; *interroga@42,38x.8; !:E AÍ, JÓ?] Você amarra as *estrelas*? Dá comida pra leoa e pro *corvo*?

@@ -56,7 +56,7 @@ Os fluxos foram limpos: não têm senhas, chaves, telefones nem códigos de grup
 ## Licenças
 
 - **Músicas**: [FreePD](https://freepd.com), domínio público (CC0)
-- **Efeitos sonoros**: gravações CC0 do [FSD50K](https://zenodo.org/record/4060432) e outros efeitos livres; baque, tic, vupt, boing e passos foram feitos por código
+- **Efeitos sonoros**: gravações do [FSD50K](https://zenodo.org/record/4060432) e efeitos do [SFXMint](https://sfxmint.com), todos CC0; baque, tic, vupt, boing e passos foram feitos por código
 - **Letra**: [Baloo 2](https://github.com/EkType/Baloo2), licença OFL
 - **Gravação do áudio no navegador**: [Mediabunny](https://github.com/Vanilagy/mediabunny) (MPL 2.0), com partes do FFmpeg (LGPL)
 

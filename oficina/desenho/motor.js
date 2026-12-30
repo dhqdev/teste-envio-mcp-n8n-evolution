@@ -144,6 +144,7 @@ const Papel = (() => {
     cajado: t => ({ E: [-45, -69, 7], D: [56, -108, 5], item: [56, -108, 0], ex: 'feliz' }),
     cajadoalto: t => ({ E: [-58, -126, 4], D: [60, -186 + S(t, 5, 3), 0], item: [60, -186 + S(t, 5, 3), 6], cab: -3, ex: 'serio', cima: 1 }),
     martela: t => { const q = (t * 1.9) % 1, a = q < .55 ? mix(-8, -76, sua(q / .55)) : mix(-76, 34, entra((q - .55) / .2)); return { E: [-42, -80, 10], D: [50 + sen(a / 57) * 16, -128 + cos(a / 57) * -34 + 22, 4], item: [50 + sen(a / 57) * 16, -128 + cos(a / 57) * -34 + 22, a + 38], inc: q > .55 && q < .85 ? 5 : 0, ex: 'feliz', olha: 1 }; },
+    martelag: t => { const q = (t * 1.9) % 1, a = q < .55 ? sua(q / .55) : 1 - entra((q - .55) / .2), y = mix(-150, -184, lim(a)); return { E: [-46, -78, 8], D: [47, y, 0], item: [47, y, mix(12, -26, lim(a))], inc: q > .55 && q < .85 ? 3 : 0, ex: 'feliz' }; }, // em grupo: bate acima da cabeça, para não acertar o vizinho
     espada: t => ({ E: [-50, -92, 14], D: [62, -168 + S(t, 4, 4), 2], item: [62, -168 + S(t, 4, 4), 14 + S(t, 4, 5)], inc: 2, ex: 'serio' }),
     escreve: t => ({ E: [-30, -74, 12], D: [14 + S(t, 9, 7), -84 + S(t, 17, 2), 14], ke: 2, kd: 2, item2: ['rolo', 0, -78], item: [14 + S(t, 9, 7), -86 + S(t, 17, 2), 12], cab: 8, ex: 'feliz', olha: .3 }),
     le: t => ({ E: [-24, -88, 14], D: [24, -88, 14], ke: 2, kd: 2, item: [0, -92, 0], cab: 5 + S(t, 1.8, 2), ex: 'feliz', baixo: 1 }),
@@ -170,7 +171,7 @@ const Papel = (() => {
     pega: t => ({ E: [30, -46 + S(t, 3, 5), 6], D: [48, -44 + S(t, 3, 5), 6], ke: 1, kd: 1, inc: 13, cab: 8, ex: 'feliz', olha: 1 })
   };
   // item que cada posição usa quando o roteiro não diz outro
-  const ITEMPADRAO = { cajado: 'cajado', cajadoalto: 'cajado', martela: 'martelo', espada: 'espada', escreve: 'pena', le: 'rolo', toca: 'harpa', sopra: 'trombeta', gira: 'funda', come: 'paozinho', bebe: 'copo', bate: 'cajado', rema: 'remo', oferece: 'pao' };
+  const ITEMPADRAO = { cajado: 'cajado', cajadoalto: 'cajado', martela: 'martelo', martelag: 'martelo', espada: 'espada', escreve: 'pena', le: 'rolo', toca: 'harpa', sopra: 'trombeta', gira: 'funda', come: 'paozinho', bebe: 'copo', bate: 'cajado', rema: 'remo', oferece: 'pao' };
   const OCIO = ['g2', 'parado', 'g1', 'g4', 'parado', 'g3', 'g5', 'g6', 'parado']; const ocio = (s, sem) => { if (s.pose !== 'parado' || s.anda || s.item || s.host || s.ex === 'triste' || s.ex === 'dorme') return s; const u = s.up - 1.35 - sem % 1 * .9; if (u < 0) return s; const d = 1.5, i = Math.floor(u / d), o = Math.floor(sem * 7.3) % OCIO.length, q = k => k < 0 ? 'parado' : OCIO[(k + o) % OCIO.length]; return { ...s, pa: q(i - 1), pose: q(i), up: u - i * d }; };
   const EMOTE = { susto: '!', pensa: '?', dorme: 'z', bravo: '#', briga: '#', confuso: '?' };
 
@@ -447,7 +448,7 @@ const Papel = (() => {
   }
 
   // ---------- grupos de gente ----------
-  function fazGrupo(nome, id, e) { const D = GRUPO[nome], r = sorteio(hash(nome) + 3), L = D.gente.map((n, i) => ({ b: fazGente(id + i, receita(GENTE[n] || n), e * (D.esc || .82)), x: D.pos ? D.pos[i][0] : (i - (D.gente.length - 1) / 2) * (D.passo || 58), y: D.pos ? D.pos[i][1] : (i % 2 ? -26 : 0), f: r() * 5 })); L.sort((a, b) => a.y - b.y); const larg = max(...L.map(q => abs(q.x))) * 2 + 80; return { tipo: 'grupo', alt: 190, larg, itensDe: D.item, topo: () => 200, desenha(x, s) { for (const q of L) { x.save(); x.translate(q.x, q.y); x.scale(D.esc || .82, D.esc || .82); q.b.desenha(x, { ...ocio(s, q.f), T: s.T + q.f, fase: s.fase + q.f, item: s.item || D.item || null, olha: s.olha }); x.restore(); } } }; }
+  function fazGrupo(nome, id, e) { const D = GRUPO[nome], r = sorteio(hash(nome) + 3), L = D.gente.map((n, i) => ({ b: fazGente(id + i, receita(GENTE[n] || n), e * (D.esc || .82)), x: D.pos ? D.pos[i][0] : (i - (D.gente.length - 1) / 2) * (D.passo || 58), y: D.pos ? D.pos[i][1] : (i % 2 ? -26 : 0), f: r() * 5 })); L.sort((a, b) => a.y - b.y); const larg = max(...L.map(q => abs(q.x))) * 2 + 80; return { tipo: 'grupo', alt: 190, larg, itensDe: D.item, topo: () => 200, desenha(x, s) { for (const q of L) { x.save(); x.translate(q.x, q.y); x.scale(D.esc || .82, D.esc || .82); q.b.desenha(x, { ...ocio(s.pose === 'martela' ? { ...s, pose: 'martelag' } : s, q.f), T: s.T + q.f, fase: s.fase + q.f, item: s.item || D.item || null, olha: s.olha }); x.restore(); } } }; }
 
   // ---------- fundo ----------
   function fazFundo(nome, sem) {
@@ -498,6 +499,7 @@ const Papel = (() => {
 
   // ---------- prepara a cena inteira (com a página anterior, para a troca de folha) ----------
   async function prepara(C) {
+    semente = (hash(C.ref) & 65535) || 1; // a mesma cena sai sempre com a mesma textura de papel (também quando é a página que está saindo)
     const t0 = performance.now(), [c, x] = nova(W, H, { alpha: false, willReadFrequently: true }); x.imageSmoothingQuality = 'medium'; if (C.audio) C.voz = await abreVoz(C.audio);
     const cena = montaCena(C, x); let ant = null; if (C.anterior) { const A = { ...C.anterior, ultima: false }, p = montaCena(A, x), [k, y] = nova(W, H); p.quadro(y, p.DUR - 1 / FPS); ant = k; }
     const [cN, xN] = nova(W, H, { willReadFrequently: true }); const TR = .4, quadro = t => { if (ant && t < TR) { cena.quadro(xN, t); x.setTransform(1, 0, 0, 1, 0, 0); x.drawImage(ant, 0, 0); cena.folhaEntra(x, t / TR, y => y.drawImage(cN, 0, 0)); } else cena.quadro(x, t); };

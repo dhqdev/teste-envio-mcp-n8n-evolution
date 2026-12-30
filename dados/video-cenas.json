@@ -179,7 +179,7 @@
   "peso": 3,
   "fundo": "ruinas",
   "etiqueta": "Jó 19",
-  "roteiro": "[=jo@36.sentatriste; =amigos_jo@78,-10.aponta; v:SÓ ACUSAÇÃO] Os amigos *acusam* Jó, e até os parentes se afastam. [-amigos_jo>; jo.chora; limpa; a:SOZINHO] Ele se sente *sozinho*. [jo@50.cima; limpa; g:MAS EU SEI!; fx luz jo; fala jo:O meu Redentor vive!] E é bem aí que Jó diz: eu *sei* que o meu Redentor *vive*!"
+  "roteiro": "[=jo@36.sentatriste; =amigos_jo@74,-10x.88.aponta; v:SÓ ACUSAÇÃO] Os amigos *acusam* Jó, e até os parentes se afastam. [-amigos_jo>; jo.chora; limpa; a:SOZINHO] Ele se sente *sozinho*. [jo@50.cima; limpa; g:MAS EU SEI!; fx luz jo; fala jo:O meu Redentor vive!] E é bem aí que Jó diz: eu *sei* que o meu Redentor *vive*!"
  },
  {
   "ref": "Jó 38",
@@ -620,7 +620,7 @@
   "peso": 1,
   "fundo": "palacio",
   "etiqueta": "2 Crônicas 10",
-  "roteiro": "[=trono@50,-24; =roboao/trono.trono; <povo@16,14x.8.triste; v:DEIXA MAIS LEVE!] O povo pede pro novo rei: deixa o nosso *peso* mais leve! [-povo<; <anciaos@20x.9.mostra; limpa; a:OS MAIS VELHOS: SIM] Os mais velhos dizem: *atende*. [>corredores@80x.9.cruza; b:OS AMIGOS: NÃO] Os amigos dizem: aperta *mais*! [roboao.bravo; anciaos.triste; corredores.festa; som trovao .5; limpa; !:RACHOU!] Ele ouve os *amigos*... e o reino se divide em *dois*."
+  "roteiro": "[=trono@50,-24; =roboao/trono.trono; <povo@16,14x.8.triste; v:DEIXA MAIS LEVE!] O povo pede pro novo rei: deixa o nosso *peso* mais leve! [-povo<; <anciaos@20x.9.mostra; limpa; a:OS MAIS VELHOS: SIM] Os mais velhos dizem: *atende*. [>corredores@77x.84.cruza; b:OS AMIGOS: NÃO] Os amigos dizem: aperta *mais*! [roboao.bravo; anciaos.triste; corredores.festa; som trovao .5; limpa; !:RACHOU!] Ele ouve os *amigos*... e o reino se divide em *dois*."
  },
  {
   "ref": "2Cr 14",
@@ -1292,7 +1292,7 @@
   "peso": 3,
   "fundo": "casa",
   "etiqueta": "Marcos 2",
-  "roteiro": "[=multidao@50,-14x.9; =jesus@20; v:NÃO CABE MAIS NINGUÉM] A casa está tão *cheia* que não passa nem na porta. [cena telhado; =homem@24.martela; =homem2@44,-10.martela; som baque .5; fx poeira; a:PELO TELHADO!] Quatro amigos abrem um *buraco* no telhado! [cena casa; =jesus@24.susto; =povo@84,-14x.8.susto; ^esteira@54,8; ^paralitico/esteira; som vupt; limpa; !:DESCE!] E *descem* o amigo na esteira, bem na frente de Jesus! [jesus.fala; -esteira; paralitico@54.pula; povo.festa; fx confete; limpa; g:LEVANTOU E ANDOU!] Ele *perdoa* e diz: levanta! E o homem sai *andando*!"
+  "roteiro": "[=multidao@50,-14x.9; =jesus@20; v:NÃO CABE MAIS NINGUÉM] A casa está tão *cheia* que não passa nem na porta. [cena telhado; =trabalhador@8,-14x.86.segura:pedra; =homem@25.martela; =irmao3@60,-14x.86.segura:cesto_vazio; =homem2@80.martela; =cacos@42,20x1.1; som baque .5; fx poeira; a:PELO TELHADO!] Quatro amigos abrem um *buraco* no telhado! [cena casa; =jesus@24.susto; =povo@84,-14x.8.susto; ^esteira@54,8; ^paralitico/esteira; som vupt; limpa; !:DESCE!] E *descem* o amigo na esteira, bem na frente de Jesus! [jesus.fala; -esteira; paralitico@54.pula; povo.festa; fx confete; limpa; g:LEVANTOU E ANDOU!] Ele *perdoa* e diz: levanta! E o homem sai *andando*!"
  },
  {
   "ref": "Mc 4",
