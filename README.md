@@ -3,9 +3,7 @@
 Este repositório guarda duas coisas:
 
 1. **Os fluxos do n8n** que enviam a leitura bíblica diária (arte, texto e áudio) para dois grupos de WhatsApp: um lê na ordem cronológica, o outro na ordem alfabética.
-2. **O vídeo da semana**: um fluxo separado que, todo sábado, cria um desenho animado de papel recortado contando o que cada grupo leu, avisa que o grupo vai abrir para a conversa e termina com uma pergunta.
-
-O vídeo ainda **não é enviado para os grupos**. Ele fica pronto numa pasta do Google Drive. No botão de teste, ele também pode chegar no WhatsApp de uma pessoa só.
+2. **O vídeo da semana**: um fluxo separado que, todo sábado, cria um desenho animado de papel recortado contando o que cada grupo leu, abre o grupo para a conversa, manda o vídeo lá e fecha o grupo no fim do dia.
 
 ![Semana 1 do plano cronológico](mapa/semanas/cronologica-01.webp)
 
@@ -38,11 +36,21 @@ O fluxo `fluxos/3-video-da-semana.json` não usa inteligência artificial para d
 3. O Browserless (um navegador no servidor) desenha quadro por quadro e grava o pedaço de vídeo
 4. A trilha mistura voz, música e efeitos
 5. Tudo é colado num MP4, guardado no Google Drive e anotado numa tabela do n8n
-6. Às 10h10 ele confere de novo e só refaz o que tiver faltado
 
-No **▶️ Testar agora** há mais um passo: se `testar_whatsapp` tiver o número de uma pessoa, ele mostra "digitando" e manda o vídeo com a legenda só para ela. Não aceita código de grupo, e aos sábados esse passo não roda.
+## Como o vídeo chega nos grupos
 
-**Memória:** filma uma cena por vez e solta tudo no fim de cada cena. Num teste com os dois vídeos, que levou 10 minutos, o Browserless passou de 0,5 GB (parado) para 0,8 a 0,9 GB (filmando), com pico de 1,03 GB, dentro de um limite de uns 1,5 GB. O processador fica quase no máximo enquanto filma, então vale escolher um horário longe de outras tarefas.
+1. Antes de mandar, ele lê o grupo e confere: é o grupo do plano certo? O número que manda é administrador? O vídeo desta semana já está lá?
+2. Se só os administradores falam, ele **abre o grupo** para todos. Se já estiver aberto, não mexe
+3. Mostra "digitando" e manda o vídeo com a legenda, que traz a pergunta por escrito e até que horas o grupo fica aberto
+4. **Às 9h e às 10h10** ele confere. Se o WhatsApp estava fora do ar, pega o vídeo pronto no Drive e manda. Nunca repete um vídeo que já chegou
+5. **Às 20h** fecha o grupo que ele mesmo abriu. Se não conseguir, continua tentando de meia em meia hora
+6. Se algo falhar, uma pessoa recebe o motivo por e-mail e por WhatsApp
+
+Um plano com problema não atrapalha o outro. A hora de fechar, os grupos e quem recebe o aviso ficam nos nós ⚙️.
+
+**Para testar sem mandar nos grupos**, use o **▶️ Testar agora**: o vídeo vai só para o número de `testar_whatsapp`, e código de grupo não é aceito. **Para ensaiar um sábado em outro dia**, escreva a data em `fingir_sabado` e execute pelo nó ⏰. Nesse caso ele abre e manda de verdade nos grupos configurados.
+
+**Memória:** filma uma cena por vez e solta tudo no fim de cada cena. Num teste com os dois vídeos, que levou 10 minutos, o Browserless passou de 0,5 GB (parado) para 0,8 a 0,9 GB (filmando), com pico de 1,03 GB, dentro de um limite de uns 1,5 GB. Enquanto filma, usa quase um núcleo inteiro do processador, então vale escolher um horário longe de outras tarefas.
 
 **Custo:** nenhum serviço pago. A voz, o navegador e o n8n rodam no próprio servidor.
 
@@ -50,11 +58,13 @@ No **▶️ Testar agora** há mais um passo: se `testar_whatsapp` tiver o núme
 
 Os fluxos foram limpos: não têm senhas, chaves, telefones nem códigos de grupo. Depois de importar o `3-video-da-semana.json`:
 
-1. Escolha a sua credencial do Google Drive no nó **☁️ Guardar no Drive**, a do Browserless nos nós **🎥 Filmar** e **🎧 Mixar** e a da Evolution API nos nós **📡 Números no ar** e **📤 Enviar vídeo + legenda**
-2. No nó **⚙️ Ajustes**, coloque o código da sua pasta do Drive em `pasta_videos` e o endereço do gerador de voz em `tts_url`
-3. Crie uma tabela de dados para o histórico, com as colunas usadas no nó **📒 Anotar no histórico**, e escolha essa tabela nos dois nós 📒
-4. Para receber o teste no WhatsApp, coloque em `testar_whatsapp` o número com DDD e em `numeros_whatsapp` o nome da sua conexão na Evolution. Para não mandar nada, deixe `testar_whatsapp` vazio
-5. Clique em **▶️ Testar agora**
+1. Instale o nó da comunidade `n8n-nodes-evolution-api` e escolha as suas credenciais: Google Drive (nós ☁️ e ⬇️ Pegar no Drive), Browserless (🎥 e 🎧), Evolution API (📡, 👥, 🔎, 🔓, 📤, 🔒 e 📲 Avisar) e Gmail (📧)
+2. Crie uma tabela de dados para o histórico e escolha essa tabela em todos os nós 📒. As colunas são:
+   - **texto**: `quando`, `sabado`, `plano`, `titulo`, `arquivo`, `link`, `cenas`, `cenas_que_faltaram`, `grupo`, `conexao`, `aberto_em`, `fechar_em`, `fechado_em`, `enviado_em`, `enviado_por`, `mensagem_id`, `erro_envio`
+   - **número**: `semana`, `duracao_s`, `tamanho_mb`, `minutos_para_fazer`, `memoria_mb`
+3. No nó **⚙️ Ajustes**, preencha `pasta_videos`, `tts_url`, `numeros_whatsapp` (o nome da sua conexão na Evolution, que precisa ser administradora dos grupos), `grupo_cronologica` e `grupo_alfabetica`
+4. No nó **⚙️ Quem recebe o aviso**, preencha o e-mail, o número e a conexão
+5. Coloque o seu número em `testar_whatsapp` e clique em **▶️ Testar agora**. Quando estiver tudo certo, publique o fluxo
 
 ## Licenças
 

@@ -57,10 +57,10 @@ A lista completa de personagens, bichos, objetos, cenários, poses, efeitos e so
 | `ve.js` | Mostra vários quadros de uma cena: `node ve.js saida.jpg 6 "Gn 28,c2A,a5P"` |
 | `testa.js` | Mostra os desenhos: `node testa.js folha saida.jpg "davi,golias"` |
 | `simula.js` | Faz o vídeo inteiro neste computador, com os mesmos códigos do n8n: `node simula.js cronologica 1 saida.mp4` |
-| `testa_envio.js` | Confere as 52 legendas e o envio de teste sem mandar nada: `node testa_envio.js` |
+| `testa_fluxo.js` | Roda o fluxo inteiro de mentira, sem mandar nada: o semestre todo, dia por dia, e o que acontece quando o WhatsApp, o Drive ou uma cena falha: `node testa_fluxo.js` |
 | `vocab.js` | Atualiza a lista de nomes |
 | `nos/` | Os códigos dos nós do fluxo no n8n |
 | `desenho/` | O motor e todos os desenhos |
 | `sons/` | Os efeitos sonoros e o misturador da trilha |
 
-Para rodar é preciso ter Node com o Playwright e Python 3.
+Para rodar é preciso ter Node com o Playwright e o Luxon, e Python 3.
