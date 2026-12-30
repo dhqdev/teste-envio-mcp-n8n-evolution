@@ -1,5 +1,7 @@
 # Leitura Bíblica no WhatsApp: fluxos do n8n e vídeo da semana
 
+> **Não apague, não renomeie e não deixe privado este repositório.** Todo sábado o fluxo do vídeo baixa daqui os roteiros, os desenhos, os sons e as músicas. Sem ele, o vídeo não é criado.
+
 Este repositório guarda duas coisas:
 
 1. **Os fluxos do n8n** que enviam a leitura bíblica diária (arte, texto e áudio) para dois grupos de WhatsApp: um lê na ordem cronológica, o outro na ordem alfabética.
