@@ -1,0 +1,101 @@
+# At 2 | 3 | sala
+[=discipulos@50.ora; v:TODOS JUNTOS] Eles estavam *juntos*, esperando... [fx vento; som vento .8; discipulos.susto; limpa; !:VUUUSH!] quando vem um barulho de *vento* forte! [*chama@30,46x.7; *chama#2@44,43x.7; *chama#3@58,46x.7; *chama#4@71,44x.7; fx luz; limpa; a:LÍNGUAS DE FOGO] E línguas de *fogo* pousam em cada um! [cena jerusalem; =pedro@18.fala; =multidao@66x.88.susto; limpa; b:CADA UM NA SUA LÍNGUA] Todo mundo ouve no seu próprio *idioma*! [multidao.festa; fx confete; limpa; g:3 MIL NUM DIA!] E, num dia só, *três mil* pessoas são batizadas!
+
+# At 8 | 3 | deserto
+[=carruagem@66,-6; =etiope/carruagem.le; =cavalo@92,-6x.8; <filipe@14.corre; v:LENDO NA ESTRADA] Um *etíope* importante vai lendo Isaías na carruagem, e Filipe corre pra alcançar! [fala filipe:Você entende?; etiope.confuso; limpa; a:COMO VOU ENTENDER?] Você *entende* o que lê? Como, se ninguém me *explica*? [filipe@34.fala; fx luz; limpa; b:ELE FALA DE JESUS] Filipe sobe e fala de *Jesus*. [cena rio; =etiope@56.festa; =filipe@32.festa; fx ondas; fx bolhas; g:OLHA A ÁGUA!] Olha, *água*! O que me impede de ser batizado? *Nada*!
+
+# At 9 | 3 | deserto
+[<saulo@50.bravo; v:SAULO PERSEGUIA] *Saulo* caçava os cristãos, e ia pra Damasco prender mais gente. [fx luz; fx brilhos; saulo.caido; som trovao .8; limpa; !:CLARÃO!; a:POR QUE ME PERSEGUE?] De repente, uma *luz*! Ele cai: Saulo, por que você me *persegue*? [cena casa; =saulo@50.triste; <ananias@78.susto; limpa; b:3 DIAS SEM VER] Três dias *cego*, sem comer. [ananias@64.abencoa; saulo.festa; fx brilhos saulo; som brilho; limpa; g:IRMÃO SAULO!] Aí Ananias ora, ele volta a *ver*... e começa a pregar!
+
+# At 12 | 2 | prisao
+[=pedro@50,16.dorme; =soldado@20; =soldado#2!@82; =corrente@50,14; v:DORMINDO PRESO] Pedro, preso entre dois *guardas*... dorme! [_anjo@64,-20; fx luz; pedro.susto; soldado.dorme; soldado#2.dorme; -corrente; som tic .9; limpa; !:LEVANTA!] Um *anjo* acorda ele, as correntes caem, a porta abre *sozinha*! [cena casa_noite; =moca@40.susto; =porta@72,-8; limpa; a:TOC, TOC!; b:É O PEDRO!] Ele bate na casa dos amigos, e a menina *Rode* fica tão feliz... [moca.corre; moca@14; limpa; g:ESQUECEU DE ABRIR!] que sai correndo e *esquece* de abrir a porta!
+
+# At 16 | 3 | prisao
+[=paulo@36.louvor; =silas@62.louvor; fx notas; v:CANTANDO NA PRISÃO] Presos, machucados, meia-noite... e *cantando*! [fx treme; fx poeira; paulo.susto; silas.susto; som trovao .9; limpa; !:TERREMOTO!] De repente, um *terremoto*! As portas abrem, as correntes caem! [>carcereiro@86.medo; paulo.fala; fx -treme; fala paulo:Estamos todos aqui!; limpa; a:NINGUÉM FUGIU] O carcereiro se *desespera*... mas ninguém fugiu! [cena casa; =carcereiro@50.festa; =familia@78x.85.festa; =paulo@18.festa; fx coracoes; g:ELE E A FAMÍLIA!] E, naquela noite, ele e a *família* toda são batizados.
+
+# At 27 | 2 | tempestade
+[=barco@50,20x1.5; =paulo/barco.0.fala; =marinheiro/barco.1.medo; fx chuva; fx raio; fx vento; som trovao .7; v:14 DIAS DE TEMPESTADE] *Catorze* dias de tempestade, sem ver sol nem *estrela*. [paulo.festa; marinheiro.confuso; limpa; a:CORAGEM!] E Paulo: *coragem*! Um anjo me disse que ninguém vai *morrer*! [cena praia; =marinheiro@28.festa; =paulo@50.festa; =soldado@74.festa; =barco@88,-60x.7; fx ondas; som baque; limpa; !:CRÁS!] O navio se *arrebenta*... [fx confete; g:276 SALVOS!] e os *duzentos e setenta e seis* chegam vivos na praia!
+
+# At 28 | 2 | praia
+[=paulo@40.pega; =fogueira@62,10; >serpente@84; v:UMA COBRA!] Na praia, Paulo pega lenha pro fogo, e uma *cobra* gruda na mão dele! [paulo.balanca; serpente@120; fx fogo fogueira; som vupt; limpa; !:NEM LIGOU!] Ele *sacode* no fogo, e nada acontece. [cena aldeia; =paulo@34.abencoa; =idoso@62.festa; fx brilhos idoso; limpa; a:E CURA O POVO] Depois *cura* os doentes da ilha. [cena roma; =paulo@34.fala; =povo@70x.9; g:CHEGOU EM ROMA!] E, preso em *Roma*, continua falando de Jesus, sem ninguém impedir!
+
+# Rm 8 | 3 | campo
+[=homem@50.pensa; *interroga@50,37x.9; v:QUEM NOS SEPARA?] O que consegue *separar* a gente do amor de Deus? [-interroga; lista:MORTE?/VIDA?/ANJOS?/O FUTURO?/O FUNDO DO MAR?] A *morte*? A vida? Um anjo? O *futuro*? O lugar mais alto? O mais *fundo*? [homem.cima; limpa; !:NADA!] *Nada*! [*coracao@50,34x1.8; fx coracoes; fx luz; homem.festa; limpa; g:NADA NOS SEPARA] Nada, em toda a criação, separa a gente do *amor* de Deus!
+
+# Rm 12 | 2 | oficina
+[=barro@50x1.2; =homem@24; v:NÃO ENTRE NA FORMA] Paulo pede: não entre na *forma* deste mundo. [-barro; ~borboleta@56,42x1.6; fx brilhos; homem.susto; som brilho; limpa; a:TRANSFORMADO!] Deixe Deus *transformar* o seu jeito de pensar! [cena aldeia; =homem@30.festa; =mulher@50.festa; =homem2@72.chora; fx confete; limpa; b:RIR COM QUEM RI] Fique alegre com quem está *alegre*, [homem.triste; mulher.chora; fx -confete; limpa; b:CHORAR COM QUEM CHORA] chore com quem *chora*... [homem.oferece:pao; homem2.feliz; mulher.feliz; limpa; g:VENÇA O MAL COM O BEM] e vença o mal fazendo o *bem*!
+
+# 1Co 9 | 2 | estadio
+[=corredores@40.corre; >atleta@76.corre; som povo .5; v:TODO MUNDO CORRE] Num *estádio*, todo mundo corre, mas só um ganha o *prêmio*. [corredores.cansado; atleta.festa; *louros@76,40; fx confete; limpa; a:COROA DE FOLHAS] A coroa deles era de *folha*: murchava! [cena campo; =paulo@34.fala; *coroa@66,8x1.6; fx brilhos coroa; limpa; g:ESSA NÃO MURCHA!] A nossa *não* murcha! [paulo.corre; b:CORRA PRA GANHAR] Por isso Paulo diz: *corra* de um jeito que você ganhe!
+
+# 1Co 12 | 2 | papel
+[~mao@30,42x1.2; ~pe@70,50x1.2; v:O PÉ RECLAMOU] Imagina o *pé* dizendo: eu não sou mão, não sou do *corpo*! [~olho@30,58x1.1; ~orelha@70,34x1.1; limpa; a:SE TUDO FOSSE OLHO...] E se o corpo inteiro fosse *olho*? Como ia ouvir? [olho.fala; limpa; b:NÃO PRECISO DE VOCÊ?] O olho não pode dizer pra *mão*: não preciso de você! [cena campo; =povo@50.festa; fx coracoes; g:UM CORPO SÓ!] São *muitas* partes, e um corpo *só*!
+
+# 1Co 13 | 3 | jardim
+[=musico@22.sopra; ~sino@70,40x1.2; som sino .7; v:SEM AMOR, É BARULHO] Se eu falar a língua dos *anjos*, mas não tiver amor, sou só *barulho*. [cena casa; =homem@32.abraca; =mulher@48.abracae; fx coracoes; lista:PACIENTE/BONDOSO/SEM INVEJA/SEM ORGULHO; item+] O amor é *paciente*, [item+] é bondoso, [item+] não tem *inveja*, [item+] não se acha. [cena jardim; *coracao@50,36x1.8; fx luz; fx coracoes; =familia@50.festa; g:O AMOR NUNCA ACABA] Tudo *sofre*, tudo crê, tudo espera. O amor *nunca* acaba!
+
+# 1Co 15 | 3 | trevas
+[=tumulo@50; fx raio; v:E SE...?] E se Jesus *não* tivesse ressuscitado? Paulo diz: a nossa fé seria *inútil*! [cena manha; =tumulo@72; tumulo.abre; =jesus_vivo@36.festa; fx luz; limpa; a:MAS ELE VIVE!] Mas ele *ressuscitou*! E mais de *quinhentas* pessoas viram. [cena campo; =paulo@18.fala; *semente@40,10x2.6; limpa; b:COMO A SEMENTE] É como a semente: [*broto@60,8x2.6] entra na *terra*, [*trigo@82,4x1.7; paulo.mostra] e nasce outra coisa! [som trombeta .7; paulo.festa; fx brilhos; limpa; g:CADÊ A SUA VITÓRIA?; !:MORTE?] Ó *morte*, cadê a sua vitória?
+
+# 2Co 4 | 2 | oficina
+[=vaso_barro@50x1.9; =mulher@20.confuso; v:VASO DE BARRO] Alguém guarda um *tesouro* num vaso de barro? [fx luz vaso_barro; fx brilhos vaso_barro; *moedas@50,-215x1.1; mulher.susto; som brilho; limpa; a:TESOURO ALI DENTRO!] Deus *guarda*! O vaso é a gente. [-vaso_barro; -moedas; -mulher<; _paulo@50.cansado; fx vento; limpa; b:APERTADO, NÃO ESMAGADO] Apertado, mas não *esmagado*. [paulo.caido; som baque .6; b:CAÍDO, NÃO DESTRUÍDO] Derrubado... mas não *destruído*! [paulo.pula; fx luz; limpa; g:NOVO A CADA DIA] Por fora, a gente gasta. Por dentro, fica *novo* a cada dia!
+
+# Gl 5 | 2 | jardim
+[=arvore_fruto@50,-14x1.5; =menina@22; v:O FRUTO DO ESPÍRITO] O Espírito dá *fruto*. Quer ver? [menina.festa; lista:AMOR/ALEGRIA/PAZ/PACIÊNCIA/BONDADE; item+] Amor, [item+] *alegria*, [item+] paz, [item+; item+] paciência, *bondade*... [limpa; lista:FIDELIDADE/MANSIDÃO/DOMÍNIO PRÓPRIO; item+; >menino@80.festa] *fidelidade*, [item+] mansidão [item+] e domínio *próprio*! [fx brilhos arvore_fruto; fx confete; limpa; g:CONTRA ISSO NÃO TEM LEI] E contra isso, diz Paulo, não tem *lei* nenhuma!
+
+# Ef 6 | 3 | batalha
+[=homem@34; v:VISTA A ARMADURA!] Paulo olha um soldado e *imagina* a armadura de Deus: [*capacete@66,-150x1; som pop; a:CAPACETE: SALVAÇÃO] *capacete* da salvação, [*armadura@66,-40x1; som pop; limpa; b:COURAÇA: JUSTIÇA] *couraça* da justiça, [*escudo@88,10x1.1; som pop; limpa; g:ESCUDO: FÉ] escudo da *fé*, [*espada@48,10x1.2; som vupt; limpa; y:ESPADA: PALAVRA] e a *espada*, que é a palavra de Deus! [-homem; -capacete; -armadura; -escudo; -espada; *soldado@50.espada; fx brilhos soldado; limpa; !:PRONTO!; g:E ORE SEMPRE!] Pra ficar *firme*. E, em todo tempo, *orar*!
+
+# Fp 4 | 3 | prisao
+[=paulo@50.escreve; v:ESCRITO NA CADEIA] Adivinha de onde Paulo escreve? Da *cadeia*! [paulo.festa; fx confete; limpa; !:ALEGREM-SE!] E ele diz: *alegrem-se* sempre! [paulo.ora; limpa; a:NÃO FIQUE ANSIOSO] Não fiquem *ansiosos*: contem tudo pra Deus... [~pomba@72,38; fx luz; limpa; g:E A PAZ DE DEUS VEM] e a *paz* dele guarda o coração. [paulo.fala; limpa; y:COM FOME OU FARTO] Com fome ou de barriga *cheia*, tudo posso naquele que me dá *força*!
+
+# 1Ts 5 | 2 | noite
+[=ladrao@80.anda:saco; =homem@36.dorme; v:COMO LADRÃO À NOITE] O dia do Senhor vem *de surpresa*, como ladrão de noite. [-ladrao>; homem.susto; fx luz homem; limpa; a:FILHOS DA LUZ] Então fiquem *acordados*: vocês são filhos da *luz*! [cena manha; =homem@34.festa; lista:ALEGREM-SE SEMPRE/OREM SEM PARAR/AGRADEÇAM POR TUDO; item+] E tem três ordens curtinhas: *alegrem-se* sempre, [item+; homem.ora] *orem* sem parar, [item+; homem.louvor; fx coracoes] e *agradeçam* em tudo!
+
+# 1Tm 4 | 2 | igreja
+[=timoteo@50.medo; =idoso@22.cruza; =idosa@80.cruza; v:MUITO NOVO?] Timóteo era *jovem*, e tinha gente mais velha na igreja... [timoteo.festa; idoso.feliz; idosa.feliz; fx luz timoteo; limpa; a:NINGUÉM TE DESPREZE] E Paulo: ninguém despreze você por ser *novo*! [lista:NO QUE FALA/NO QUE FAZ/NO AMOR/NA FÉ/NA PUREZA; item+] Seja *exemplo*: no que fala, [item+] no que faz, [item+] no *amor*, [item+; item+] na fé, na pureza. [cena estadio; =atleta@50.corre; g:TREINE!; b:PRA SER FIEL A DEUS] Exercício faz bem. *Treinar* a fé, mais ainda!
+
+# 1Tm 6 | 2 | casa
+[^bebe@50,4x1.7; v:CHEGOU SEM NADA] A gente chega no mundo com o quê? *Nada*! [-bebe; _idoso@50.feliz; limpa; a:E VAI SEM NADA] E leva o quê? *Nada*! [-idoso; <rico@40.carrega:saco; ^moedas@70,6x1.4; limpa; b:AMOR AO DINHEIRO] O problema é o *amor* ao dinheiro: raiz de todo tipo de mal. [moedas.treme; rico.medo; som baque .6; limpa; !:CUIDADO!] Quem corre atrás dele se *machuca*. [rico.oferece:pao; >pobre@74.festa; -moedas; fx coracoes; limpa; g:RICO EM FAZER O BEM] Seja rico em fazer o *bem*!
+
+# 2Tm 1 | 2 | casa
+[=loide@24; =eunice@48; =timoteo_menino@70; fx coracoes; v:AVÓ, MÃE E FILHO] A fé de Timóteo começou em *casa*: com a avó e a mãe. [cena prisao; =paulo_velho@50.escreve; limpa; a:CARTA DA PRISÃO] Agora Paulo, preso, escreve pra ele: [cena casa; =timoteo@36.le:carta; =fogueira@74,6; fx fogo fogueira; limpa; b:REACENDA O FOGO!] *reacenda* o dom de Deus! [timoteo.festa; limpa; lista:PODER/AMOR/EQUILÍBRIO] Deus não deu espírito de *medo*, [item+] mas de poder, [item+] de *amor* [item+] e de equilíbrio.
+
+# 2Tm 4 | 2 | prisao
+[=paulo_velho@50.escreve; v:A ÚLTIMA CARTA] A última *carta* de Paulo. Ele está preso, com *frio*, quase sozinho. [paulo_velho.fala; *manto@22,8; *rolo@78,4; limpa; a:TRAGA A MINHA CAPA] E pede: traz a minha *capa*... e os meus *livros*! [cena estadio; =paulo_velho@50.festa; fx confete; limpa; b:LUTEI, CORRI, GUARDEI] E faz a conta: *combati* o bom combate, terminei a *corrida*, guardei a *fé*. [^coroa@74,-20x1.3; fx luz; fx brilhos coroa; g:A COROA ESTÁ PRONTA] Agora a *coroa* me espera!
+
+# Fm 1 | 2 | roma
+[=paulo@30.escreve; =onesimo@62.triste; v:O ESCRAVO QUE FUGIU] Onésimo *fugiu* do patrão. Aí conhece Paulo, na prisão, e vira *cristão*. [onesimo.anda:carta; limpa; a:VOLTE COM ESTA CARTA] Paulo manda ele de volta, com uma *carta*: [cena casa; =filemom@74.le:carta; =onesimo@38.medo; limpa; b:NÃO MAIS ESCRAVO] receba ele não como escravo... mas como *irmão*! [filemom@54.abracae; onesimo.abraca; fx coracoes; limpa; g:IRMÃO QUERIDO!; !:EU PAGO!] E, se ele te *deve* alguma coisa, põe na minha *conta*!
+
+# Hb 11 | 3 | papel
+[=noe@14.pensa; v:A FÉ É CERTEZA] *Fé* é ter certeza do que a gente ainda não *vê*. [noe.martela; *arca@18,-318x.42; som pop; limpa; a:NOÉ CONSTRUIU] *Noé* fez um barco sem ver a chuva. [_abraao@37.cima; *tenda@40,-318x.62; som pop; limpa; g:ABRAÃO SAIU] *Abraão* saiu sem saber pra onde. [_moises@60.cajadoalto; *coroa@66,-340x.8; som pop; limpa; b:MOISÉS LARGOU TUDO] *Moisés* largou o palácio. [_raabe@84.festa; *janela_corda@88,-318x.42; fx confete; limpa; y:A GALERIA DA FÉ] Raabe, *Davi*, Samuel... e a lista não acaba!
+
+# Hb 12 | 2 | estadio
+[<atleta@30.carrega:saco; =multidao@74,-60x.75.festa; som povo .6; v:LARGUE O PESO!] Imagina correr carregando *peso*. Não dá! *Larga*! [atleta.corre; atleta@44; *saco@14,14; !:ZUM!; limpa; a:OLHANDO PRA JESUS] Corra com paciência, de *olho* em Jesus. [multidao.festa; fx confete; limpa; b:A TORCIDA!] E olha a *torcida* em volta: uma nuvem de gente que já correu com *fé*! [cena montes; =homem@50.festa; fx luz; g:REINO QUE NÃO BALANÇA] E o prêmio é um *reino* que nada consegue balançar!
+
+# Tg 3 | 2 | campo
+[=cavalo@50x1.35; =moco/cavalo; v:UM FREIO PEQUENO] Um freio *pequeno* vira um cavalo inteiro. [cena mar; =barco@50,20x1.5; =marinheiro/barco.0.festa; ~passaro@84,38; limpa; a:UM LEME PEQUENO] Um leme pequeno vira um *navio*. [cena floresta; *brasa@50,6x1.4; fx fogo; fx incendio; som fogo .9; limpa; !:PEGOU FOGO!] Uma *faísca*, e queima a floresta toda! [cena casa; ~boca@50,42x1.8; g:A LÍNGUA!; b:ABENÇOA E FERE] Assim é a *língua*: pequenininha, mas dela sai bênção... e sai *maldição*.
+
+# 1Pe 5 | 2 | campo
+[=homem@36.sentatriste; *saco@36,-196x1.1; v:PESO DEMAIS] Está *carregando* preocupação demais? [homem.lanca; -saco>; som vupt; fx luz; limpa; a:JOGA PRA ELE!] *Joga* tudo em Deus... [*coracao@36,38x1.2; homem.festa; fx coracoes; limpa; g:ELE CUIDA DE VOCÊ] porque ele *cuida* de você! [cena noite; =homem@28.medo; >leao@74.bravo; som trovao .4; limpa; !:RAAAWR!; b:FIQUE ALERTA] E fica *esperto*: o inimigo ronda igual *leão*, procurando quem devorar. [homem.cruza; leao@120; fx luz homem; limpa; y:FIRME NA FÉ] Resista, *firme* na fé!
+
+# 1Jo 4 | 3 | casa
+[*coracao@50,34x1.8; =joao_velho@50.fala; fx coracoes; v:DEUS É AMOR] João, já velhinho, resume em *três* palavras: Deus é *amor*. [joao_velho.cima; fx luz; limpa; a:ELE AMOU PRIMEIRO] A gente *ama* porque ele amou *primeiro*! [cena trevas; =homem@50.medo; limpa; b:E O MEDO?] E o *medo*? [cena manha; =homem@50.festa; fx luz; fx coracoes; limpa; g:O AMOR EXPULSA O MEDO] O amor de verdade *expulsa* o medo! [>homem2@72.abracae; homem@56.abraca; y:AME O SEU IRMÃO] E quem ama a Deus ama também o *irmão*.
+
+# Ap 1 | 3 | praia
+[=joao_velho@50.pensa; v:PRESO NUMA ILHA] João está *preso* numa ilha chamada Patmos. [joao_velho.susto; som trombeta .8; fx notas; limpa; !:TROMBETA!] Atrás dele, uma voz forte como *trombeta*! [cena ceu; =jesus_rei@50,-30; =candelabro@16,6x.75; =candelabro#2@84,6x.75; =joao_velho@26,16.adora; fx luz; limpa; a:ROSTO COMO O SOL] Ele se vira: é *Jesus*, com o rosto brilhando como o *sol*! [joao_velho.feliz; fala jesus_rei:Não tenha medo!; limpa; g:ESTOU VIVO PRA SEMPRE] Eu estive *morto*, mas agora estou vivo pra *sempre*!
+
+# Ap 3 | 2 | casa_noite
+[=porta@60,-6x1.1; =mesa@22,14x.8; =homem@22,-14; v:TOC, TOC, TOC!; som baque .5] Tem alguém batendo na *porta*. [homem.susto; limpa; a:QUEM SERÁ?] É *Jesus*! E ele não arromba: ele *bate*. [homem@42.fala; b:SE ALGUÉM OUVIR...] Se alguém ouvir a minha voz e *abrir*... [porta.abre; _jesus@66,8.festa; fx luz; homem.festa; limpa; g:EU ENTRO!] eu *entro*! [cena casa; =mesa_farta@50,18x1.2; =jesus@26.come; =homem@76.festa; fx coracoes; y:E JANTAMOS JUNTOS] E a gente janta *junto*!
+
+# Ap 5 | 3 | trono
+[=joao_velho@20.chora; =livro_selado@50,-20x1.4; v:QUEM PODE ABRIR?] Um livro com *sete* selos, e ninguém pode *abrir*. João chora... [_anjo@80.aponta; joao_velho.susto; fala anjo:Não chore!; limpa; a:O LEÃO DE JUDÁ] Não *chore*! O *Leão* de Judá venceu! [-livro_selado; *cordeiro@50,-6x1.6; fx luz; som brilho; limpa; !:UM CORDEIRO?!] João olha, e quem está lá? Um *cordeiro*! [*anjos@50,-250x.9; joao_velho.louvor; fx notas; fx estrelas; limpa; g:DIGNO É O CORDEIRO!] E milhões de anjos *cantam*: digno é o Cordeiro!
+
+# Ap 12 | 2 | ceu
+[=dragao@74; v:GUERRA NO CÉU] João vê uma *guerra* no céu: um dragão *enorme*... [<miguel@24.espada; som baque .8; limpa; a:MIGUEL E OS ANJOS] contra *Miguel* e os anjos dele! [dragao@78,190; fx treme; fx raio; som trovao .9; miguel.festa; limpa; !:CAIU!] O dragão *perde* e é jogado pra terra! [*anjos@68x.9.festa; fx confete; som trombeta .6; limpa; g:ELES VENCERAM!; b:PELO CORDEIRO] E uma voz grita: agora chegou a *salvação*! Eles venceram pelo sangue do *Cordeiro*.
+
+# Ap 19 | 2 | ceu
+[=multidao@50.festa; fx notas; som coro .6; v:ALELUIA!] Uma multidão canta, forte como *trovão*: aleluia! [cena festa; =noiva@50.festa; =mesa_farta@50,26x1.2; fx coracoes; limpa; a:A FESTA DO CASAMENTO] É o *casamento* do Cordeiro, e a noiva já está *pronta*. [cena ceu; <cavalo_branco@50x1.4; <jesus_rei/cavalo_branco; fx luz; som trombeta .7; limpa; g:FIEL E VERDADEIRO] Aí o céu abre: um *cavalo branco*, e quem monta se chama *Fiel* e Verdadeiro! [fx brilhos; limpa; y:REI DOS REIS] *Rei* dos reis e Senhor dos senhores!
+
+# Ap 21 | 3 | ceu
+[=joao_velho@16.cima; fx luz; v:TUDO NOVO!] João vê um *novo* céu e uma nova *terra*. [cena nova_jerusalem; =joao_velho@16.susto; fx brilhos; limpa; a:RUA DE OURO] A cidade desce, com portas de *pérola* e rua de *ouro*! [=povo@62.chora; limpa; b:DEUS ENXUGA CADA LÁGRIMA] E Deus *enxuga* cada lágrima. [povo.festa; joao_velho.festa; fx confete; lista:SEM MORTE/SEM CHORO/SEM DOR; item+] Não tem mais *morte*, [item+] nem choro, [item+] nem *dor*. [fx coracoes; limpa; g:EU FAÇO NOVAS; b:TODAS AS COISAS] Eu faço *novas* todas as coisas!

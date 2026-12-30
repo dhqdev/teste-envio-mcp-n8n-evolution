@@ -1,0 +1,71 @@
+# Mt 2 | 3 | belem
+[<mago1@20; <mago2@36,-14; <camelo@62,-20x.85; *estrela_belem@74,22; v:SEGUINDO A ESTRELA] Uns *sábios* viajam de muito longe, seguindo uma *estrela*! [cena palacio; =herodes@50.medo; fala herodes:Outro rei?!; limpa; a:HERODES FICA AGITADO] O rei Herodes se *assusta*: outro rei?! [cena casa; =maria@74; =jesus_menino@60,14x.7; =mago1@16.joelho; =mago2@30,-14.joelho; =mago3@42,8.joelho; fx brilhos; b:OURO, INCENSO E MIRRA] Eles se ajoelham pro *menino* e dão ouro, *incenso* e mirra. [mago1.dorme; mago2.dorme; mago3.dorme; fx estrelas; limpa; g:POR OUTRO CAMINHO] E, avisados num sonho, voltam por *outro* caminho!
+
+# Mt 7 | 3 | campo
+[=construtor@22.martela; =rocha@66,12x1.2; =casa/rocha; v:CASA NA ROCHA] Dois homens, duas *casas*. Um constrói na *rocha*... [cena praia; =homem@26.martela; =casa3@66,-6; a:CASA NA AREIA] o outro, na *areia*. [cena tempestade*; =casa3@66,-6; =homem@26.susto; fx chuva; fx vento; fx raio; som trovao .7; limpa; !:TEMPESTADE!] Aí vem a *chuva*, o rio, o vento... [-casa3; fx poeira; som baque .9; homem.caido; limpa; !:CAIU!] e a da areia *cai*! [cena campo; =rocha@66,12x1.2; =casa/rocha; =construtor@22.festa; g:OUVIR E FAZER] Quem ouve e *faz* o que Jesus diz é como a casa na rocha.
+
+# Mt 14 | 3 | tempestade
+[=barco@78,-6x1.1; =andre/barco.0.medo; =joao/barco.1.medo; <jesus@16; fx vento; v:ANDANDO NA ÁGUA?!] De madrugada, um *barco* no meio das ondas, e Jesus vem andando... em cima da *água*! [_pedro@42; fala pedro:Me manda ir até aí!; limpa; a:PEDRO FOI!] Pedro pede pra ir. E ele *anda*! [pedro.susto; pedro@42,56; fx ondas; som ondas .7; limpa; !:OLHOU PRO VENTO!] Mas olha pro vento, fica com medo... e *afunda*! [jesus@30.oferece; pedro@44,8.feliz; fx -vento; limpa; g:JESUS SEGUROU] Na hora, Jesus *segura* a mão dele.
+
+# Mt 19 | 2 | aldeia
+[=jesus@50.abencoa; <criancas@22x.85.festa; >discipulos@82x.8.bravo; v:DEIXEM VIR!] Os discípulos queriam barrar as *crianças*. E Jesus: *deixem* vir! [cena mercado; =jesus@30.fala; >rico@68; *moedas@86,12; a:O JOVEM RICO] Aí um jovem *rico* pergunta: o que me falta? [rico.triste; limpa; b:VENDA, DÊ, E VENHA] Venda tudo, dê aos pobres, e me *siga*! [rico@120; >camelo@76x.9; *anel@44,60; limpa; g:CAMELO NA AGULHA?!] Ele vai embora triste... era mais fácil um *camelo* passar numa agulha!
+
+# Mt 21 | 3 | jerusalem
+[<jumento@40; <jesus/jumento.acena; =povo@80x.85.festa; fx folhas; v:HOSANA!] Jesus entra em Jerusalém num *jumentinho*, e o povo joga capas e ramos: *hosana*! [cena templo; =jesus@30.empurra+bravo; =mesa@62,10; =moedas@62,-44; =pomba@80,40; som baque .8; fx poeira; a:VIROU AS MESAS!] No templo, ele *vira* as mesas dos vendedores! [jesus.fala; -mesa; limpa; b:CASA DE ORAÇÃO] Aqui é casa de *oração*! [<bartimeu@58.festa; >criancas@84x.8.festa; fx coracoes; limpa; g:E CUROU ALI MESMO] E ali mesmo ele *cura* os cegos, e as crianças cantam.
+
+# Mt 26 | 3 | sala
+[=mesa@50,18x1.4; =jesus@50,-10.oferece:pao; =pedro@22,-6; =joao@36,-14; =andre@64,-14; =tome@80,-6; v:A ÚLTIMA CEIA] Na última *ceia*, Jesus parte o pão: isto é o meu *corpo*. [pedro.fala; fala pedro:Eu nunca vou te negar!; limpa; a:PEDRO PROMETE] Pedro jura que *nunca* vai negar ele. [cena noite; =oliveira@86,-30x1.2; =jesus@26.ora; =pedro@62.dorme; =joao@80,-16.dorme; limpa; b:SEJA COMO TU QUERES] No jardim, Jesus ora, *angustiado*, e os amigos dormem. [cena belem; =pedro@46.chora; =galo@78x1.3; som pop; !:COCORICÓ!; g:3 VEZES] E, antes do galo cantar, Pedro nega ele *três* vezes.
+
+# Mt 27 | 3 | calvario
+[v:ESCURO AO MEIO-DIA] Meio-dia, [fx noite; som trovao .5] e a terra fica *escura*, por três horas. [fx -noite; fx treme; fx raio; som trovao .8; limpa; a:A TERRA TREMEU] Jesus dá um grito e *morre*. A terra treme... [cena templo; =cortina_azul@36,-580x1.2; =cortina_azul#2@64,-580x1.2; fx treme; cortina_azul@12; cortina_azul#2@88; fx luz; limpa; b:O VÉU RASGOU] e o véu do templo *rasga* de cima até embaixo! [cena calvario; =centuriao@50.susto; fala centuriao:Era o Filho de Deus!; g:ELE ERA O FILHO DE DEUS] E o soldado diz: ele era mesmo o *Filho de Deus*!
+
+# Mt 28 | 3 | manha
+[=tumulo@66; <madalena@22.triste; <mulher@36,-12.triste; v:DOMINGO CEDINHO] Domingo bem *cedo*, as mulheres vão ver o túmulo... [fx treme; tumulo.abre; _anjo@84; som baque .8; madalena.susto; mulher.susto; limpa; !:TREMEU!; a:A PEDRA ROLOU] e a terra *treme*! Um anjo rola a pedra e diz: ele não está aqui! [fala anjo:Ele ressuscitou!; fx luz; madalena.festa; mulher.festa; limpa; g:ELE VIVE!] Ele *ressuscitou*! [cena montes; =jesus_vivo@22.abencoa; =discipulos@68x.9; b:ESTOU COM VOCÊS] E depois Jesus promete: eu estou com vocês *todos* os dias!
+
+# Mc 2 | 3 | casa
+[=multidao@50,-14x.9; =jesus@20; v:NÃO CABE MAIS NINGUÉM] A casa está tão *cheia* que não passa nem na porta. [cena telhado; =homem@24.martela; =homem2@44,-10.martela; som baque .5; fx poeira; a:PELO TELHADO!] Quatro amigos abrem um *buraco* no telhado! [cena casa; =jesus@24.susto; =povo@84,-14x.8.susto; ^esteira@54,8; ^paralitico/esteira; som vupt; limpa; !:DESCE!] E *descem* o amigo na esteira, bem na frente de Jesus! [jesus.fala; -esteira; paralitico@54.pula; povo.festa; fx confete; limpa; g:LEVANTOU E ANDOU!] Ele *perdoa* e diz: levanta! E o homem sai *andando*!
+
+# Mc 4 | 3 | campo
+[<semeador@24.anda:semente; ~passaro@40,50; v:SAIU PRA SEMEAR] O semeador joga a *semente*. No caminho, o *passarinho* come. [=pedra@44,10x1.2; *broto@44,-30x1; limpa; a:NA PEDRA, SECA] Na *pedra*, seca. [*cacto@60; *broto#2@60,14; limpa; b:NO ESPINHO, SUFOCA] No *espinho*, sufoca. [*trigo@76,6x1.2; *trigo#2@88,-8x1.2; fx brilhos trigo; limpa; g:TERRA BOA: 100X!] E em terra *boa*... dá até cem vezes mais! [cena tempestade; =barco@50,20x1.5; =jesus/barco.1.dorme; =pedro/barco.0.susto; fx chuva; fx raio; limpa; y:E NA TEMPESTADE?] E, no mesmo dia, numa *tempestade*, Jesus dormia no barco!
+
+# Mc 6 | 3 | campo
+[=multidao@70,-10x.85; =jesus@14; v:5 MIL COM FOME] *Cinco mil* homens com fome, no meio do nada. [_menino@33,22.oferece:cesto; limpa; a:5 PÃES, 2 PEIXES] E só cinco *pães* e dois peixes! [jesus.oferece:pao; fx luz; limpa; b:ELE AGRADECE] Jesus olha pro céu, *agradece*, parte o pão... [multidao.festa; *cesto@30,30; *cesto#2@50,36; *cesto#3@70,30; *peixe@84,62x.8; fx confete; limpa; g:SOBROU!; !:12 CESTOS!] e todo mundo come, até não *aguentar* mais! E ainda sobram *doze* cestos!
+
+# Mc 16 | 3 | manha
+[<madalena@13; <mulher@29,-12; =tumulo@76; v:QUEM TIRA A PEDRA?] As mulheres vão pro *túmulo* preocupadas: quem vai tirar aquela pedra *enorme*? [tumulo.abre; madalena.susto; mulher.susto; som baque .6; limpa; !:JÁ ABRIU!] Chegam lá... e ela já está *aberta*! [_anjo@51,14x.95; fala anjo:Ele não está aqui!; fx luz; limpa; a:ELE RESSUSCITOU!] Ele *ressuscitou*! Vão contar pros discípulos... [madalena.corre; anjo.fala; limpa; g:E PRO PEDRO!] e pro *Pedro*. Aquele, que tinha negado ele!
+
+# Lc 1 | 3 | casa
+[=maria@34.susto; ^anjo@70; fx luz; v:O ANJO GABRIEL] O anjo *Gabriel* aparece pra Maria: não tenha *medo*! [fala anjo:O nome dele será Jesus!; maria.confuso; limpa; a:UM BEBÊ?!] Você vai ter um *filho*, o Filho do Altíssimo! Como, se eu nem casei? [maria.ora; fx brilhos maria; limpa; g:NADA É IMPOSSÍVEL] Pra Deus, *nada* é impossível. [cena aldeia; =isabel@62.festa; <maria@36.festa; fx coracoes; b:O BEBÊ PULOU!] E, quando ela visita Isabel, o bebê *pula* na barriga!
+
+# Lc 2 | 3 | estabulo
+[=maria@34.feliz; =jose_nt@68; =berco@50,10; =bebe/berco; =boi@88,-16x.8; =jumento@12,-16x.8; v:SEM LUGAR PRA ELES] Sem lugar na hospedaria, Jesus nasce, e o berço é uma *manjedoura*. [cena noite; =pastores@34.medo; =ovelha@80; ^anjo@66,-110.voa; fx luz; limpa; a:NÃO TENHAM MEDO!] Lá no campo, um *anjo* aparece pros pastores: nasceu o *Salvador*! [*anjos@50,-250x.8; -anjo; pastores.festa; fx estrelas; fx notas; limpa; y:GLÓRIA A DEUS!] E o céu se enche de anjos *cantando*! [cena estabulo; =berco@50,10; =bebe/berco; =maria@68; =pastores@24x.85.joelho; fx coracoes; g:FORAM CORRENDO!] Eles vão *correndo* e encontram o bebê.
+
+# Lc 10 | 3 | estrada
+[=viajante@50.caido; <sacerdote@14; v:MACHUCADO NA ESTRADA] Um homem *machucado*, caído na estrada. Passa um *sacerdote*... [sacerdote@120; <escriba@14; limpa; a:PASSOU DIRETO!] e vai embora! Passa um levita... *também*! [-escriba>; <samaritano@32.susto; <jumento@12,-20x.85; limpa; !:PAROU!; b:UM SAMARITANO!] Aí vem quem ninguém esperava: um *samaritano*. E ele para! [samaritano@38.oferece:jarro; viajante.senta; fx coracoes; limpa; g:CUIDOU E PAGOU TUDO] Cuida, *leva* no jumento, paga a hospedagem! Qual dos três foi o *próximo*?
+
+# Lc 15 | 3 | campo
+[=pai@24.triste; =filho@52.fala; v:PEGOU TUDO E FOI] O filho pega a *herança*, [filho.anda:saco; filho@122] vai embora e gasta tudo. [cena campo_seco; =filho@40.triste; =porco@64; =porco#2@82,-12; limpa; a:COM FOME, COM OS PORCOS] Acaba cuidando de *porco*, com fome... [filho.pensa; b:VOU VOLTAR!] e resolve *voltar*! [cena estrada; =filho@74.triste; <pai@52.corre; !:O PAI CORREU!] Ele ainda estava *longe*, e o pai sai correndo e abraça! [cena festa; =pai@36.abraca; =filho@52.abracae; fx confete; fx notas; g:ESTAVA PERDIDO!] Festa! O meu filho estava *perdido*, e foi achado!
+
+# Lc 19 | 3 | aldeia
+[=sicomoro@66; =zaqueu/sicomoro.acena; =multidao@28x.75; v:EM CIMA DA ÁRVORE!] Zaqueu, rico e *baixinho*, sobe numa *árvore* só pra ver Jesus! [-multidao<; <jesus@34.cima; fala jesus:Desce daí, Zaqueu!; zaqueu.susto; limpa; !:EU?!; a:HOJE, NA SUA CASA] Jesus olha pra cima: *desce*! Hoje eu vou na sua *casa*! [cena casa; =mesa@50,18; =jesus@28; =zaqueu@72.oferece:saco; *moedas@50,-40; limpa; g:METADE PROS POBRES!; b:E DEVOLVO 4X] E ele muda na *hora*: dou *metade* pros pobres, e devolvo quatro vezes o que peguei!
+
+# Jo 3 | 3 | casa_noite
+[=jesus@70; <nicodemos@30.cochicha; =lampada@50,8; v:VISITA DE NOITE] Nicodemos, um mestre, vai falar com Jesus de *noite*. [jesus.fala; nicodemos.confuso; *interroga@30,38x.8; limpa; a:NASCER DE NOVO?] Você precisa nascer de *novo*. *Voltar* pra barriga da mãe?! [-interroga; fx vento; limpa; b:COMO O VENTO] É como o *vento*: você ouve, mas não vê de onde vem. [*coracao@50,36x1.3; fx coracoes; nicodemos.feliz; limpa; g:DEUS AMOU O MUNDO] Deus *amou* tanto o mundo que deu o seu *Filho*.
+
+# Jo 4 | 3 | campo_seco
+[=poco@50; =jesus@24.cansado; >samaritana@76.anda:jarro; v:ME DÁ ÁGUA?] No calor do meio-dia, Jesus pede *água* pra uma samaritana. [samaritana.susto; fala samaritana:Você, falando comigo?; limpa; a:ELES NEM SE FALAVAM] Judeu e samaritano nem se *falavam*! [jesus.fala; ~gota@50,40x1.3; fx brilhos; limpa; g:ÁGUA VIVA!] E ele: eu tenho uma *água* que mata a sede pra *sempre*. [cena aldeia; =samaritana@28.corre; =povo@70.susto; fala samaritana:Venham ver!; b:LARGOU O JARRO!] Ela larga o *jarro* e corre: *venham* ver!
+
+# Jo 9 | 2 | aldeia
+[=bartimeu@56.triste; =jesus@30; v:CEGO DE NASCENÇA] Um homem *cego* desde que nasceu. E Jesus? Faz *lama* com saliva... [jesus@42.lava; *lama@50,24x.5; som pop; limpa; !:LAMA NO OLHO?!] e passa nos *olhos* dele! [cena rio; =bartimeu@50.lava; fx ondas; a:VAI LAVAR!] Vai lá e *lava*. [bartimeu.festa; fx brilhos bartimeu; fx luz; som brilho; limpa; g:EU VEJO!] E ele volta *enxergando*! [cena templo; =bartimeu@30.fala; =anciaos@74x.88.bravo; b:EU ERA CEGO, E VEJO] Os líderes brigam, e ele só diz: eu era *cego*, e agora eu *vejo*!
+
+# Jo 11 | 3 | cemiterio
+[=tumulo@70; =marta@20.chora; =maria@34,-12.chora; >jesus@50; v:4 DIAS DEPOIS] Lázaro *morreu* há quatro dias. Jesus chega... [jesus.chora; limpa; a:JESUS CHOROU] e *chora*. [jesus.fala; tumulo.abre; som baque .7; marta.susto; limpa; !:TIREM A PEDRA!] Aí ele manda tirar a *pedra*: Lázaro, vem pra *fora*! [_lazaro@72,12.festa; fx luz; marta.festa; maria.festa; som brilho; limpa; g:ELE SAIU!] E o morto *sai* andando! [b:A RESSURREIÇÃO E A VIDA] Eu sou a *ressurreição* e a vida, disse Jesus.
+
+# Jo 13 | 2 | sala
+[=pedro@60.senta; =joao@78,-12; =bacia@46,10; =jesus@30.lava; v:LAVANDO PÉS?!] Quem lavava os *pés* era o empregado da casa. E quem se abaixa com a bacia? *Jesus*! [pedro.susto; fala pedro:Os meus, não!; limpa; a:PEDRO NÃO QUER] Pedro não *deixa*! [jesus.fala; pedro.pensa; limpa; b:SE EU NÃO LAVAR...] Se eu não lavar, você não tem *parte* comigo. [pedro.festa; fala pedro:Então a cabeça também!; joao.festa; fx bolhas; limpa; g:FAÇAM IGUAL!] E ele: eu dei o *exemplo*. Façam *igual*!
+
+# Jo 20 | 3 | jardim
+[=madalena@34.chora; =tumulo@78,-20; tumulo.abre; <jesus_vivo@60; v:POR QUE VOCÊ CHORA?] Maria Madalena *chora*, e acha que está falando com o *jardineiro*... [fala jesus_vivo:Maria!; madalena.susto; fx luz; limpa; !:É ELE!] até ele dizer o *nome* dela! [cena sala; =discipulos@26x.85.feliz; =tome@56.cruza; limpa; a:TOMÉ SÓ ACREDITA VENDO] Já Tomé diz: só acredito *vendo*! [_jesus_vivo@80.mostra; tome.susto; fx luz; limpa; b:OITO DIAS DEPOIS...] Oito dias depois, Jesus *aparece*: põe o dedo aqui! [tome.joelho; fala tome:Senhor meu, e Deus meu!; g:MEU SENHOR E MEU DEUS] E Tomé: meu *Senhor* e meu Deus!
+
+# Jo 21 | 2 | praia
+[=barquinho@66,30x1.3; =pedro/barquinho.0.triste; =joao/barquinho.1.triste; <jesus_vivo@18; v:NENHUM PEIXE] A noite toda pescando, e *nada*. Da praia, alguém grita: joga do *outro* lado! [*rede_cheia@50,22; ~peixe@40,60; ~peixe2@84,58; pedro.susto; joao.festa; som ondas .6; limpa; !:153 PEIXES!] *Cento e cinquenta e três* peixes! [cena praia; =jesus_vivo@28; =pedro@60; =fogueira@44,14; *peixe@44,66x.7; limpa; a:CAFÉ DA MANHÃ NA PRAIA] Jesus fez até o *café da manhã*! [fala jesus_vivo:Você me ama?; pedro.triste; limpa; b:3 VEZES] E pergunta pra Pedro, *três vezes*: você me ama? [pedro.festa; =ovelha@82; fx coracoes; g:CUIDE DAS OVELHAS] Então *cuida* das minhas ovelhas.

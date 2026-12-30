@@ -693,6 +693,951 @@
   "roteiro": "[=hama@26.festa; =assuero@76; v:QUEM MERECE HONRA?] O rei quer homenagear alguém, e Hamã pensa: só pode ser *eu*! Sugere roupa real, *cavalo*, desfile... [assuero.fala; fala assuero:Faça isso com o Mardoqueu!; hama.susto; som boing; !:O QUÊ?!] Só que a homenagem é pro *Mardoqueu*! [cena aldeia; <cavalo_branco@60; <mardoqueu#2/cavalo_branco.acena; <hama@84.triste; g:HAMÃ PUXOU O CAVALO; fx confete] E é o próprio Hamã quem *puxa* o cavalo dele pela cidade!"
  },
  {
+  "ref": "Sl 1",
+  "peso": 2,
+  "fundo": "rio",
+  "etiqueta": "Salmo 1",
+  "roteiro": "[*broto@34,-6x2.2; _homem@72; v:NA BEIRA DO RIO] Imagina uma *árvore* plantada na beira do rio. [-broto; *arvore_fruto@34,-14x1.4; fx brilhos arvore_fruto; som vupt; limpa; a:FRUTO NA HORA CERTA] Dá *fruto* na hora certa, e a folha nem murcha! [homem.le; b:DE DIA E DE NOITE] Assim é quem pensa na palavra de Deus dia e *noite*. [fx vento; fx folhas; limpa; y:O MAU? VIRA PALHA] E o mau? É *palha*: o vento leva."
+ },
+ {
+  "ref": "Sl 8",
+  "peso": 2,
+  "fundo": "noite",
+  "etiqueta": "Salmo 8",
+  "roteiro": "[=davi@30.cima; fx estrelas; v:QUEM SOU EU?] Davi olha pro céu: a *lua*, as estrelas... [*planeta@18,31x.42; *planeta#2@52,36x.26; davi.confuso; limpa; a:TÃO PEQUENO!] e pergunta: se tu fizeste tudo *isso*, quem sou eu pra você lembrar de mim? [davi.carrega:coroa; <ovelha@56; >boi@80,-8; ~passaro@62,44; fx brilhos davi; limpa; g:COROADO DE HONRA] Mas Deus dá *honra* pra gente, e deixa tudo nas nossas mãos: ovelha, boi, *passarinho*!"
+ },
+ {
+  "ref": "Sl 19",
+  "peso": 2,
+  "fundo": "campo",
+  "etiqueta": "Salmo 19",
+  "roteiro": "[*sol@22,34x1.2; =davi@50.cima; v:O CÉU FALA!] O céu *fala*... sem dizer uma palavra! [sol@84,30; ~nuvem@30,30; limpa; a:O SOL CORRE!] O *sol* sai feliz, como um atleta, e corre de uma ponta à outra. [davi@34.mostra:rolo; *mel@62,2x1.2; ~abelha@76,52; limpa; b:MAIS DOCE QUE MEL] E a palavra de Deus? É mais *doce* que o mel, [*bau@86,2x.9; fx brilhos bau; g:MELHOR QUE OURO] e vale mais que muito *ouro*!"
+ },
+ {
+  "ref": "Sl 23",
+  "peso": 3,
+  "fundo": "campo",
+  "etiqueta": "Salmo 23",
+  "roteiro": "[=pastor1@22.cajado; =ovelha@46; =cordeiro@62,12; =ovelha2@80,-8; v:O MEU PASTOR] Davi, que cuidava de ovelhas, se imagina uma *ovelha*: o Senhor é o meu *pastor*! [cena rio; =pastor1@24.cajado; =ovelha@50,14; =cordeiro@68,10; a:ÁGUA TRANQUILA] Me leva pra água *tranquila*... [cena trevas; =pastor1@30.cajadoalto; =ovelha@56; b:NO VALE ESCURO] e, no vale *escuro*, não tenho medo: tu estás comigo! [cena campo; =mesa_farta@56,16x1.2; =davi@22.festa; fx brilhos; g:MESA PRONTA!] Ainda prepara uma *mesa*, com o copo transbordando!"
+ },
+ {
+  "ref": "Sl 27",
+  "peso": 2,
+  "fundo": "noite",
+  "etiqueta": "Salmo 27",
+  "roteiro": "[=davi@50.medo; *lampada@66,6x1.2; davi.feliz; fx luz; v:MINHA LUZ] O Senhor é a minha *luz*: vou ter medo de quem? [<filisteus@14,-10x.8.bravo; >filisteus#2@88,-10x.8.bravo; davi.cruza; limpa; a:CERCADO? SEM MEDO!] Nem se um *exército* me cercar! [cena jerusalem; =davi@50.ora; b:SÓ UM PEDIDO] Só um *pedido*: morar na casa do Senhor todo dia. [davi.louvor; fx coracoes; g:ELE ME ACOLHE] E, se até pai e mãe me deixarem, ele me *acolhe*!"
+ },
+ {
+  "ref": "Sl 40",
+  "peso": 2,
+  "fundo": "cisterna",
+  "etiqueta": "Salmo 40",
+  "roteiro": "[=davi@50.triste; =lama@50,22x1.1; v:NO FUNDO DO POÇO] Imagina cair num *poço*, com o pé atolado na lama... [davi.cima; a:ESPEROU] Davi *esperou*, com paciência. [cena montes; =rocha@50x1.3; =davi/rocha.festa; fx poeira rocha; som boing; g:PÉ NA ROCHA!] E Deus tirou ele de lá, e pôs os pés dele numa *rocha*! [davi.toca; fx notas; limpa; y:MÚSICA NOVA] E ainda colocou uma *música nova* na boca dele!"
+ },
+ {
+  "ref": "Sl 42",
+  "peso": 2,
+  "fundo": "campo_seco",
+  "etiqueta": "Salmo 42",
+  "roteiro": "[<corca@36.anda; v:QUE SEDE!] Imagina uma *corça* procurando água no calor... [cena rio; =corca@30; =homem@72.cima; a:SEDE DE DEUS] É assim que eu tenho sede de *Deus*! [homem.chora; limpa; b:CADÊ O TEU DEUS?] Choro dia e noite, e perguntam: cadê o teu *Deus*? [homem.fala; fala homem:Alma, por que essa tristeza?; limpa; g:ESPERA EM DEUS!] Aí ele fala com a própria *alma*: por que essa tristeza? *Espera* em Deus!"
+ },
+ {
+  "ref": "Sl 46",
+  "peso": 2,
+  "fundo": "mar",
+  "etiqueta": "Salmo 46",
+  "roteiro": "[=povo@30x.9.medo; =monte@80,-20x1.1; fx treme; fx ondas; som trovao .7; v:A TERRA TREMEU!] Imagina a *terra* tremendo, e as montanhas caindo no mar! [monte@84,240; fx -treme; povo.feliz; limpa; a:DEUS É O REFÚGIO] E o salmo diz: *não* vamos ter medo! [cena batalha; =arco@28,10x1.3; =lanca@50,16; =escudo@72,10x1.2; fx fogo escudo; som baque; !:CHEGA DE GUERRA!] Deus quebra o arco, a *lança*, e acaba com a guerra. [cena manha; =povo@50.ora; fx luz; g:PAREM E SAIBAM; b:EU SOU DEUS] E diz: *parem*! Saibam que eu sou Deus."
+ },
+ {
+  "ref": "Sl 51",
+  "peso": 2,
+  "fundo": "casa_noite",
+  "etiqueta": "Salmo 51",
+  "roteiro": "[=davi_rei@50.triste; v:DAVI ERROU FEIO] Davi errou *feio*. E agora, vai dar desculpa? [davi_rei.joelho+chora; *coracao_partido@80,40x1.1; limpa; a:SEM DESCULPA] Não! Ele pede *misericórdia*... [fx neve; davi_rei.cima; limpa; b:BRANCO COMO A NEVE] me *lava*, e eu fico mais branco que a neve! [-coracao_partido; *coracao@80,40x1.3; davi_rei.ora; fx brilhos coracao; som brilho; limpa; g:CORAÇÃO NOVO] E o pedido mais famoso: *cria* em mim um coração puro!"
+ },
+ {
+  "ref": "Sl 57",
+  "peso": 2,
+  "fundo": "caverna",
+  "etiqueta": "Salmo 57",
+  "roteiro": "[=davi@30.medo; =leao@76; =leoa@92,-20x.8; v:NO MEIO DE LEÕES] Escondido na *caverna*, Davi diz: estou no meio de *leões*! [-leao>; -leoa>; >soldado@72.susto; ^rede@72,10x1.3; som boing; limpa; a:CAÍRAM NA ARMADILHA] Cavaram um buraco pra mim... e *eles mesmos* caíram dentro! [cena noite; =davi@36.toca; fx notas; b:ACORDA, HARPA!] Aí ele pega a *harpa*: [cena campo; =davi@36.toca; *sol@74,34x1.3; fx notas; g:VOU ACORDAR O SOL!] acorda! Eu quero *acordar* o amanhecer!"
+ },
+ {
+  "ref": "Sl 63",
+  "peso": 2,
+  "fundo": "deserto",
+  "etiqueta": "Salmo 63",
+  "roteiro": "[=davi@36.cansado; =cacto@78; =ossos@62,14x.8; v:NEM UMA GOTA] Davi está no *deserto*, sem uma gota de água. [davi.cima; ~gota@60,44x1.3; limpa; a:SEDE DE QUÊ?] E ele diz: eu tenho *sede*... de *ti*, Senhor! [*coracao@74,36x1.3; -gota; fx coracoes; davi.louvor; limpa; b:MELHOR QUE A VIDA] O teu amor é *melhor* que a vida! [cena deserto_noite; =davi@50.dorme+feliz; fx estrelas; g:DE MADRUGADA] E de *madrugada*, deitado, é em ti que eu penso."
+ },
+ {
+  "ref": "Sl 73",
+  "peso": 2,
+  "fundo": "mercado",
+  "etiqueta": "Salmo 73",
+  "roteiro": "[<homem@28.triste; >rico@74.festa; *moedas@88,10x1.2; v:POR QUE SÓ ELE?] Asafe olha os maus ficando *ricos*... [homem.cruza; rico.rindo; limpa; a:DEU INVEJA!] e sente *inveja*! Pra eles dá tudo certo? [cena templo; <homem@50.cima; fx luz; b:NA CASA DE DEUS...] Até que entra na casa de Deus... e *entende* como aquilo termina. [homem.louvor; fx coracoes; limpa; g:TU SEGURAS MINHA MÃO] E canta: tu me seguras pela *mão*! Estar perto de Deus é bom."
+ },
+ {
+  "ref": "Sl 84",
+  "peso": 2,
+  "fundo": "templo",
+  "etiqueta": "Salmo 84",
+  "roteiro": "[=altar_pedra@50,-20x1.1; =ninho@50,-124x.9; ~pardal@50,42; v:UM NINHO NO ALTAR] Adivinha quem mora na casa de Deus? Um *passarinho*! Fez o ninho pertinho do *altar*. [<homem@22.festa; >mulher@80.festa; fx notas; limpa; a:1 DIA AQUI...; !:VALE MAIS QUE 1000!] E o salmo canta: um *dia* aqui vale mais que *mil* em outro lugar! [cena jerusalem; =porta@50,-10x1.1; =homem@26.acena; g:NEM QUE SEJA NA PORTA] Prefiro ficar só na *porta* da casa do meu Deus!"
+ },
+ {
+  "ref": "Sl 90",
+  "peso": 2,
+  "fundo": "noite",
+  "etiqueta": "Salmo 90",
+  "roteiro": "[=moises@26.ora; *ampulheta@66,6x1.3; v:A ORAÇÃO DE MOISÉS] Pra Deus, *mil anos*... [!:1 DIA!; fx estrelas; moises.susto] são como o dia de *ontem*! [cena manha; =moises@26; *lirio@64,4x1.6; b:DE MANHÃ, FLOR] E a gente? É como a flor: de *manhã*, abre... [cena tarde*; =moises@26.triste; =flor_murcha@64,4x1.6; fx petalas; a:DE TARDE, MURCHA] de tarde, já *murchou*. [moises.cima; *calendario@66,36; limpa; g:CONTAR OS DIAS] Por isso ele pede: ensina a gente a *contar* os nossos dias!"
+ },
+ {
+  "ref": "Sl 91",
+  "peso": 3,
+  "fundo": "noite",
+  "etiqueta": "Salmo 91",
+  "roteiro": "[=homem@50; ~aguia@50,41x1.7; homem.feliz; v:DEBAIXO DAS ASAS] Imagina se esconder embaixo de *asas* enormes. É assim que Deus *protege*! [cena batalha; =homem@50.medo; =arco@18,-6x.75; >arco#2!@84,-6x.75; som vupt; a:SEM MEDO DA FLECHA] De noite, de dia, com *flecha* voando... sem medo! [_anjos@50,-40x1.05; homem.feliz; fx brilhos; limpa; b:ANJOS NO CAMINHO] Ele manda *anjos* cuidarem de você no caminho. [homem.cima; fx luz homem; limpa; g:CHAMOU, ELE RESPONDE] E promete: ele me *chama*, e eu respondo!"
+ },
+ {
+  "ref": "Sl 103",
+  "peso": 2,
+  "fundo": "campo",
+  "etiqueta": "Salmo 103",
+  "roteiro": "[=davi@50.louvor; lista:PERDOA TUDO/CURA/SALVA DA MORTE/COROA DE AMOR; item+] Davi avisa a própria alma: não esquece *nada*! Ele *perdoa*, [item+] cura, [item+] salva, [item+; fx coracoes] e te enche de *amor*! [davi@28.festa; ~aguia@68,42x1.2; limpa; a:NOVO COMO A ÁGUIA] Te deixa novo como a *águia*! [-aguia; *sol@10,34; *lua@90,34; davi@50.aponta; limpa; v:LESTE...; g:...E OESTE] E os erros? Leva pra longe, como o *leste* é longe do oeste."
+ },
+ {
+  "ref": "Sl 107",
+  "peso": 2,
+  "fundo": "tempestade",
+  "etiqueta": "Salmo 107",
+  "roteiro": "[=barco@50,20x1.5; =marinheiro/barco.0.medo; =homem2/barco.1.medo; fx chuva; fx raio; fx ondas; som trovao .7; v:ONDA GIGANTE!] Marinheiros na *tempestade*: sobe, desce, e ninguém sabe o que fazer! [marinheiro.ora; homem2.ora; limpa; a:ELES GRITAM] Aí eles *gritam* por Deus... [cena mar; =barco@50,20x1.5; =marinheiro/barco.0.festa; =homem2/barco.1.festa; ~passaro@80,40; !:SHHH...; b:VIROU BRISA] e a tempestade vira uma *brisa*! [limpa; g:CLAMOU, ELE OUVIU] Perdido, preso, doente ou no mar: quem *clamou*, foi ouvido!"
+ },
+ {
+  "ref": "Sl 119",
+  "peso": 3,
+  "fundo": "papel",
+  "etiqueta": "Salmo 119",
+  "roteiro": "[=biblia_aberta@50,-70x2.2; v:O MAIOR DE TODOS!] Qual é o *maior* capítulo da Bíblia? [!:É ESSE!; _menina@14,20.festa; _menino@86,20.festa; fx brilhos biblia_aberta] Esse! São cento e setenta e seis *versículos*! [cena noite; <homem@34.anda:lampada; =placa@80,-8; fx luz homem; a:LÂMPADA PRO MEU PÉ] E ele diz: tua palavra é *lâmpada* pro meu pé, e luz no meu *caminho*! [cena casa; =moca@50.segura:biblia; *coracao@50,32x1.3; fx coracoes; g:GUARDEI NO CORAÇÃO] Eu guardo ela no *coração*!"
+ },
+ {
+  "ref": "Sl 121",
+  "peso": 3,
+  "fundo": "montes",
+  "etiqueta": "Salmo 121",
+  "roteiro": "[<viajante@34.cima; v:DE ONDE VEM AJUDA?] O viajante olha pros *montes*: de onde vem a minha *ajuda*? [fx luz; viajante.festa; limpa; a:DO SENHOR!] Vem do *Senhor*, que fez o céu e a terra! [cena deserto_noite; =viajante@44.dorme; =fogueira@76,6; fx estrelas; b:ELE NÃO COCHILA] Você dorme, e ele *não*! Nem um cochilo! [cena estrada; <viajante@50.acena; g:NA IDA E NA VOLTA] Te guarda na *ida* e na volta, agora e sempre."
+ },
+ {
+  "ref": "Sl 126",
+  "peso": 2,
+  "fundo": "campo_seco",
+  "etiqueta": "Salmo 126",
+  "roteiro": "[<homem@26.anda+chora:semente; v:PLANTOU CHORANDO] Imagina plantar *chorando*... [*broto@50,4; *broto#2@64,-6; *broto#3@78,6; fx chuva; som brilho .5] a semente cai, a *chuva* vem... [cena trigal; =homem@50.carrega:feixe; fx confete; g:COLHEU CANTANDO!] e você volta *cantando*, com os braços cheios! [cena jerusalem; =povo@50.rindo; fx coracoes; a:PARECIA UM SONHO] Foi assim quando o povo voltou do exílio: *riram* tanto que parecia um sonho!"
+ },
+ {
+  "ref": "Sl 133",
+  "peso": 2,
+  "fundo": "aldeia",
+  "etiqueta": "Salmo 133",
+  "roteiro": "[=homem@30.abraca; =homem2@46.abracae; =mulher@74.festa; fx coracoes; v:COMO É BOM!] Como é bom quando os irmãos vivem *unidos*! [cena acampamento; =arao@44.feliz; >moises@72.oferece:chifre; *gota@44,49; fx brilhos arao; a:ÓLEO NA BARBA] É como *óleo* perfumado, descendo até a barba do *Arão*! [cena montes; ~gota@30,40; ~gota#2@52,34; ~gota#3@74,42; fx brilhos; b:ORVALHO DO MONTE] É como o *orvalho* no monte Hermom. [_povo@50.festa; limpa; g:ALI TEM BÊNÇÃO] É *ali* que Deus manda a bênção!"
+ },
+ {
+  "ref": "Sl 137",
+  "peso": 2,
+  "fundo": "babilonia",
+  "etiqueta": "Salmo 137",
+  "roteiro": "[=povo@26x.88.triste; =arvore@76,-20x1.4; v:LONGE DE CASA] Levado pra *Babilônia*, o povo senta e chora de saudade. [*harpa@68,-100; *harpa#2@84,-116; som harpa .5; a:HARPA PENDURADA] As harpas? *Penduradas* nas árvores. [>babilonio@58.rindo; fala babilonio:Cantem uma música!; limpa; b:CANTA AÍ!] E os babilônios pedem: canta uma música de *Sião*! [povo.chora; limpa; !:COMO?] E eles: como cantar tão *longe* de casa?"
+ },
+ {
+  "ref": "Sl 139",
+  "peso": 3,
+  "fundo": "casa",
+  "etiqueta": "Salmo 139",
+  "roteiro": "[=davi@50.senta; v:TU ME CONHECES] Deus sabe quando eu sento, quando eu *levanto*, [davi.fala; a:ATÉ O QUE EU PENSO] e até a palavra que eu ainda *não falei*! [cena ceu; =davi@50,-60.voa; b:NO CÉU?] Se eu subir ao *céu*, tu estás lá. [cena fundo_mar; =davi@50.susto; =peixe@20,46; =peixe2@82,40; limpa; b:NO FIM DO MAR?] E no fundo do *mar*? Também! [cena casa_noite; =mae@50.feliz; *coracao@50,36x1.2; fx coracoes; g:NA BARRIGA DA MÃE] Tu me formaste na *barriga* da minha mãe!"
+ },
+ {
+  "ref": "Sl 150",
+  "peso": 2,
+  "fundo": "festa",
+  "etiqueta": "Salmo 150",
+  "roteiro": "[<musico@16.sopra; som trombeta .5; v:TROMBETA!] O último salmo é só *festa*! Trombeta, [_musica@34,-14.toca; limpa; a:HARPA!] harpa, [_mulher@50.toca:pandeiro; limpa; g:TAMBOR E DANÇA!] tambor e *dança*! [>davi_rei@68,-14.danca; >homem@86.festa; fx notas; fx confete; limpa; y:TUDO QUE RESPIRA] E ele termina assim: tudo que *respira*... [-musico<; -homem>; <leao@16,14x.8; >macaco@86,10; ~passaro@24,36; limpa; g:LOUVE AO SENHOR!] louve ao *Senhor*!"
+ },
+ {
+  "ref": "Pv 3",
+  "peso": 2,
+  "fundo": "estrada",
+  "etiqueta": "Provérbios 3",
+  "roteiro": "[=moca@30.confuso; =placa@66,-10x1.2; *interroga@66,34; v:QUAL CAMINHO?] E agora, pra que lado eu *vou*? [*coracao@30,36x1.2; moca.feliz; -interroga; limpa; a:DE TODO O CORAÇÃO] *Confie* no Senhor de todo o coração, [moca.pensa; b:NÃO SÓ NO QUE EU ACHO] e não só no que você *acha* que sabe. [moca@50.anda; fx luz; limpa; g:CAMINHO RETO!] Lembre dele em *tudo*, e ele endireita o seu caminho!"
+ },
+ {
+  "ref": "Pv 6",
+  "peso": 2,
+  "fundo": "campo",
+  "etiqueta": "Provérbios 6",
+  "roteiro": "[=moco@28.dorme; <formiga@60x1.7; v:OLHA A FORMIGA!] Ei, preguiçoso, olha a *formiga*! [>formiga#2@80,14x1.4; *trigo@70,4x.8; limpa; a:SEM CHEFE!] Ela não tem *chefe*, e junta comida no verão, antes de precisar. [moco.senta+cansado; fala moco:Só mais um pouquinho...; b:SÓ MAIS UM COCHILO...] Só mais um soninho, só mais um *cochilo*... [>ladrao@56.corre:saco; moco.susto; som vupt; limpa; !:CADÊ TUDO?] e a pobreza chega de repente, como um *ladrão*!"
+ },
+ {
+  "ref": "Pv 15",
+  "peso": 2,
+  "fundo": "casa",
+  "etiqueta": "Provérbios 15",
+  "roteiro": "[=homem@30.bravo; =mulher@72; fx fogo homem; v:PALAVRA DURA] Palavra *dura* põe fogo na briga. [fx -fogo; mulher.fala; homem.feliz; fx coracoes; limpa; a:RESPOSTA CALMA] Resposta *calma* apaga! [cena casa; =mesa@50,16x1.2; =tigela@50,-46; =homem@22.come; =mulher@80.come; fx coracoes; limpa; g:VERDURA COM AMOR] E vale mais um prato de *verdura* com amor... [cena palacio; =mesa_farta@50,16x1.25; =rico@20.briga; =homem2@82.briga; b:CARNE COM BRIGA?] do que um churrasco cheio de *briga*!"
+ },
+ {
+  "ref": "Pv 17",
+  "peso": 2,
+  "fundo": "casa",
+  "etiqueta": "Provérbios 17",
+  "roteiro": "[=idoso@34.come; =idosa@66.come; fx coracoes; v:PÃO SECO COM PAZ] Melhor um pão *seco* com paz do que a casa farta com *briga*. [cena campo; <homem@38.abraca; >homem2@54.abracae; a:AMIGO DE VERDADE] O amigo *ama* em todo tempo, e na hora difícil vira *irmão*. [cena festa; =criancas@50x1.35.rindo; fx confete; g:CORAÇÃO ALEGRE; !:É REMÉDIO!] E sabe o que é um bom *remédio*? Coração alegre!"
+ },
+ {
+  "ref": "Pv 22",
+  "peso": 2,
+  "fundo": "casa",
+  "etiqueta": "Provérbios 22",
+  "roteiro": "[=pai@34.fala; =menino@60; v:ENSINE A CRIANÇA] Ensine a *criança* no caminho certo... [cena estrada; <idoso@50.festa; a:ATÉ FICAR VELHINHA!] e, nem *velhinha*, ela sai dele! [cena casa; =moco@34.medo; =porta@76,-8; fala moco:Tem um leão lá fora!; limpa; b:DESCULPA ESFARRAPADA] Já o preguiçoso inventa: não saio, tem um *leão* na rua! [cena mercado; =homem@30.feliz; =bau@70; fx luz homem; g:BOM NOME VALE MAIS] E um bom *nome* vale mais que muita riqueza."
+ },
+ {
+  "ref": "Pv 30",
+  "peso": 2,
+  "fundo": "campo",
+  "etiqueta": "Provérbios 30",
+  "roteiro": "[<formiga@40x2.2; v:PEQUENOS E SÁBIOS; !:SÃO 4!] Quatro bichinhos pequenos, mas muito *sábios*: a *formiga* guarda comida no verão, [cena montes; =rocha@60x1.2; _coelho@34x1.3; a:CASA NA PEDRA] o coelho mora na *pedra*, [cena campo_seco; <gafanhoto@20x1.2; <gafanhoto#2@44,-10x1.2; <gafanhoto#3@68x1.2; b:SEM REI, MAS JUNTOS] o gafanhoto não tem rei e marcha *junto*, [cena palacio; =trono@50,-10; >lagartixa@74,12x1.5; g:NO PALÁCIO DO REI!] e a *lagartixa*... entra até no palácio!"
+ },
+ {
+  "ref": "Pv 31",
+  "peso": 2,
+  "fundo": "casa_noite",
+  "etiqueta": "Provérbios 31",
+  "roteiro": "[=mulher@50.festa; *lampada@72,4; v:ANTES DO SOL] Quem é essa, que vale mais que pedra *preciosa*? Acorda quando ainda está *escuro*, [cena vinha; =mulher@50.oferece:semente; a:COMPRA, PLANTA] compra um campo, planta uma *vinha*, [cena aldeia; =mulher@34.oferece:pao; =pobre@64.feliz; b:MÃO ABERTA] ajuda o *pobre*... [cena casa; =mulher@50.rindo; =criancas@84,-14x.8.festa; =homem@18.festa; fx coracoes; g:RI DO FUTURO!] e *ri*, sem medo do dia de amanhã!"
+ },
+ {
+  "ref": "Ec 3",
+  "peso": 2,
+  "fundo": "jardim",
+  "etiqueta": "Eclesiastes 3",
+  "roteiro": "[*relogio@50,31x1.1; =homem@30.oferece:semente; v:TEMPO PRA TUDO] Tem tempo pra *tudo*: tempo de plantar, [homem.carrega:feixe] tempo de *colher*, [>mulher@68.chora; limpa; a:CHORAR] tempo de *chorar*, [mulher.danca; homem.danca; fx notas; limpa; g:DANÇAR] tempo de *dançar*, [mulher.tampa; homem.cochicha; fx -notas; limpa; b:SHHH...] tempo de ficar *quieto*, e tempo de falar. [homem.cima; mulher.cima; fx luz; fx estrelas; limpa; y:ETERNIDADE; b:NO CORAÇÃO] E Deus ainda pôs a *eternidade* no coração da gente!"
+ },
+ {
+  "ref": "Ct 8",
+  "peso": 2,
+  "fundo": "jardim",
+  "etiqueta": "Cantares 8",
+  "roteiro": "[=noivo@32; =noiva@68; fx coracoes; v:POEMA DE AMOR] Tem um livro da Bíblia que é um poema de *amor*! [*coracao@50,38x1.5; som brilho; limpa; a:COMO UM SELO] Me guarda como um *selo* no teu coração! [-coracao; *chama@50,46x1.3; som fogo .5; b:O AMOR É FOGO] O amor é forte, é *fogo*... [fx chuva; noivo.susto; noiva.susto; som riacho .5; limpa; !:NÃO APAGA!; noivo.festa; noiva.festa] e nem um *rio* inteiro consegue apagar!"
+ },
+ {
+  "ref": "Is 6",
+  "peso": 3,
+  "fundo": "templo_gloria",
+  "etiqueta": "Isaías 6",
+  "roteiro": "[=isaias@20.susto; ~serafim@52,-120x.8.voa; ~serafim#2!@82,-170x.7.voa; fx luz; v:QUE GLÓRIA!] Imagina ver a *glória* de Deus no templo! [fala serafim:Santo, santo, santo!; fx treme; fx fumaca; som trovao .6; limpa; a:SEIS ASAS CADA UM] Anjos de *seis asas* cantam: santo, santo, *santo*! [fx -treme; isaias.medo; serafim@42,-50x.8.oferece:brasa; som fogo .5; limpa; !:TSSS!; b:UMA BRASA NA BOCA] Um deles encosta uma *brasa* na boca de Isaías: perdoado! [serafim@66,-140.voa; isaias.festa; fala isaias:Eu! Me manda!; limpa; g:ENVIA-ME A MIM!] Quem eu vou *mandar*? E ele: eu! Me *manda*!"
+ },
+ {
+  "ref": "Is 9",
+  "peso": 3,
+  "fundo": "trevas",
+  "etiqueta": "Isaías 9",
+  "roteiro": "[=povo@50.medo; v:NO ESCURO...] Um povo inteiro andando no *escuro*... [cena belem; =povo@22x.85.susto; *estrela_belem@66,24x1.2; =berco@66; =bebe/berco; fx brilhos; g:NASCEU UM MENINO!] vê uma grande *luz*: um menino nos nasceu! [povo.festa; lista:MARAVILHOSO CONSELHEIRO/DEUS FORTE/PAI DA ETERNIDADE/PRÍNCIPE DA PAZ; item+] E olha o nome dele: maravilhoso *conselheiro*, [item+] Deus *forte*, [item+] Pai da *eternidade*, [item+; fx luz] Príncipe da *paz*!"
+ },
+ {
+  "ref": "Is 11",
+  "peso": 3,
+  "fundo": "campo",
+  "etiqueta": "Isaías 11",
+  "roteiro": "[=toco@50x1.5; v:BROTOU DO TOCO!; som brilho] De um toco *cortado* nasce um broto. E aí, imagina: [cena jardim; =lobo@22,-6; =cordeiro@42,12; limpa; a:LOBO + CORDEIRO] o *lobo* morando com o cordeiro, [>cabrito@62,10; >leopardo@82,-8; b:LEOPARDO + CABRITO] o leopardo deitado com o *cabrito*, [cena campo; =leao@28.come; =boi@74!.come; =feixe@50,8; !:LEÃO COMENDO PALHA?!] o *leão* comendo palha igual boi... [_menino@50,-24.festa; fx confete; limpa; g:UM MENINO GUIA TODOS] e quem guia todo mundo é uma *criança*!"
+ },
+ {
+  "ref": "Is 35",
+  "peso": 2,
+  "fundo": "deserto",
+  "etiqueta": "Isaías 35",
+  "roteiro": "[=cacto@84,-14; *flor_verm@16,8x1.4; *flor@30,-6x1.2; *lirio@44,14x1.1; *flor_azul@58,-4x1.3; *margarida@72,10x1.4; fx petalas; v:O DESERTO FLORIU!] Imagina o *deserto* inteiro cheio de flor! [_bartimeu@22.festa; fx brilhos bartimeu; limpa; a:O CEGO VÊ!] O cego *vê*, [_paralitico@44.pula; >corca@86,-10; limpa; g:PULA COMO CORÇA!] quem não andava *pula* como corça, [_mulher@66.louvor; fx notas; limpa; b:O MUDO CANTA!] quem não falava *canta*... [*rocha_agua@84,10x.9; som riacho .5; limpa; y:ÁGUA NA AREIA!] e brota *água* no meio da areia!"
+ },
+ {
+  "ref": "Is 40",
+  "peso": 3,
+  "fundo": "campo",
+  "etiqueta": "Isaías 40",
+  "roteiro": "[*flor_murcha@50,4x1.7; fx folhas; v:A FLOR CAI] A erva *seca*, a flor cai... [-flor_murcha; *biblia_aberta@50,-10x1.2; fx luz; limpa; a:A PALAVRA FICA] mas a palavra de Deus *fica* pra sempre. [cena montes; <moco@30.cansado; limpa; b:ATÉ JOVEM CANSA] Até os *jovens* se cansam... [~aguia@66,36x1.5; moco.festa; fx vento; limpa; g:ASAS DE ÁGUIA!] mas quem espera no Senhor ganha asas de *águia*: corre, e não se cansa!"
+ },
+ {
+  "ref": "Is 43",
+  "peso": 3,
+  "fundo": "rio",
+  "etiqueta": "Isaías 43",
+  "roteiro": "[=homem@50,34.medo; =ondas_faixa@50,56x1.6; fx ondas; v:NO MEIO DO RIO?] Vai atravessar um *rio*? Eu estou com você! [cena trevas; =homem@50.medo; fx fogo; a:NO MEIO DO FOGO?] Vai passar pelo *fogo*? Não vai te queimar! [homem.festa; fx -fogo; fx coracoes; fx luz; limpa; g:TE CHAMEI PELO NOME] Eu te chamei pelo *nome*: você é *meu*. [cena deserto; =homem@24.susto; =rocha_agua@66x1.1; *flor@44,8x1.2; *flor_azul@86,14x1.2; som riacho .4; y:UMA COISA NOVA!] E olha: vou fazer uma coisa *nova*, um caminho no deserto!"
+ },
+ {
+  "ref": "Is 49",
+  "peso": 2,
+  "fundo": "casa",
+  "etiqueta": "Isaías 49",
+  "roteiro": "[=mae@50.segura:bebe; fx coracoes; v:UMA MÃE ESQUECE?] Será que uma *mãe* esquece do bebê dela? [mae.pensa; *interroga@72,34; limpa; b:E SE ESQUECER?] E Deus diz: mesmo que ela *esquecesse*... [-interroga; *coracao@50,32x1.4; mae.segura:bebe; fx luz; som brilho; limpa; a:EU NÃO ESQUEÇO!] eu *não* esqueço de você! [fx brilhos coracao; limpa; g:NA PALMA DA MÃO] Eu te gravei na *palma* das minhas mãos."
+ },
+ {
+  "ref": "Is 53",
+  "peso": 3,
+  "fundo": "campo",
+  "etiqueta": "Isaías 53",
+  "roteiro": "[=ovelha@24; =ovelha2!@50,-16; =cordeiro@74,14; v:CADA UMA PRO SEU LADO] Todo mundo feito *ovelha* perdida... [ovelha@-14; ovelha2@118; cordeiro@120; limpa; b:SUMIU TODO MUNDO] cada um foi pro seu *lado*! [cena calvario; =cordeiro@50,14x1.2; fx luz; a:ELE CARREGOU] E alguém *carregou* a culpa de todos, quietinho, como um *cordeiro*. [cena casa_noite; =isaias@50.escreve; !:UAU!; g:700 ANOS ANTES] Detalhe: Isaías escreveu isso uns *setecentos* anos antes de Jesus!"
+ },
+ {
+  "ref": "Is 55",
+  "peso": 2,
+  "fundo": "mercado",
+  "etiqueta": "Isaías 55",
+  "roteiro": "[<pobre@24.confuso; >homem2@80.acena; =pao@50,14x1.3; =jarro@64,8; =fruto@38,16x1.2; v:TUDO DE GRAÇA!] Já viu uma feira onde tudo é de *graça*? [pobre.festa; *copo@50,-30x1.2; limpa; a:SEM DINHEIRO? VEM!] Está com *sede*? Sem dinheiro? Vem! [cena campo; fx chuva; *broto@30,6x1.5; *broto#2@50,-4x1.5; *trigo@70,8x1.2; limpa; b:COMO A CHUVA] A palavra de Deus é como a *chuva*: nunca volta vazia. [cena montes; =arvore@22x1.1.danca; =arvore2@50,-20x1.1.danca; =carvalho@78x1; fx palmas; fx folhas; som palmas .6; g:ÁRVORES BATEM PALMA!] E até as *árvores* vão bater palma!"
+ },
+ {
+  "ref": "Is 58",
+  "peso": 2,
+  "fundo": "aldeia",
+  "etiqueta": "Isaías 58",
+  "roteiro": "[=homem@26.triste; >isaias@74; v:QUE JEJUM É ESSE?] O povo reclama: a gente *jejua*, e Deus não vê? [isaias.fala; homem.susto; lista:SOLTAR O PRESO/DIVIDIR O PÃO/ABRIR A CASA/DAR ROUPA; item+] O jejum que eu quero é *soltar* o preso, [item+; homem.oferece:pao; _pobre@46.festa] dividir o *pão*, [item+] abrir a *casa*, [item+] dar *roupa*. [cena campo; =homem@32.festa; =pobre@52.festa; *sol@76,34x1.2; fx luz; g:BRILHA COMO O SOL] Aí a sua *luz* vai nascer como o sol!"
+ },
+ {
+  "ref": "Jr 1",
+  "peso": 3,
+  "fundo": "aldeia",
+  "etiqueta": "Jeremias 1",
+  "roteiro": "[=moco@50.susto; fx luz moco; v:ANTES DE NASCER] Deus chama *Jeremias*: antes de você nascer, eu já te *conhecia*! [moco.medo; fala moco:Eu nem sei falar!; limpa; a:SOU MUITO NOVO!] E ele: mas eu sou muito *novo*, nem sei falar! [moco.pensa; fx brilhos; limpa; !:NÃO DIGA ISSO!; b:EU ESTOU CONTIGO] Não diga isso! Eu estou *contigo*. [moco.fala; *amendoeira@84,-14x.9; fx petalas; fx notas; limpa; g:PALAVRA NA BOCA] E põe as próprias *palavras* na boca dele!"
+ },
+ {
+  "ref": "Jr 18",
+  "peso": 2,
+  "fundo": "oficina",
+  "etiqueta": "Jeremias 18",
+  "roteiro": "[=oleiro@34.martela:barro; =barro@60x1.2; <jeremias@86; v:NA CASA DO OLEIRO] Jeremias vai ver o *oleiro* trabalhar. [-barro; *vaso_barro@60x1.2; oleiro.festa; limpa; a:QUASE PRONTO...] O vaso está quase *pronto*... [vaso_barro.treme; oleiro.susto; som baque .7; -vaso_barro; *barro#2@60x1.2; limpa; !:ESTRAGOU!] ih, *estragou*! Joga fora? [oleiro.lava; limpa; b:FAZ DE NOVO] Não! Ele amassa e faz *outro*! [-barro#2; *vaso_barro#2@60x1.3; fx brilhos vaso_barro#2; oleiro.festa; jeremias.cima; limpa; g:BARRO NA MÃO DELE] E Deus diz: vocês são como *barro* nas minhas mãos."
+ },
+ {
+  "ref": "Jr 29",
+  "peso": 3,
+  "fundo": "babilonia",
+  "etiqueta": "Jeremias 29",
+  "roteiro": "[=povo@34.triste; >homem@82.corre:carta; v:CHEGOU CARTA!] Chegou *carta* pro povo preso na Babilônia! [homem.le:carta; povo.susto; *casa2@80,-40x.7; *broto@60,16x1.3; *broto#2@72,22x1.3; limpa; a:FAÇAM CASAS E HORTAS] Façam casas, plantem *hortas*: vai demorar *setenta* anos! [povo.confuso; limpa; b:70 ANOS?!] Setenta?! [povo.festa; fx luz; fx coracoes; limpa; g:PLANOS DE PAZ] Mas eu sei os *planos* que tenho pra vocês: de *paz*, com futuro e esperança!"
+ },
+ {
+  "ref": "Jr 32",
+  "peso": 2,
+  "fundo": "prisao",
+  "etiqueta": "Jeremias 32",
+  "roteiro": "[=jeremias@30.pensa; =grade@82,-6; v:PRESO, CIDADE CERCADA] A cidade está *cercada*, e Jeremias, preso. É hora de comprar *terreno*? [>homem2@66.oferece:rolinho; *moedas@48,14x1.2; jeremias.festa; som tic; limpa; !:COMPROU!; a:17 MOEDAS DE PRATA] Pois ele *compra*! [homem2.feliz; *vaso_barro@48,8x.9; -moedas; limpa; b:ESCRITURA NO VASO] Guarda a escritura num *vaso* de barro... [cena vinha; =casa2@30,-20; =casa3@72,-26; =familia@50,14x.9.festa; fx brilhos; g:AINDA VAI TER CASA] porque Deus prometeu: aqui ainda vai ter *casa* e plantação!"
+ },
+ {
+  "ref": "Jr 36",
+  "peso": 2,
+  "fundo": "casa",
+  "etiqueta": "Jeremias 36",
+  "roteiro": "[=jeremias@28.fala; =baruque@70.escreve; v:ESCREVE, BARUQUE!] Jeremias fala, e *Baruque* escreve tudo num rolo. [cena palacio; =rei@40.bravo; =fogueira@66,6x1.1; >servo@88.le; limpa; a:O REI OUVIU...] O *rei* ouve... [rei.lanca:rolinho; fx fogo fogueira; servo.susto; som fogo .8; limpa; !:NO FOGO!] corta em pedacinhos e joga no *fogo*! [cena casa; =jeremias@28.fala; =baruque@70.escreve; fx brilhos baruque; g:TUDO DE NOVO!; b:E COM MAIS COISA] Adiantou? *Não*! Eles escrevem tudo de novo, e com *mais* coisa ainda!"
+ },
+ {
+  "ref": "Jr 38",
+  "peso": 2,
+  "fundo": "cisterna",
+  "etiqueta": "Jeremias 38",
+  "roteiro": "[=jeremias@50.triste; =lama@50,22x1.2; v:JOGADO NO POÇO] Jogaram *Jeremias* num poço de lama, e ele foi afundando... [cena palacio; =rei@78; <ebede@30.fala; fala ebede:Ele vai morrer lá!; a:EBEDE-MELEQUE] Só um homem foi falar com o rei: *Ebede-Meleque*, um etíope. [cena cisterna; =jeremias@50.cima; =lama@50,22x1.2; ~corda@58,60; b:COM PANO, PRA NÃO DOER] Ele desce uma corda, com *panos* pra não machucar... [jeremias@50,-150.festa; -lama; som vupt; fx luz; limpa; g:PUXA! PUXA!] e *puxa* o profeta pra fora!"
+ },
+ {
+  "ref": "Jr 51",
+  "peso": 1,
+  "fundo": "babilonia",
+  "etiqueta": "Jeremias 51",
+  "roteiro": "[=homem@30.le; =babilonios@78,-10x.85; v:LEIA NA BABILÔNIA] Jeremias manda ler esse recado lá na *Babilônia*. [cena nilo; =homem@24.segura:rolinho; =pedra@44,6x1.3; limpa; a:AMARRE NUMA PEDRA] Depois, amarrar numa *pedra*... [-pedra; homem.lanca; ^pedra#2@72,40x1.1; fx ondas; fx bolhas; som ondas .8; limpa; !:TCHIBUM!] e jogar no *rio*! [-pedra#2; cena ruinas; =muralha_caindo@50,-10x1.3; fx poeira; som baque; g:ASSIM VAI AFUNDAR] É assim que a Babilônia, o maior *império* do mundo, vai afundar."
+ },
+ {
+  "ref": "Lm 3",
+  "peso": 3,
+  "fundo": "ruinas",
+  "etiqueta": "Lamentações 3",
+  "roteiro": "[=jeremias@40.chora; fx poeira; v:TUDO DESTRUÍDO] Jerusalém está *destruída*, e o profeta chora... [jeremias.pensa; *interroga@64,34; limpa; a:MAS EU LEMBRO...] Aí ele *lembra* de uma coisa que dá esperança: [cena manha; =jeremias@40.cima; fx luz; som passaros .5; g:NOVO TODA MANHÃ] o amor do Senhor não acaba! É *novo* toda manhã. [jeremias.louvor; ~passaro@76,36; ~pomba@20,40x.9; fx coracoes; limpa; y:GRANDE É A TUA; b:FIDELIDADE] *Grande* é a tua fidelidade!"
+ },
+ {
+  "ref": "Ez 1",
+  "peso": 3,
+  "fundo": "rio",
+  "etiqueta": "Ezequiel 1",
+  "roteiro": "[=ezequiel@16.susto; fx vento; *nuvem_escura@62,20x1.5; fx raio; som trovao .7; v:O CÉU SE ABRIU!] Ezequiel vê o céu *abrir*: vento, nuvem e *fogo*! [_leao@42,-20x.75; _boi@64,-24x.72; ~aguia@84,42x.9; _anjo@84,-10x.85; limpa; a:QUATRO ROSTOS] Seres com *quatro rostos*: homem, leão, boi e *águia*! [*rodas@34,34x.8; *rodas#2@60,36x.8; limpa; b:RODA DENTRO DE RODA] Rodas dentro de *rodas*, cheias de olhos! [ezequiel.adora; *arcoiris@56,24x1.1; fx luz; limpa; g:A GLÓRIA DE DEUS] E, com brilho de *arco-íris*, a glória do Senhor!"
+ },
+ {
+  "ref": "Ez 3",
+  "peso": 2,
+  "fundo": "aldeia",
+  "etiqueta": "Ezequiel 3",
+  "roteiro": "[=ezequiel@50.segura:rolo; v:COMA O LIVRO!] Deus dá um *rolo* escrito pra Ezequiel e diz: *come*! [ezequiel.come:rolinho; som pop; limpa; !:NHAC!] Come?! E ele *come*! [ezequiel.festa; *mel@76,4x1.3; ~abelha@86,48; fx brilhos ezequiel; limpa; a:DOCE COMO MEL] Era *doce* como mel. [cena jerusalem; =ezequiel@30.sopra:chifre; =povo@74x.85.susto; som trombeta .5; g:VIGIA DO POVO] E ele vira *vigia*: quem vê o perigo tem que *avisar*!"
+ },
+ {
+  "ref": "Ez 4",
+  "peso": 1,
+  "fundo": "aldeia",
+  "etiqueta": "Ezequiel 4",
+  "roteiro": "[=ezequiel@24.martela; =tijolo@52,8x1.4; =povo@84,-16x.75.confuso; v:MAQUETE DE TIJOLO] Ezequiel desenha Jerusalém num *tijolo* e faz uma *maquete* da cidade cercada! [-tijolo; ezequiel@44.dorme; limpa; !:390 DIAS!] Depois deita de um lado... por *trezentos e noventa* dias! [ezequiel!.dorme; som boing; limpa; a:MAIS 40!] E mais *quarenta* do outro! [povo.susto; ezequiel.sentatriste; limpa; g:UM RECADO SEM FALAR] Pro povo, era um *aviso* de Deus."
+ },
+ {
+  "ref": "Ez 11",
+  "peso": 2,
+  "fundo": "aldeia",
+  "etiqueta": "Ezequiel 11",
+  "roteiro": "[=homem@34.serio; *coracao_pedra@66,38x1.4; v:CORAÇÃO DE PEDRA] Imagina um coração de *pedra*: duro, frio, não sente nada. [coracao_pedra.treme; homem.susto; som baque .7; limpa; a:DEUS FAZ A TROCA] Deus promete fazer uma *troca*: [-coracao_pedra; *coracao@66,38x1.6; fx brilhos coracao; som brilho; homem.festa; limpa; g:CORAÇÃO DE CARNE] tira o de pedra, põe um coração de *carne*... [fx vento; ~pomba@36,36; fx coracoes; b:E UM ESPÍRITO NOVO] e um espírito *novo* dentro do povo!"
+ },
+ {
+  "ref": "Ez 34",
+  "peso": 3,
+  "fundo": "campo",
+  "etiqueta": "Ezequiel 34",
+  "roteiro": "[=rico@24.come; =ovelha2@52.triste; =ovelha!@76,-10.triste; v:SÓ CUIDAM DE SI] Tem pastor que só cuida de *si mesmo*, e a ovelha passa fome. [-rico<; <pastor1@22.cajado; fx luz; lista:BUSCO A PERDIDA/CURO A MACHUCADA/DOU FORÇA PRA FRACA] Então Deus diz: *eu mesmo* vou cuidar delas! [item+; >cordeiro@92,14] Busco a *perdida*, [item+; ovelha2.feliz] cuido da *machucada*, [item+; ovelha.feliz; fx coracoes] dou força pra *fraca*... [pastor1.festa; limpa; g:EU SOU O PASTOR] eu vou ser o *pastor* delas."
+ },
+ {
+  "ref": "Ez 37",
+  "peso": 3,
+  "fundo": "campo_seco",
+  "etiqueta": "Ezequiel 37",
+  "roteiro": "[=ossos@28,-10x1.1; =ossos#2!@58,14x1.2; =ossos#3@80,-20; <ezequiel@12x.9; v:VALE DE OSSOS] Um vale cheio de ossos *secos*. Será que podem *viver*? [ezequiel.fala; ossos.treme; ossos#2.treme; ossos#3.treme; fx treme; limpa; !:CLEC CLEC!] Ezequiel fala, e eles começam a se *juntar*! [-ossos; -ossos#2; -ossos#3; _soldados@60x.95.dorme; limpa; a:MÚSCULO... PELE...] Vem músculo, vem *pele*... [fx -treme; fx vento; som vento .7; soldados.festa; ezequiel.susto; limpa; g:DE PÉ!] aí vem o *sopro*, e um exército inteiro fica de *pé*!"
+ },
+ {
+  "ref": "Ez 47",
+  "peso": 2,
+  "fundo": "templo",
+  "etiqueta": "Ezequiel 47",
+  "roteiro": "[=ezequiel@50; =porta@78,-10; =ondas_faixa@50,30x.8; v:ÁGUA NO TEMPLO] Um fiozinho de *água* sai do templo... [ondas_faixa@50x1.5; limpa; a:NO TORNOZELO] bate no *tornozelo*, [ondas_faixa@50x2.6; ezequiel.susto; som riacho .5; limpa; b:NO JOELHO!] no *joelho*, [cena rio; =ezequiel@30.susto; fx ondas; limpa; !:VIROU RIO!] na cintura... e vira um *rio* que ninguém atravessa! [*arvore_fruto@70,-20x1.1; *arvore_fruto#2@92,-34x.9; ~peixe@52,66; ezequiel.festa; limpa; g:ONDE PASSA, TEM VIDA] Onde ele passa tudo *vive*: árvore, fruta, peixe!"
+ },
+ {
+  "ref": "Dn 1",
+  "peso": 2,
+  "fundo": "palacio_babilonia",
+  "etiqueta": "Daniel 1",
+  "roteiro": "[=daniel@22.cruza; =tres_jovens@80,-10x.8; =mesa_farta@52,14x1.1; v:A COMIDA DO REI] Daniel pode comer a comida do *rei*. E ele? Não *quer*! [daniel.fala; fala daniel:Só verdura e água!; limpa; a:TESTE DE 10 DIAS] Faz um teste: *dez dias* só com verdura e água! [-mesa_farta; daniel.festa; tres_jovens.festa; fx brilhos; limpa; !:MAIS FORTES!] E ficam os *mais* saudáveis de todos! [>nabuco@52,-20.susto; limpa; g:10X MAIS SÁBIOS] Pro rei, eles são *dez vezes* mais sábios!"
+ },
+ {
+  "ref": "Dn 2",
+  "peso": 3,
+  "fundo": "palacio_babilonia",
+  "etiqueta": "Daniel 2",
+  "roteiro": "[=nabuco@24.confuso; =daniel@80.fala; *interroga@42,36; v:UM SONHO ESTRANHO] O rei sonha, e só *Daniel* sabe explicar: [cena campo; =estatua@50x1.4; som magia .5; a:CABEÇA DE OURO; b:PÉS DE BARRO] uma *estátua* gigante, cabeça de *ouro*, pés de barro. [<pedra@40,10x1.6; som baque; fx treme; fx poeira; estatua.treme; limpa; !:CRÁS!] Vem uma *pedra*, acerta os pés... [-estatua; -pedra; *monte@50,-10x1.6; som trovao .5; limpa; g:NUNCA ACABA] cai tudo! E a pedra enche a *terra*: é o reino de Deus, que *nunca* acaba!"
+ },
+ {
+  "ref": "Dn 3",
+  "peso": 3,
+  "fundo": "babilonia",
+  "etiqueta": "Daniel 3",
+  "roteiro": "[=idolo@78,-10x1.7; =povo@24x.8.adora; =tres_jovens@54,8x.85.cruza; v:TODOS DE JOELHOS] Tocou a música, *todo mundo* se curva pra estátua... menos *três*! [-povo<; <nabuco@18.bravo; fala nabuco:Pra fornalha!; tres_jovens.medo; limpa; a:7X MAIS QUENTE] O rei manda esquentar a fornalha *sete vezes* mais! [cena fornalha; =tres_jovens@38; _anjo@80; fx luz; limpa; !:SÃO QUATRO?!] Jogam três... e lá dentro tem *quatro*, passeando! [cena babilonia; =tres_jovens@40.festa; =nabuco@82.susto; fx confete; g:NEM CHEIRO DE FUMAÇA] E eles saem sem *nem* cheiro de fumaça!"
+ },
+ {
+  "ref": "Dn 5",
+  "peso": 2,
+  "fundo": "palacio_babilonia",
+  "etiqueta": "Daniel 5",
+  "roteiro": "[=belsazar@22.festa:copo; =babilonios@76x.85.festa; fx confete; v:FESTA PRA MIL] Uma festa pra *mil* convidados, com as taças roubadas do *templo*! [limpa; ~mao_escreve@68,42; belsazar.susto; babilonios.medo; som magia .7; !:UMA MÃO?!] De repente, uma *mão* aparece e escreve na parede! [*escrita@42,35x.85; belsazar.medo; limpa] O rei treme tanto que o *joelho* bate! [-babilonios; -mao_escreve; >daniel@82.aponta; *balanca@52,6x1.2; g:PESADO, E FALTOU] Daniel lê: você foi *pesado* na balança... e faltou."
+ },
+ {
+  "ref": "Dn 6",
+  "peso": 3,
+  "fundo": "casa",
+  "etiqueta": "Daniel 6",
+  "roteiro": "[=daniel@27.ora; =soldado@80.bravo; v:PROIBIDO ORAR!] Proibiram *orar*. E Daniel? Abre a janela e ora, [soldado.susto; fx luz daniel; limpa; lista:DE MANHÃ/DE TARDE/DE NOITE; item+; item+; item+] *três vezes* por dia, como sempre! [cena caverna; =daniel@42.medo; =leao@14x.95; =leoa!@86,-6x.95; limpa; !:RAAAWR!; a:COVA DOS LEÕES] Vai parar na *cova* dos leões... [_anjo@64,-34; leao.dorme; leoa.dorme; daniel.feliz; fx brilhos; limpa; b:BOCA FECHADA] mas um anjo *fecha* a boca deles! [cena manha; <dario@30.corre; =daniel@66.festa; fx luz; g:NEM UM ARRANHÃO!] De manhã, o *rei* corre pra ver: nem um arranhão!"
+ },
+ {
+  "ref": "Os 2",
+  "peso": 2,
+  "fundo": "aldeia",
+  "etiqueta": "Oseias 2",
+  "roteiro": "[=oseias@28.triste; =gomer@60; v:ELA FOI EMBORA] A esposa de Oseias *abandona* ele. [gomer@120; oseias.chora; limpa; a:IGUALZINHO AO POVO] E Deus diz: foi isso que o meu *povo* fez comigo. [cena deserto; =gomer@66.triste; <oseias@36.fala; fx coracoes; limpa; b:VOU FALAR AO CORAÇÃO] E o que Deus faz? Vai *atrás*, e fala ao coração! [gomer.feliz; oseias.oferece:anel; *flor_verm@16,8x1.3; *flor@86,10x1.3; limpa; g:PRA SEMPRE!] Eu caso com você pra *sempre*, com amor e *fidelidade*."
+ },
+ {
+  "ref": "Os 11",
+  "peso": 2,
+  "fundo": "campo",
+  "etiqueta": "Oseias 11",
+  "roteiro": "[=papai@34.oferece:pao; =menino@58; fx coracoes; v:APRENDENDO A ANDAR] Sabe o pai que ensina o filho a *andar*? [papai.fala; menino.anda; limpa; a:ISRAEL, MEU FILHO] Deus fez assim com *Israel*. [menino@118; papai.triste; limpa; b:ELE SÓ SE AFASTAVA] Mas, quanto mais ele *chamava*, mais o filho ia embora. [*coracao@66,38x1.5; papai.cima; fx luz; limpa; g:COMO VOU TE DEIXAR?] E mesmo assim: como eu vou te *abandonar*? O meu coração se *comove*!"
+ },
+ {
+  "ref": "Am 5",
+  "peso": 2,
+  "fundo": "templo",
+  "etiqueta": "Amós 5",
+  "roteiro": "[=cantores@32.toca; =musico@72.sopra; fx notas; v:MUITA MÚSICA...] Muita festa, muita *música* no templo... [>amos@90.bravo; cantores.susto; musico.susto; fx -notas; som baque .6; limpa; !:PARA!; a:TIRA ESSE BARULHO!] e Deus diz: *para*! Tira esse barulho! [cena aldeia; =pobre@36.triste; =rico@70.cruza; b:E O POBRE?] Porque, lá fora, o *pobre* era pisado. [cena rio; =pobre@34.festa; =amos@66.cima; fx ondas; g:JUSTIÇA COMO UM RIO] Eu quero a *justiça* correndo, como um rio que nunca *seca*!"
+ },
+ {
+  "ref": "Am 7",
+  "peso": 2,
+  "fundo": "jerusalem",
+  "etiqueta": "Amós 7",
+  "roteiro": "[=amos@24; =muro_torto@62x1.3; ~prumo@62,34; v:TÁ TORTO!] Um *prumo* mostra se a parede está reta. Deus mede o povo: tudo *torto*! [-muro_torto; -prumo; >sacerdote@70.bravo; fala sacerdote:Vai embora daqui!; limpa; a:CALA A BOCA!] O sacerdote manda Amós ir *embora*. [amos.cruza; limpa; b:EU NEM ERA PROFETA] E ele: eu nem era *profeta*! [cena campo; =amos@34.cajado; =boi@64; =sicomoro@88,-30x.9; fx luz amos; g:DEUS ME CHAMOU] Eu cuidava de *boi*, e Deus me chamou!"
+ },
+ {
+  "ref": "Jn 1",
+  "peso": 3,
+  "fundo": "praia",
+  "etiqueta": "Jonas 1",
+  "roteiro": "[=jonas@30; =placa@56,-10x1.1; v:VAI PRA NÍNIVE!] Deus manda Jonas pra *Nínive*. E ele? Foge pro lado *contrário*! [cena tempestade; =barco@50,20x1.5; =marinheiro/barco.0.medo; =jonas/barco.1.dorme; fx chuva; fx raio; som trovao .7; a:ELE DORMINDO?!] Vem uma *tempestade*, e ele... dormindo! [jonas.fala; fala jonas:Me joguem no mar!; limpa; b:A CULPA É MINHA] Me joguem no *mar*! [cena fundo_mar; ^jonas@36,-60.susto; fx bolhas; ~baleia!@74,50x1.4; som bolhas; som ondas .7; !:GLUP!; g:UM PEIXE ENORME] Tchibum! E um *peixe* enorme engole o Jonas."
+ },
+ {
+  "ref": "Jn 2",
+  "peso": 3,
+  "fundo": "trevas",
+  "etiqueta": "Jonas 2",
+  "roteiro": "[=jonas@50.medo; fx bolhas; ~peixinhos@22,40; v:NA BARRIGA DO PEIXE] *Três* dias e três noites na barriga de um *peixe*! [jonas.tampa; *alga@50,20x.8; limpa; a:ALGA NA CABEÇA] Escuro, alga enrolada na *cabeça*... [jonas.ora; fx luz; limpa; b:ELE ORA] e Jonas faz o quê? *Ora*! [cena praia; ~baleia!@78,58x1.3; ^jonas@36.susto; fx poeira jonas; som boing; !:PTU!; g:TERRA FIRME!] E o peixe *cospe* ele na praia!"
+ },
+ {
+  "ref": "Jn 4",
+  "peso": 2,
+  "fundo": "campo_seco",
+  "etiqueta": "Jonas 4",
+  "roteiro": "[=jonas@34.bravo; v:JONAS EMBURRADO] Deus *perdoa* Nínive, e Jonas... fica bravo! [_arvore2@66x1.3; jonas@52.feliz; som brilho; limpa; a:UMA SOMBRINHA] Nasce uma *planta* e faz sombra pra ele. Delícia! [<lagarta@56,18x1.2; -arvore2; *toco@66; jonas.bravo; som pop; limpa; !:ACABOU!] Vem uma *lagarta*... e acabou! [cena jerusalem; =jonas@22.pensa; =multidao@66x.85; g:120 MIL PESSOAS] E Deus: você tem pena da *planta*, e eu não teria de *cento e vinte mil* pessoas?"
+ },
+ {
+  "ref": "Mq 6",
+  "peso": 2,
+  "fundo": "jerusalem",
+  "etiqueta": "Miqueias 6",
+  "roteiro": "[=homem@30.confuso; >carneiro@60; >carneiro#2@80,-12; >carneiro#3@92,14; v:O QUE DEUS QUER?] O que eu levo pra *Deus*? Mil carneiros? Um rio de *azeite*? [-carneiro>; -carneiro#2>; -carneiro#3>; >miqueias@72.fala; limpa; !:NADA DISSO!] Miqueias diz que é mais *simples*: [homem.pensa; lista:FAZER O QUE É JUSTO/AMAR A BONDADE/ANDAR HUMILDE COM DEUS; item+] fazer o que é *justo*, [item+; fx coracoes] amar a *bondade*, [item+; homem.ora; miqueias.festa; fx luz] e andar *humilde* com o seu Deus."
+ },
+ {
+  "ref": "Hc 3",
+  "peso": 3,
+  "fundo": "campo_seco",
+  "etiqueta": "Habacuque 3",
+  "roteiro": "[=habacuque@50.triste; =figueira_seca@18,-14x1.1; =cerca@82,-6; v:SEM FIGO, SEM UVA] A figueira não deu *nada*. Sem uva, sem azeitona... [habacuque.pensa; b:CURRAL VAZIO] nem uma *ovelha* no curral! [habacuque.louvor; fx notas; som harpa .6; limpa; !:MESMO ASSIM!; a:EU VOU ME ALEGRAR] E ele? *Mesmo assim*, canta! [cena montes; =rocha@56x1.2; =habacuque/rocha.festa; <corca@20; fx luz; g:PÉ DE CORÇA!] O Senhor é a minha *força*: me faz andar no alto, com pé de *corça*!"
+ },
+ {
+  "ref": "Sf 3",
+  "peso": 2,
+  "fundo": "jerusalem",
+  "etiqueta": "Sofonias 3",
+  "roteiro": "[=povo@50.medo; v:NÃO TENHA MEDO!] Um povo com medo ouve o recado: *não* tenha medo! [fx luz; povo.susto; limpa; a:DEUS NO MEIO DE VOCÊS] O Senhor está no *meio* de vocês, forte pra salvar. [fx notas; povo.confuso; som coro .6; limpa; !:DEUS CANTA?!] E sabe o que ele faz? *Canta*! [povo.festa; fx confete; limpa; g:CANTA DE ALEGRIA!] Deus canta de *alegria* por causa do povo dele!"
+ },
+ {
+  "ref": "Ag 1",
+  "peso": 2,
+  "fundo": "aldeia",
+  "etiqueta": "Ageu 1",
+  "roteiro": "[=casa2@20,-14; =templo_ruina@66,-18x1.1; v:A SUA CASA: LINDA; b:A DE DEUS: RUÍNA] A casa de *vocês* está linda. E a casa de *Deus*? Caída! [>ageu@86,8.fala; <homem@44,18.oferece:saco; *moeda@53,62; *moeda#2@50,68x.8; limpa; a:SACO FURADO!] Ageu avisa: vocês plantam muito, colhem *pouco*, e o dinheiro cai num saco *furado*! [cena obras; =construtores@50.martela; som baque .4; g:MÃOS À OBRA!] Aí todo mundo *constrói*, [construtores.festa; fx luz; limpa; y:EU ESTOU COM VOCÊS] e Deus diz: eu *estou* com vocês!"
+ },
+ {
+  "ref": "Zc 3",
+  "peso": 2,
+  "fundo": "templo",
+  "etiqueta": "Zacarias 3",
+  "roteiro": "[=pobre@50.triste; =anjo@22; v:ROUPA IMUNDA] O sacerdote *Josué* está com a roupa imunda, e alguém está *acusando* ele. [anjo.aponta; fala anjo:Tirem essa roupa!; limpa; a:TIREM ESSA ROUPA!] Só que a ordem é outra: *tirem* essa roupa suja! [-pobre; *sacerdote@50.festa; fx brilhos sacerdote; som brilho; limpa; g:ROUPA DE FESTA!] Coloquem roupa *limpa*, de festa! [fx coracoes; b:TIREI A SUA CULPA] E ele ouve: eu tirei a sua *culpa*."
+ },
+ {
+  "ref": "Zc 4",
+  "peso": 2,
+  "fundo": "noite",
+  "etiqueta": "Zacarias 4",
+  "roteiro": "[=candelabro@50x1.3; =oliveira@16,-10; =oliveira#2!@84,-10; fx brilhos candelabro; v:SETE LÂMPADAS] Zacarias vê um *candelabro* de ouro, com sete lâmpadas e duas *oliveiras*. [cena montes; =zorobabel@18.pensa; =monte@72,-20x1.1; a:NÃO É NA FORÇA] E o recado pra quem *constrói*: não é na força, nem na *violência*... [fx vento; fx luz; ~pomba@36,38; limpa; g:É PELO MEU ESPÍRITO] é pelo meu *Espírito*! [monte@72,300; zorobabel.festa; fx treme; som baque; limpa; !:VIROU PLANÍCIE!] E aquele *monte* na frente? Vai virar planície!"
+ },
+ {
+  "ref": "Zc 9",
+  "peso": 2,
+  "fundo": "jerusalem",
+  "etiqueta": "Zacarias 9",
+  "roteiro": "[=povo@26x.85.festa; v:SEU REI ESTÁ VINDO!] Olha, o seu *rei* está chegando! Num cavalo de *guerra*? [povo.confuso; *interroga@62,34; limpa; b:CAVALO DE GUERRA?] Não... [-interroga; >jumento!@66,6; >jesus/jumento.acena; povo.festa; fx folhas; limpa; a:NUM JUMENTINHO!] num *jumentinho*! [fx confete; limpa; g:500 ANOS ANTES!] Zacarias escreveu isso uns *quinhentos* anos antes. E foi *assim* que Jesus entrou em Jerusalém!"
+ },
+ {
+  "ref": "Mt 2",
+  "peso": 3,
+  "fundo": "belem",
+  "etiqueta": "Mateus 2",
+  "roteiro": "[<mago1@20; <mago2@36,-14; <camelo@62,-20x.85; *estrela_belem@74,22; v:SEGUINDO A ESTRELA] Uns *sábios* viajam de muito longe, seguindo uma *estrela*! [cena palacio; =herodes@50.medo; fala herodes:Outro rei?!; limpa; a:HERODES FICA AGITADO] O rei Herodes se *assusta*: outro rei?! [cena casa; =maria@74; =jesus_menino@60,14x.7; =mago1@16.joelho; =mago2@30,-14.joelho; =mago3@42,8.joelho; fx brilhos; b:OURO, INCENSO E MIRRA] Eles se ajoelham pro *menino* e dão ouro, *incenso* e mirra. [mago1.dorme; mago2.dorme; mago3.dorme; fx estrelas; limpa; g:POR OUTRO CAMINHO] E, avisados num sonho, voltam por *outro* caminho!"
+ },
+ {
+  "ref": "Mt 7",
+  "peso": 3,
+  "fundo": "campo",
+  "etiqueta": "Mateus 7",
+  "roteiro": "[=construtor@22.martela; =rocha@66,12x1.2; =casa/rocha; v:CASA NA ROCHA] Dois homens, duas *casas*. Um constrói na *rocha*... [cena praia; =homem@26.martela; =casa3@66,-6; a:CASA NA AREIA] o outro, na *areia*. [cena tempestade*; =casa3@66,-6; =homem@26.susto; fx chuva; fx vento; fx raio; som trovao .7; limpa; !:TEMPESTADE!] Aí vem a *chuva*, o rio, o vento... [-casa3; fx poeira; som baque .9; homem.caido; limpa; !:CAIU!] e a da areia *cai*! [cena campo; =rocha@66,12x1.2; =casa/rocha; =construtor@22.festa; g:OUVIR E FAZER] Quem ouve e *faz* o que Jesus diz é como a casa na rocha."
+ },
+ {
+  "ref": "Mt 14",
+  "peso": 3,
+  "fundo": "tempestade",
+  "etiqueta": "Mateus 14",
+  "roteiro": "[=barco@78,-6x1.1; =andre/barco.0.medo; =joao/barco.1.medo; <jesus@16; fx vento; v:ANDANDO NA ÁGUA?!] De madrugada, um *barco* no meio das ondas, e Jesus vem andando... em cima da *água*! [_pedro@42; fala pedro:Me manda ir até aí!; limpa; a:PEDRO FOI!] Pedro pede pra ir. E ele *anda*! [pedro.susto; pedro@42,56; fx ondas; som ondas .7; limpa; !:OLHOU PRO VENTO!] Mas olha pro vento, fica com medo... e *afunda*! [jesus@30.oferece; pedro@44,8.feliz; fx -vento; limpa; g:JESUS SEGUROU] Na hora, Jesus *segura* a mão dele."
+ },
+ {
+  "ref": "Mt 19",
+  "peso": 2,
+  "fundo": "aldeia",
+  "etiqueta": "Mateus 19",
+  "roteiro": "[=jesus@50.abencoa; <criancas@22x.85.festa; >discipulos@82x.8.bravo; v:DEIXEM VIR!] Os discípulos queriam barrar as *crianças*. E Jesus: *deixem* vir! [cena mercado; =jesus@30.fala; >rico@68; *moedas@86,12; a:O JOVEM RICO] Aí um jovem *rico* pergunta: o que me falta? [rico.triste; limpa; b:VENDA, DÊ, E VENHA] Venda tudo, dê aos pobres, e me *siga*! [rico@120; >camelo@76x.9; *anel@44,60; limpa; g:CAMELO NA AGULHA?!] Ele vai embora triste... era mais fácil um *camelo* passar numa agulha!"
+ },
+ {
+  "ref": "Mt 21",
+  "peso": 3,
+  "fundo": "jerusalem",
+  "etiqueta": "Mateus 21",
+  "roteiro": "[<jumento@40; <jesus/jumento.acena; =povo@80x.85.festa; fx folhas; v:HOSANA!] Jesus entra em Jerusalém num *jumentinho*, e o povo joga capas e ramos: *hosana*! [cena templo; =jesus@30.empurra+bravo; =mesa@62,10; =moedas@62,-44; =pomba@80,40; som baque .8; fx poeira; a:VIROU AS MESAS!] No templo, ele *vira* as mesas dos vendedores! [jesus.fala; -mesa; limpa; b:CASA DE ORAÇÃO] Aqui é casa de *oração*! [<bartimeu@58.festa; >criancas@84x.8.festa; fx coracoes; limpa; g:E CUROU ALI MESMO] E ali mesmo ele *cura* os cegos, e as crianças cantam."
+ },
+ {
+  "ref": "Mt 26",
+  "peso": 3,
+  "fundo": "sala",
+  "etiqueta": "Mateus 26",
+  "roteiro": "[=mesa@50,18x1.4; =jesus@50,-10.oferece:pao; =pedro@22,-6; =joao@36,-14; =andre@64,-14; =tome@80,-6; v:A ÚLTIMA CEIA] Na última *ceia*, Jesus parte o pão: isto é o meu *corpo*. [pedro.fala; fala pedro:Eu nunca vou te negar!; limpa; a:PEDRO PROMETE] Pedro jura que *nunca* vai negar ele. [cena noite; =oliveira@86,-30x1.2; =jesus@26.ora; =pedro@62.dorme; =joao@80,-16.dorme; limpa; b:SEJA COMO TU QUERES] No jardim, Jesus ora, *angustiado*, e os amigos dormem. [cena belem; =pedro@46.chora; =galo@78x1.3; som pop; !:COCORICÓ!; g:3 VEZES] E, antes do galo cantar, Pedro nega ele *três* vezes."
+ },
+ {
+  "ref": "Mt 27",
+  "peso": 3,
+  "fundo": "calvario",
+  "etiqueta": "Mateus 27",
+  "roteiro": "[v:ESCURO AO MEIO-DIA] Meio-dia, [fx noite; som trovao .5] e a terra fica *escura*, por três horas. [fx -noite; fx treme; fx raio; som trovao .8; limpa; a:A TERRA TREMEU] Jesus dá um grito e *morre*. A terra treme... [cena templo; =cortina_azul@36,-580x1.2; =cortina_azul#2@64,-580x1.2; fx treme; cortina_azul@12; cortina_azul#2@88; fx luz; limpa; b:O VÉU RASGOU] e o véu do templo *rasga* de cima até embaixo! [cena calvario; =centuriao@50.susto; fala centuriao:Era o Filho de Deus!; g:ELE ERA O FILHO DE DEUS] E o soldado diz: ele era mesmo o *Filho de Deus*!"
+ },
+ {
+  "ref": "Mt 28",
+  "peso": 3,
+  "fundo": "manha",
+  "etiqueta": "Mateus 28",
+  "roteiro": "[=tumulo@66; <madalena@22.triste; <mulher@36,-12.triste; v:DOMINGO CEDINHO] Domingo bem *cedo*, as mulheres vão ver o túmulo... [fx treme; tumulo.abre; _anjo@84; som baque .8; madalena.susto; mulher.susto; limpa; !:TREMEU!; a:A PEDRA ROLOU] e a terra *treme*! Um anjo rola a pedra e diz: ele não está aqui! [fala anjo:Ele ressuscitou!; fx luz; madalena.festa; mulher.festa; limpa; g:ELE VIVE!] Ele *ressuscitou*! [cena montes; =jesus_vivo@22.abencoa; =discipulos@68x.9; b:ESTOU COM VOCÊS] E depois Jesus promete: eu estou com vocês *todos* os dias!"
+ },
+ {
+  "ref": "Mc 2",
+  "peso": 3,
+  "fundo": "casa",
+  "etiqueta": "Marcos 2",
+  "roteiro": "[=multidao@50,-14x.9; =jesus@20; v:NÃO CABE MAIS NINGUÉM] A casa está tão *cheia* que não passa nem na porta. [cena telhado; =homem@24.martela; =homem2@44,-10.martela; som baque .5; fx poeira; a:PELO TELHADO!] Quatro amigos abrem um *buraco* no telhado! [cena casa; =jesus@24.susto; =povo@84,-14x.8.susto; ^esteira@54,8; ^paralitico/esteira; som vupt; limpa; !:DESCE!] E *descem* o amigo na esteira, bem na frente de Jesus! [jesus.fala; -esteira; paralitico@54.pula; povo.festa; fx confete; limpa; g:LEVANTOU E ANDOU!] Ele *perdoa* e diz: levanta! E o homem sai *andando*!"
+ },
+ {
+  "ref": "Mc 4",
+  "peso": 3,
+  "fundo": "campo",
+  "etiqueta": "Marcos 4",
+  "roteiro": "[<semeador@24.anda:semente; ~passaro@40,50; v:SAIU PRA SEMEAR] O semeador joga a *semente*. No caminho, o *passarinho* come. [=pedra@44,10x1.2; *broto@44,-30x1; limpa; a:NA PEDRA, SECA] Na *pedra*, seca. [*cacto@60; *broto#2@60,14; limpa; b:NO ESPINHO, SUFOCA] No *espinho*, sufoca. [*trigo@76,6x1.2; *trigo#2@88,-8x1.2; fx brilhos trigo; limpa; g:TERRA BOA: 100X!] E em terra *boa*... dá até cem vezes mais! [cena tempestade; =barco@50,20x1.5; =jesus/barco.1.dorme; =pedro/barco.0.susto; fx chuva; fx raio; limpa; y:E NA TEMPESTADE?] E, no mesmo dia, numa *tempestade*, Jesus dormia no barco!"
+ },
+ {
+  "ref": "Mc 6",
+  "peso": 3,
+  "fundo": "campo",
+  "etiqueta": "Marcos 6",
+  "roteiro": "[=multidao@70,-10x.85; =jesus@14; v:5 MIL COM FOME] *Cinco mil* homens com fome, no meio do nada. [_menino@33,22.oferece:cesto; limpa; a:5 PÃES, 2 PEIXES] E só cinco *pães* e dois peixes! [jesus.oferece:pao; fx luz; limpa; b:ELE AGRADECE] Jesus olha pro céu, *agradece*, parte o pão... [multidao.festa; *cesto@30,30; *cesto#2@50,36; *cesto#3@70,30; *peixe@84,62x.8; fx confete; limpa; g:SOBROU!; !:12 CESTOS!] e todo mundo come, até não *aguentar* mais! E ainda sobram *doze* cestos!"
+ },
+ {
+  "ref": "Mc 16",
+  "peso": 3,
+  "fundo": "manha",
+  "etiqueta": "Marcos 16",
+  "roteiro": "[<madalena@13; <mulher@29,-12; =tumulo@76; v:QUEM TIRA A PEDRA?] As mulheres vão pro *túmulo* preocupadas: quem vai tirar aquela pedra *enorme*? [tumulo.abre; madalena.susto; mulher.susto; som baque .6; limpa; !:JÁ ABRIU!] Chegam lá... e ela já está *aberta*! [_anjo@51,14x.95; fala anjo:Ele não está aqui!; fx luz; limpa; a:ELE RESSUSCITOU!] Ele *ressuscitou*! Vão contar pros discípulos... [madalena.corre; anjo.fala; limpa; g:E PRO PEDRO!] e pro *Pedro*. Aquele, que tinha negado ele!"
+ },
+ {
+  "ref": "Lc 1",
+  "peso": 3,
+  "fundo": "casa",
+  "etiqueta": "Lucas 1",
+  "roteiro": "[=maria@34.susto; ^anjo@70; fx luz; v:O ANJO GABRIEL] O anjo *Gabriel* aparece pra Maria: não tenha *medo*! [fala anjo:O nome dele será Jesus!; maria.confuso; limpa; a:UM BEBÊ?!] Você vai ter um *filho*, o Filho do Altíssimo! Como, se eu nem casei? [maria.ora; fx brilhos maria; limpa; g:NADA É IMPOSSÍVEL] Pra Deus, *nada* é impossível. [cena aldeia; =isabel@62.festa; <maria@36.festa; fx coracoes; b:O BEBÊ PULOU!] E, quando ela visita Isabel, o bebê *pula* na barriga!"
+ },
+ {
+  "ref": "Lc 2",
+  "peso": 3,
+  "fundo": "estabulo",
+  "etiqueta": "Lucas 2",
+  "roteiro": "[=maria@34.feliz; =jose_nt@68; =berco@50,10; =bebe/berco; =boi@88,-16x.8; =jumento@12,-16x.8; v:SEM LUGAR PRA ELES] Sem lugar na hospedaria, Jesus nasce, e o berço é uma *manjedoura*. [cena noite; =pastores@34.medo; =ovelha@80; ^anjo@66,-110.voa; fx luz; limpa; a:NÃO TENHAM MEDO!] Lá no campo, um *anjo* aparece pros pastores: nasceu o *Salvador*! [*anjos@50,-250x.8; -anjo; pastores.festa; fx estrelas; fx notas; limpa; y:GLÓRIA A DEUS!] E o céu se enche de anjos *cantando*! [cena estabulo; =berco@50,10; =bebe/berco; =maria@68; =pastores@24x.85.joelho; fx coracoes; g:FORAM CORRENDO!] Eles vão *correndo* e encontram o bebê."
+ },
+ {
+  "ref": "Lc 10",
+  "peso": 3,
+  "fundo": "estrada",
+  "etiqueta": "Lucas 10",
+  "roteiro": "[=viajante@50.caido; <sacerdote@14; v:MACHUCADO NA ESTRADA] Um homem *machucado*, caído na estrada. Passa um *sacerdote*... [sacerdote@120; <escriba@14; limpa; a:PASSOU DIRETO!] e vai embora! Passa um levita... *também*! [-escriba>; <samaritano@32.susto; <jumento@12,-20x.85; limpa; !:PAROU!; b:UM SAMARITANO!] Aí vem quem ninguém esperava: um *samaritano*. E ele para! [samaritano@38.oferece:jarro; viajante.senta; fx coracoes; limpa; g:CUIDOU E PAGOU TUDO] Cuida, *leva* no jumento, paga a hospedagem! Qual dos três foi o *próximo*?"
+ },
+ {
+  "ref": "Lc 15",
+  "peso": 3,
+  "fundo": "campo",
+  "etiqueta": "Lucas 15",
+  "roteiro": "[=pai@24.triste; =filho@52.fala; v:PEGOU TUDO E FOI] O filho pega a *herança*, [filho.anda:saco; filho@122] vai embora e gasta tudo. [cena campo_seco; =filho@40.triste; =porco@64; =porco#2@82,-12; limpa; a:COM FOME, COM OS PORCOS] Acaba cuidando de *porco*, com fome... [filho.pensa; b:VOU VOLTAR!] e resolve *voltar*! [cena estrada; =filho@74.triste; <pai@52.corre; !:O PAI CORREU!] Ele ainda estava *longe*, e o pai sai correndo e abraça! [cena festa; =pai@36.abraca; =filho@52.abracae; fx confete; fx notas; g:ESTAVA PERDIDO!] Festa! O meu filho estava *perdido*, e foi achado!"
+ },
+ {
+  "ref": "Lc 19",
+  "peso": 3,
+  "fundo": "aldeia",
+  "etiqueta": "Lucas 19",
+  "roteiro": "[=sicomoro@66; =zaqueu/sicomoro.acena; =multidao@28x.75; v:EM CIMA DA ÁRVORE!] Zaqueu, rico e *baixinho*, sobe numa *árvore* só pra ver Jesus! [-multidao<; <jesus@34.cima; fala jesus:Desce daí, Zaqueu!; zaqueu.susto; limpa; !:EU?!; a:HOJE, NA SUA CASA] Jesus olha pra cima: *desce*! Hoje eu vou na sua *casa*! [cena casa; =mesa@50,18; =jesus@28; =zaqueu@72.oferece:saco; *moedas@50,-40; limpa; g:METADE PROS POBRES!; b:E DEVOLVO 4X] E ele muda na *hora*: dou *metade* pros pobres, e devolvo quatro vezes o que peguei!"
+ },
+ {
+  "ref": "Jo 3",
+  "peso": 3,
+  "fundo": "casa_noite",
+  "etiqueta": "João 3",
+  "roteiro": "[=jesus@70; <nicodemos@30.cochicha; =lampada@50,8; v:VISITA DE NOITE] Nicodemos, um mestre, vai falar com Jesus de *noite*. [jesus.fala; nicodemos.confuso; *interroga@30,38x.8; limpa; a:NASCER DE NOVO?] Você precisa nascer de *novo*. *Voltar* pra barriga da mãe?! [-interroga; fx vento; limpa; b:COMO O VENTO] É como o *vento*: você ouve, mas não vê de onde vem. [*coracao@50,36x1.3; fx coracoes; nicodemos.feliz; limpa; g:DEUS AMOU O MUNDO] Deus *amou* tanto o mundo que deu o seu *Filho*."
+ },
+ {
+  "ref": "Jo 4",
+  "peso": 3,
+  "fundo": "campo_seco",
+  "etiqueta": "João 4",
+  "roteiro": "[=poco@50; =jesus@24.cansado; >samaritana@76.anda:jarro; v:ME DÁ ÁGUA?] No calor do meio-dia, Jesus pede *água* pra uma samaritana. [samaritana.susto; fala samaritana:Você, falando comigo?; limpa; a:ELES NEM SE FALAVAM] Judeu e samaritano nem se *falavam*! [jesus.fala; ~gota@50,40x1.3; fx brilhos; limpa; g:ÁGUA VIVA!] E ele: eu tenho uma *água* que mata a sede pra *sempre*. [cena aldeia; =samaritana@28.corre; =povo@70.susto; fala samaritana:Venham ver!; b:LARGOU O JARRO!] Ela larga o *jarro* e corre: *venham* ver!"
+ },
+ {
+  "ref": "Jo 9",
+  "peso": 2,
+  "fundo": "aldeia",
+  "etiqueta": "João 9",
+  "roteiro": "[=bartimeu@56.triste; =jesus@30; v:CEGO DE NASCENÇA] Um homem *cego* desde que nasceu. E Jesus? Faz *lama* com saliva... [jesus@42.lava; *lama@50,24x.5; som pop; limpa; !:LAMA NO OLHO?!] e passa nos *olhos* dele! [cena rio; =bartimeu@50.lava; fx ondas; a:VAI LAVAR!] Vai lá e *lava*. [bartimeu.festa; fx brilhos bartimeu; fx luz; som brilho; limpa; g:EU VEJO!] E ele volta *enxergando*! [cena templo; =bartimeu@30.fala; =anciaos@74x.88.bravo; b:EU ERA CEGO, E VEJO] Os líderes brigam, e ele só diz: eu era *cego*, e agora eu *vejo*!"
+ },
+ {
+  "ref": "Jo 11",
+  "peso": 3,
+  "fundo": "cemiterio",
+  "etiqueta": "João 11",
+  "roteiro": "[=tumulo@70; =marta@20.chora; =maria@34,-12.chora; >jesus@50; v:4 DIAS DEPOIS] Lázaro *morreu* há quatro dias. Jesus chega... [jesus.chora; limpa; a:JESUS CHOROU] e *chora*. [jesus.fala; tumulo.abre; som baque .7; marta.susto; limpa; !:TIREM A PEDRA!] Aí ele manda tirar a *pedra*: Lázaro, vem pra *fora*! [_lazaro@72,12.festa; fx luz; marta.festa; maria.festa; som brilho; limpa; g:ELE SAIU!] E o morto *sai* andando! [b:A RESSURREIÇÃO E A VIDA] Eu sou a *ressurreição* e a vida, disse Jesus."
+ },
+ {
+  "ref": "Jo 13",
+  "peso": 2,
+  "fundo": "sala",
+  "etiqueta": "João 13",
+  "roteiro": "[=pedro@60.senta; =joao@78,-12; =bacia@46,10; =jesus@30.lava; v:LAVANDO PÉS?!] Quem lavava os *pés* era o empregado da casa. E quem se abaixa com a bacia? *Jesus*! [pedro.susto; fala pedro:Os meus, não!; limpa; a:PEDRO NÃO QUER] Pedro não *deixa*! [jesus.fala; pedro.pensa; limpa; b:SE EU NÃO LAVAR...] Se eu não lavar, você não tem *parte* comigo. [pedro.festa; fala pedro:Então a cabeça também!; joao.festa; fx bolhas; limpa; g:FAÇAM IGUAL!] E ele: eu dei o *exemplo*. Façam *igual*!"
+ },
+ {
+  "ref": "Jo 20",
+  "peso": 3,
+  "fundo": "jardim",
+  "etiqueta": "João 20",
+  "roteiro": "[=madalena@34.chora; =tumulo@78,-20; tumulo.abre; <jesus_vivo@60; v:POR QUE VOCÊ CHORA?] Maria Madalena *chora*, e acha que está falando com o *jardineiro*... [fala jesus_vivo:Maria!; madalena.susto; fx luz; limpa; !:É ELE!] até ele dizer o *nome* dela! [cena sala; =discipulos@26x.85.feliz; =tome@56.cruza; limpa; a:TOMÉ SÓ ACREDITA VENDO] Já Tomé diz: só acredito *vendo*! [_jesus_vivo@80.mostra; tome.susto; fx luz; limpa; b:OITO DIAS DEPOIS...] Oito dias depois, Jesus *aparece*: põe o dedo aqui! [tome.joelho; fala tome:Senhor meu, e Deus meu!; g:MEU SENHOR E MEU DEUS] E Tomé: meu *Senhor* e meu Deus!"
+ },
+ {
+  "ref": "Jo 21",
+  "peso": 2,
+  "fundo": "praia",
+  "etiqueta": "João 21",
+  "roteiro": "[=barquinho@66,30x1.3; =pedro/barquinho.0.triste; =joao/barquinho.1.triste; <jesus_vivo@18; v:NENHUM PEIXE] A noite toda pescando, e *nada*. Da praia, alguém grita: joga do *outro* lado! [*rede_cheia@50,22; ~peixe@40,60; ~peixe2@84,58; pedro.susto; joao.festa; som ondas .6; limpa; !:153 PEIXES!] *Cento e cinquenta e três* peixes! [cena praia; =jesus_vivo@28; =pedro@60; =fogueira@44,14; *peixe@44,66x.7; limpa; a:CAFÉ DA MANHÃ NA PRAIA] Jesus fez até o *café da manhã*! [fala jesus_vivo:Você me ama?; pedro.triste; limpa; b:3 VEZES] E pergunta pra Pedro, *três vezes*: você me ama? [pedro.festa; =ovelha@82; fx coracoes; g:CUIDE DAS OVELHAS] Então *cuida* das minhas ovelhas."
+ },
+ {
+  "ref": "At 2",
+  "peso": 3,
+  "fundo": "sala",
+  "etiqueta": "Atos 2",
+  "roteiro": "[=discipulos@50.ora; v:TODOS JUNTOS] Eles estavam *juntos*, esperando... [fx vento; som vento .8; discipulos.susto; limpa; !:VUUUSH!] quando vem um barulho de *vento* forte! [*chama@30,46x.7; *chama#2@44,43x.7; *chama#3@58,46x.7; *chama#4@71,44x.7; fx luz; limpa; a:LÍNGUAS DE FOGO] E línguas de *fogo* pousam em cada um! [cena jerusalem; =pedro@18.fala; =multidao@66x.88.susto; limpa; b:CADA UM NA SUA LÍNGUA] Todo mundo ouve no seu próprio *idioma*! [multidao.festa; fx confete; limpa; g:3 MIL NUM DIA!] E, num dia só, *três mil* pessoas são batizadas!"
+ },
+ {
+  "ref": "At 8",
+  "peso": 3,
+  "fundo": "deserto",
+  "etiqueta": "Atos 8",
+  "roteiro": "[=carruagem@66,-6; =etiope/carruagem.le; =cavalo@92,-6x.8; <filipe@14.corre; v:LENDO NA ESTRADA] Um *etíope* importante vai lendo Isaías na carruagem, e Filipe corre pra alcançar! [fala filipe:Você entende?; etiope.confuso; limpa; a:COMO VOU ENTENDER?] Você *entende* o que lê? Como, se ninguém me *explica*? [filipe@34.fala; fx luz; limpa; b:ELE FALA DE JESUS] Filipe sobe e fala de *Jesus*. [cena rio; =etiope@56.festa; =filipe@32.festa; fx ondas; fx bolhas; g:OLHA A ÁGUA!] Olha, *água*! O que me impede de ser batizado? *Nada*!"
+ },
+ {
+  "ref": "At 9",
+  "peso": 3,
+  "fundo": "deserto",
+  "etiqueta": "Atos 9",
+  "roteiro": "[<saulo@50.bravo; v:SAULO PERSEGUIA] *Saulo* caçava os cristãos, e ia pra Damasco prender mais gente. [fx luz; fx brilhos; saulo.caido; som trovao .8; limpa; !:CLARÃO!; a:POR QUE ME PERSEGUE?] De repente, uma *luz*! Ele cai: Saulo, por que você me *persegue*? [cena casa; =saulo@50.triste; <ananias@78.susto; limpa; b:3 DIAS SEM VER] Três dias *cego*, sem comer. [ananias@64.abencoa; saulo.festa; fx brilhos saulo; som brilho; limpa; g:IRMÃO SAULO!] Aí Ananias ora, ele volta a *ver*... e começa a pregar!"
+ },
+ {
+  "ref": "At 12",
+  "peso": 2,
+  "fundo": "prisao",
+  "etiqueta": "Atos 12",
+  "roteiro": "[=pedro@50,16.dorme; =soldado@20; =soldado#2!@82; =corrente@50,14; v:DORMINDO PRESO] Pedro, preso entre dois *guardas*... dorme! [_anjo@64,-20; fx luz; pedro.susto; soldado.dorme; soldado#2.dorme; -corrente; som tic .9; limpa; !:LEVANTA!] Um *anjo* acorda ele, as correntes caem, a porta abre *sozinha*! [cena casa_noite; =moca@40.susto; =porta@72,-8; limpa; a:TOC, TOC!; b:É O PEDRO!] Ele bate na casa dos amigos, e a menina *Rode* fica tão feliz... [moca.corre; moca@14; limpa; g:ESQUECEU DE ABRIR!] que sai correndo e *esquece* de abrir a porta!"
+ },
+ {
+  "ref": "At 16",
+  "peso": 3,
+  "fundo": "prisao",
+  "etiqueta": "Atos 16",
+  "roteiro": "[=paulo@36.louvor; =silas@62.louvor; fx notas; v:CANTANDO NA PRISÃO] Presos, machucados, meia-noite... e *cantando*! [fx treme; fx poeira; paulo.susto; silas.susto; som trovao .9; limpa; !:TERREMOTO!] De repente, um *terremoto*! As portas abrem, as correntes caem! [>carcereiro@86.medo; paulo.fala; fx -treme; fala paulo:Estamos todos aqui!; limpa; a:NINGUÉM FUGIU] O carcereiro se *desespera*... mas ninguém fugiu! [cena casa; =carcereiro@50.festa; =familia@78x.85.festa; =paulo@18.festa; fx coracoes; g:ELE E A FAMÍLIA!] E, naquela noite, ele e a *família* toda são batizados."
+ },
+ {
+  "ref": "At 27",
+  "peso": 2,
+  "fundo": "tempestade",
+  "etiqueta": "Atos 27",
+  "roteiro": "[=barco@50,20x1.5; =paulo/barco.0.fala; =marinheiro/barco.1.medo; fx chuva; fx raio; fx vento; som trovao .7; v:14 DIAS DE TEMPESTADE] *Catorze* dias de tempestade, sem ver sol nem *estrela*. [paulo.festa; marinheiro.confuso; limpa; a:CORAGEM!] E Paulo: *coragem*! Um anjo me disse que ninguém vai *morrer*! [cena praia; =marinheiro@28.festa; =paulo@50.festa; =soldado@74.festa; =barco@88,-60x.7; fx ondas; som baque; limpa; !:CRÁS!] O navio se *arrebenta*... [fx confete; g:276 SALVOS!] e os *duzentos e setenta e seis* chegam vivos na praia!"
+ },
+ {
+  "ref": "At 28",
+  "peso": 2,
+  "fundo": "praia",
+  "etiqueta": "Atos 28",
+  "roteiro": "[=paulo@40.pega; =fogueira@62,10; >serpente@84; v:UMA COBRA!] Na praia, Paulo pega lenha pro fogo, e uma *cobra* gruda na mão dele! [paulo.balanca; serpente@120; fx fogo fogueira; som vupt; limpa; !:NEM LIGOU!] Ele *sacode* no fogo, e nada acontece. [cena aldeia; =paulo@34.abencoa; =idoso@62.festa; fx brilhos idoso; limpa; a:E CURA O POVO] Depois *cura* os doentes da ilha. [cena roma; =paulo@34.fala; =povo@70x.9; g:CHEGOU EM ROMA!] E, preso em *Roma*, continua falando de Jesus, sem ninguém impedir!"
+ },
+ {
+  "ref": "Rm 8",
+  "peso": 3,
+  "fundo": "campo",
+  "etiqueta": "Romanos 8",
+  "roteiro": "[=homem@50.pensa; *interroga@50,37x.9; v:QUEM NOS SEPARA?] O que consegue *separar* a gente do amor de Deus? [-interroga; lista:MORTE?/VIDA?/ANJOS?/O FUTURO?/O FUNDO DO MAR?] A *morte*? A vida? Um anjo? O *futuro*? O lugar mais alto? O mais *fundo*? [homem.cima; limpa; !:NADA!] *Nada*! [*coracao@50,34x1.8; fx coracoes; fx luz; homem.festa; limpa; g:NADA NOS SEPARA] Nada, em toda a criação, separa a gente do *amor* de Deus!"
+ },
+ {
+  "ref": "Rm 12",
+  "peso": 2,
+  "fundo": "oficina",
+  "etiqueta": "Romanos 12",
+  "roteiro": "[=barro@50x1.2; =homem@24; v:NÃO ENTRE NA FORMA] Paulo pede: não entre na *forma* deste mundo. [-barro; ~borboleta@56,42x1.6; fx brilhos; homem.susto; som brilho; limpa; a:TRANSFORMADO!] Deixe Deus *transformar* o seu jeito de pensar! [cena aldeia; =homem@30.festa; =mulher@50.festa; =homem2@72.chora; fx confete; limpa; b:RIR COM QUEM RI] Fique alegre com quem está *alegre*, [homem.triste; mulher.chora; fx -confete; limpa; b:CHORAR COM QUEM CHORA] chore com quem *chora*... [homem.oferece:pao; homem2.feliz; mulher.feliz; limpa; g:VENÇA O MAL COM O BEM] e vença o mal fazendo o *bem*!"
+ },
+ {
+  "ref": "1Co 9",
+  "peso": 2,
+  "fundo": "estadio",
+  "etiqueta": "1 Coríntios 9",
+  "roteiro": "[=corredores@40.corre; >atleta@76.corre; som povo .5; v:TODO MUNDO CORRE] Num *estádio*, todo mundo corre, mas só um ganha o *prêmio*. [corredores.cansado; atleta.festa; *louros@76,40; fx confete; limpa; a:COROA DE FOLHAS] A coroa deles era de *folha*: murchava! [cena campo; =paulo@34.fala; *coroa@66,8x1.6; fx brilhos coroa; limpa; g:ESSA NÃO MURCHA!] A nossa *não* murcha! [paulo.corre; b:CORRA PRA GANHAR] Por isso Paulo diz: *corra* de um jeito que você ganhe!"
+ },
+ {
+  "ref": "1Co 12",
+  "peso": 2,
+  "fundo": "papel",
+  "etiqueta": "1 Coríntios 12",
+  "roteiro": "[~mao@30,42x1.2; ~pe@70,50x1.2; v:O PÉ RECLAMOU] Imagina o *pé* dizendo: eu não sou mão, não sou do *corpo*! [~olho@30,58x1.1; ~orelha@70,34x1.1; limpa; a:SE TUDO FOSSE OLHO...] E se o corpo inteiro fosse *olho*? Como ia ouvir? [olho.fala; limpa; b:NÃO PRECISO DE VOCÊ?] O olho não pode dizer pra *mão*: não preciso de você! [cena campo; =povo@50.festa; fx coracoes; g:UM CORPO SÓ!] São *muitas* partes, e um corpo *só*!"
+ },
+ {
+  "ref": "1Co 13",
+  "peso": 3,
+  "fundo": "jardim",
+  "etiqueta": "1 Coríntios 13",
+  "roteiro": "[=musico@22.sopra; ~sino@70,40x1.2; som sino .7; v:SEM AMOR, É BARULHO] Se eu falar a língua dos *anjos*, mas não tiver amor, sou só *barulho*. [cena casa; =homem@32.abraca; =mulher@48.abracae; fx coracoes; lista:PACIENTE/BONDOSO/SEM INVEJA/SEM ORGULHO; item+] O amor é *paciente*, [item+] é bondoso, [item+] não tem *inveja*, [item+] não se acha. [cena jardim; *coracao@50,36x1.8; fx luz; fx coracoes; =familia@50.festa; g:O AMOR NUNCA ACABA] Tudo *sofre*, tudo crê, tudo espera. O amor *nunca* acaba!"
+ },
+ {
+  "ref": "1Co 15",
+  "peso": 3,
+  "fundo": "trevas",
+  "etiqueta": "1 Coríntios 15",
+  "roteiro": "[=tumulo@50; fx raio; v:E SE...?] E se Jesus *não* tivesse ressuscitado? Paulo diz: a nossa fé seria *inútil*! [cena manha; =tumulo@72; tumulo.abre; =jesus_vivo@36.festa; fx luz; limpa; a:MAS ELE VIVE!] Mas ele *ressuscitou*! E mais de *quinhentas* pessoas viram. [cena campo; =paulo@18.fala; *semente@40,10x2.6; limpa; b:COMO A SEMENTE] É como a semente: [*broto@60,8x2.6] entra na *terra*, [*trigo@82,4x1.7; paulo.mostra] e nasce outra coisa! [som trombeta .7; paulo.festa; fx brilhos; limpa; g:CADÊ A SUA VITÓRIA?; !:MORTE?] Ó *morte*, cadê a sua vitória?"
+ },
+ {
+  "ref": "2Co 4",
+  "peso": 2,
+  "fundo": "oficina",
+  "etiqueta": "2 Coríntios 4",
+  "roteiro": "[=vaso_barro@50x1.9; =mulher@20.confuso; v:VASO DE BARRO] Alguém guarda um *tesouro* num vaso de barro? [fx luz vaso_barro; fx brilhos vaso_barro; *moedas@50,-215x1.1; mulher.susto; som brilho; limpa; a:TESOURO ALI DENTRO!] Deus *guarda*! O vaso é a gente. [-vaso_barro; -moedas; -mulher<; _paulo@50.cansado; fx vento; limpa; b:APERTADO, NÃO ESMAGADO] Apertado, mas não *esmagado*. [paulo.caido; som baque .6; b:CAÍDO, NÃO DESTRUÍDO] Derrubado... mas não *destruído*! [paulo.pula; fx luz; limpa; g:NOVO A CADA DIA] Por fora, a gente gasta. Por dentro, fica *novo* a cada dia!"
+ },
+ {
+  "ref": "Gl 5",
+  "peso": 2,
+  "fundo": "jardim",
+  "etiqueta": "Gálatas 5",
+  "roteiro": "[=arvore_fruto@50,-14x1.5; =menina@22; v:O FRUTO DO ESPÍRITO] O Espírito dá *fruto*. Quer ver? [menina.festa; lista:AMOR/ALEGRIA/PAZ/PACIÊNCIA/BONDADE; item+] Amor, [item+] *alegria*, [item+] paz, [item+; item+] paciência, *bondade*... [limpa; lista:FIDELIDADE/MANSIDÃO/DOMÍNIO PRÓPRIO; item+; >menino@80.festa] *fidelidade*, [item+] mansidão [item+] e domínio *próprio*! [fx brilhos arvore_fruto; fx confete; limpa; g:CONTRA ISSO NÃO TEM LEI] E contra isso, diz Paulo, não tem *lei* nenhuma!"
+ },
+ {
+  "ref": "Ef 6",
+  "peso": 3,
+  "fundo": "batalha",
+  "etiqueta": "Efésios 6",
+  "roteiro": "[=homem@34; v:VISTA A ARMADURA!] Paulo olha um soldado e *imagina* a armadura de Deus: [*capacete@66,-150x1; som pop; a:CAPACETE: SALVAÇÃO] *capacete* da salvação, [*armadura@66,-40x1; som pop; limpa; b:COURAÇA: JUSTIÇA] *couraça* da justiça, [*escudo@88,10x1.1; som pop; limpa; g:ESCUDO: FÉ] escudo da *fé*, [*espada@48,10x1.2; som vupt; limpa; y:ESPADA: PALAVRA] e a *espada*, que é a palavra de Deus! [-homem; -capacete; -armadura; -escudo; -espada; *soldado@50.espada; fx brilhos soldado; limpa; !:PRONTO!; g:E ORE SEMPRE!] Pra ficar *firme*. E, em todo tempo, *orar*!"
+ },
+ {
+  "ref": "Fp 4",
+  "peso": 3,
+  "fundo": "prisao",
+  "etiqueta": "Filipenses 4",
+  "roteiro": "[=paulo@50.escreve; v:ESCRITO NA CADEIA] Adivinha de onde Paulo escreve? Da *cadeia*! [paulo.festa; fx confete; limpa; !:ALEGREM-SE!] E ele diz: *alegrem-se* sempre! [paulo.ora; limpa; a:NÃO FIQUE ANSIOSO] Não fiquem *ansiosos*: contem tudo pra Deus... [~pomba@72,38; fx luz; limpa; g:E A PAZ DE DEUS VEM] e a *paz* dele guarda o coração. [paulo.fala; limpa; y:COM FOME OU FARTO] Com fome ou de barriga *cheia*, tudo posso naquele que me dá *força*!"
+ },
+ {
+  "ref": "1Ts 5",
+  "peso": 2,
+  "fundo": "noite",
+  "etiqueta": "1 Tessalonicenses 5",
+  "roteiro": "[=ladrao@80.anda:saco; =homem@36.dorme; v:COMO LADRÃO À NOITE] O dia do Senhor vem *de surpresa*, como ladrão de noite. [-ladrao>; homem.susto; fx luz homem; limpa; a:FILHOS DA LUZ] Então fiquem *acordados*: vocês são filhos da *luz*! [cena manha; =homem@34.festa; lista:ALEGREM-SE SEMPRE/OREM SEM PARAR/AGRADEÇAM POR TUDO; item+] E tem três ordens curtinhas: *alegrem-se* sempre, [item+; homem.ora] *orem* sem parar, [item+; homem.louvor; fx coracoes] e *agradeçam* em tudo!"
+ },
+ {
+  "ref": "1Tm 4",
+  "peso": 2,
+  "fundo": "igreja",
+  "etiqueta": "1 Timóteo 4",
+  "roteiro": "[=timoteo@50.medo; =idoso@22.cruza; =idosa@80.cruza; v:MUITO NOVO?] Timóteo era *jovem*, e tinha gente mais velha na igreja... [timoteo.festa; idoso.feliz; idosa.feliz; fx luz timoteo; limpa; a:NINGUÉM TE DESPREZE] E Paulo: ninguém despreze você por ser *novo*! [lista:NO QUE FALA/NO QUE FAZ/NO AMOR/NA FÉ/NA PUREZA; item+] Seja *exemplo*: no que fala, [item+] no que faz, [item+] no *amor*, [item+; item+] na fé, na pureza. [cena estadio; =atleta@50.corre; g:TREINE!; b:PRA SER FIEL A DEUS] Exercício faz bem. *Treinar* a fé, mais ainda!"
+ },
+ {
+  "ref": "1Tm 6",
+  "peso": 2,
+  "fundo": "casa",
+  "etiqueta": "1 Timóteo 6",
+  "roteiro": "[^bebe@50,4x1.7; v:CHEGOU SEM NADA] A gente chega no mundo com o quê? *Nada*! [-bebe; _idoso@50.feliz; limpa; a:E VAI SEM NADA] E leva o quê? *Nada*! [-idoso; <rico@40.carrega:saco; ^moedas@70,6x1.4; limpa; b:AMOR AO DINHEIRO] O problema é o *amor* ao dinheiro: raiz de todo tipo de mal. [moedas.treme; rico.medo; som baque .6; limpa; !:CUIDADO!] Quem corre atrás dele se *machuca*. [rico.oferece:pao; >pobre@74.festa; -moedas; fx coracoes; limpa; g:RICO EM FAZER O BEM] Seja rico em fazer o *bem*!"
+ },
+ {
+  "ref": "2Tm 1",
+  "peso": 2,
+  "fundo": "casa",
+  "etiqueta": "2 Timóteo 1",
+  "roteiro": "[=loide@24; =eunice@48; =timoteo_menino@70; fx coracoes; v:AVÓ, MÃE E FILHO] A fé de Timóteo começou em *casa*: com a avó e a mãe. [cena prisao; =paulo_velho@50.escreve; limpa; a:CARTA DA PRISÃO] Agora Paulo, preso, escreve pra ele: [cena casa; =timoteo@36.le:carta; =fogueira@74,6; fx fogo fogueira; limpa; b:REACENDA O FOGO!] *reacenda* o dom de Deus! [timoteo.festa; limpa; lista:PODER/AMOR/EQUILÍBRIO] Deus não deu espírito de *medo*, [item+] mas de poder, [item+] de *amor* [item+] e de equilíbrio."
+ },
+ {
+  "ref": "2Tm 4",
+  "peso": 2,
+  "fundo": "prisao",
+  "etiqueta": "2 Timóteo 4",
+  "roteiro": "[=paulo_velho@50.escreve; v:A ÚLTIMA CARTA] A última *carta* de Paulo. Ele está preso, com *frio*, quase sozinho. [paulo_velho.fala; *manto@22,8; *rolo@78,4; limpa; a:TRAGA A MINHA CAPA] E pede: traz a minha *capa*... e os meus *livros*! [cena estadio; =paulo_velho@50.festa; fx confete; limpa; b:LUTEI, CORRI, GUARDEI] E faz a conta: *combati* o bom combate, terminei a *corrida*, guardei a *fé*. [^coroa@74,-20x1.3; fx luz; fx brilhos coroa; g:A COROA ESTÁ PRONTA] Agora a *coroa* me espera!"
+ },
+ {
+  "ref": "Fm 1",
+  "peso": 2,
+  "fundo": "roma",
+  "etiqueta": "Filemom 1",
+  "roteiro": "[=paulo@30.escreve; =onesimo@62.triste; v:O ESCRAVO QUE FUGIU] Onésimo *fugiu* do patrão. Aí conhece Paulo, na prisão, e vira *cristão*. [onesimo.anda:carta; limpa; a:VOLTE COM ESTA CARTA] Paulo manda ele de volta, com uma *carta*: [cena casa; =filemom@74.le:carta; =onesimo@38.medo; limpa; b:NÃO MAIS ESCRAVO] receba ele não como escravo... mas como *irmão*! [filemom@54.abracae; onesimo.abraca; fx coracoes; limpa; g:IRMÃO QUERIDO!; !:EU PAGO!] E, se ele te *deve* alguma coisa, põe na minha *conta*!"
+ },
+ {
+  "ref": "Hb 11",
+  "peso": 3,
+  "fundo": "papel",
+  "etiqueta": "Hebreus 11",
+  "roteiro": "[=noe@14.pensa; v:A FÉ É CERTEZA] *Fé* é ter certeza do que a gente ainda não *vê*. [noe.martela; *arca@18,-318x.42; som pop; limpa; a:NOÉ CONSTRUIU] *Noé* fez um barco sem ver a chuva. [_abraao@37.cima; *tenda@40,-318x.62; som pop; limpa; g:ABRAÃO SAIU] *Abraão* saiu sem saber pra onde. [_moises@60.cajadoalto; *coroa@66,-340x.8; som pop; limpa; b:MOISÉS LARGOU TUDO] *Moisés* largou o palácio. [_raabe@84.festa; *janela_corda@88,-318x.42; fx confete; limpa; y:A GALERIA DA FÉ] Raabe, *Davi*, Samuel... e a lista não acaba!"
+ },
+ {
+  "ref": "Hb 12",
+  "peso": 2,
+  "fundo": "estadio",
+  "etiqueta": "Hebreus 12",
+  "roteiro": "[<atleta@30.carrega:saco; =multidao@74,-60x.75.festa; som povo .6; v:LARGUE O PESO!] Imagina correr carregando *peso*. Não dá! *Larga*! [atleta.corre; atleta@44; *saco@14,14; !:ZUM!; limpa; a:OLHANDO PRA JESUS] Corra com paciência, de *olho* em Jesus. [multidao.festa; fx confete; limpa; b:A TORCIDA!] E olha a *torcida* em volta: uma nuvem de gente que já correu com *fé*! [cena montes; =homem@50.festa; fx luz; g:REINO QUE NÃO BALANÇA] E o prêmio é um *reino* que nada consegue balançar!"
+ },
+ {
+  "ref": "Tg 3",
+  "peso": 2,
+  "fundo": "campo",
+  "etiqueta": "Tiago 3",
+  "roteiro": "[=cavalo@50x1.35; =moco/cavalo; v:UM FREIO PEQUENO] Um freio *pequeno* vira um cavalo inteiro. [cena mar; =barco@50,20x1.5; =marinheiro/barco.0.festa; ~passaro@84,38; limpa; a:UM LEME PEQUENO] Um leme pequeno vira um *navio*. [cena floresta; *brasa@50,6x1.4; fx fogo; fx incendio; som fogo .9; limpa; !:PEGOU FOGO!] Uma *faísca*, e queima a floresta toda! [cena casa; ~boca@50,42x1.8; g:A LÍNGUA!; b:ABENÇOA E FERE] Assim é a *língua*: pequenininha, mas dela sai bênção... e sai *maldição*."
+ },
+ {
+  "ref": "1Pe 5",
+  "peso": 2,
+  "fundo": "campo",
+  "etiqueta": "1 Pedro 5",
+  "roteiro": "[=homem@36.sentatriste; *saco@36,-196x1.1; v:PESO DEMAIS] Está *carregando* preocupação demais? [homem.lanca; -saco>; som vupt; fx luz; limpa; a:JOGA PRA ELE!] *Joga* tudo em Deus... [*coracao@36,38x1.2; homem.festa; fx coracoes; limpa; g:ELE CUIDA DE VOCÊ] porque ele *cuida* de você! [cena noite; =homem@28.medo; >leao@74.bravo; som trovao .4; limpa; !:RAAAWR!; b:FIQUE ALERTA] E fica *esperto*: o inimigo ronda igual *leão*, procurando quem devorar. [homem.cruza; leao@120; fx luz homem; limpa; y:FIRME NA FÉ] Resista, *firme* na fé!"
+ },
+ {
+  "ref": "1Jo 4",
+  "peso": 3,
+  "fundo": "casa",
+  "etiqueta": "1 João 4",
+  "roteiro": "[*coracao@50,34x1.8; =joao_velho@50.fala; fx coracoes; v:DEUS É AMOR] João, já velhinho, resume em *três* palavras: Deus é *amor*. [joao_velho.cima; fx luz; limpa; a:ELE AMOU PRIMEIRO] A gente *ama* porque ele amou *primeiro*! [cena trevas; =homem@50.medo; limpa; b:E O MEDO?] E o *medo*? [cena manha; =homem@50.festa; fx luz; fx coracoes; limpa; g:O AMOR EXPULSA O MEDO] O amor de verdade *expulsa* o medo! [>homem2@72.abracae; homem@56.abraca; y:AME O SEU IRMÃO] E quem ama a Deus ama também o *irmão*."
+ },
+ {
+  "ref": "Ap 1",
+  "peso": 3,
+  "fundo": "praia",
+  "etiqueta": "Apocalipse 1",
+  "roteiro": "[=joao_velho@50.pensa; v:PRESO NUMA ILHA] João está *preso* numa ilha chamada Patmos. [joao_velho.susto; som trombeta .8; fx notas; limpa; !:TROMBETA!] Atrás dele, uma voz forte como *trombeta*! [cena ceu; =jesus_rei@50,-30; =candelabro@16,6x.75; =candelabro#2@84,6x.75; =joao_velho@26,16.adora; fx luz; limpa; a:ROSTO COMO O SOL] Ele se vira: é *Jesus*, com o rosto brilhando como o *sol*! [joao_velho.feliz; fala jesus_rei:Não tenha medo!; limpa; g:ESTOU VIVO PRA SEMPRE] Eu estive *morto*, mas agora estou vivo pra *sempre*!"
+ },
+ {
+  "ref": "Ap 3",
+  "peso": 2,
+  "fundo": "casa_noite",
+  "etiqueta": "Apocalipse 3",
+  "roteiro": "[=porta@60,-6x1.1; =mesa@22,14x.8; =homem@22,-14; v:TOC, TOC, TOC!; som baque .5] Tem alguém batendo na *porta*. [homem.susto; limpa; a:QUEM SERÁ?] É *Jesus*! E ele não arromba: ele *bate*. [homem@42.fala; b:SE ALGUÉM OUVIR...] Se alguém ouvir a minha voz e *abrir*... [porta.abre; _jesus@66,8.festa; fx luz; homem.festa; limpa; g:EU ENTRO!] eu *entro*! [cena casa; =mesa_farta@50,18x1.2; =jesus@26.come; =homem@76.festa; fx coracoes; y:E JANTAMOS JUNTOS] E a gente janta *junto*!"
+ },
+ {
+  "ref": "Ap 5",
+  "peso": 3,
+  "fundo": "trono",
+  "etiqueta": "Apocalipse 5",
+  "roteiro": "[=joao_velho@20.chora; =livro_selado@50,-20x1.4; v:QUEM PODE ABRIR?] Um livro com *sete* selos, e ninguém pode *abrir*. João chora... [_anjo@80.aponta; joao_velho.susto; fala anjo:Não chore!; limpa; a:O LEÃO DE JUDÁ] Não *chore*! O *Leão* de Judá venceu! [-livro_selado; *cordeiro@50,-6x1.6; fx luz; som brilho; limpa; !:UM CORDEIRO?!] João olha, e quem está lá? Um *cordeiro*! [*anjos@50,-250x.9; joao_velho.louvor; fx notas; fx estrelas; limpa; g:DIGNO É O CORDEIRO!] E milhões de anjos *cantam*: digno é o Cordeiro!"
+ },
+ {
+  "ref": "Ap 12",
+  "peso": 2,
+  "fundo": "ceu",
+  "etiqueta": "Apocalipse 12",
+  "roteiro": "[=dragao@74; v:GUERRA NO CÉU] João vê uma *guerra* no céu: um dragão *enorme*... [<miguel@24.espada; som baque .8; limpa; a:MIGUEL E OS ANJOS] contra *Miguel* e os anjos dele! [dragao@78,190; fx treme; fx raio; som trovao .9; miguel.festa; limpa; !:CAIU!] O dragão *perde* e é jogado pra terra! [*anjos@68x.9.festa; fx confete; som trombeta .6; limpa; g:ELES VENCERAM!; b:PELO CORDEIRO] E uma voz grita: agora chegou a *salvação*! Eles venceram pelo sangue do *Cordeiro*."
+ },
+ {
+  "ref": "Ap 19",
+  "peso": 2,
+  "fundo": "ceu",
+  "etiqueta": "Apocalipse 19",
+  "roteiro": "[=multidao@50.festa; fx notas; som coro .6; v:ALELUIA!] Uma multidão canta, forte como *trovão*: aleluia! [cena festa; =noiva@50.festa; =mesa_farta@50,26x1.2; fx coracoes; limpa; a:A FESTA DO CASAMENTO] É o *casamento* do Cordeiro, e a noiva já está *pronta*. [cena ceu; <cavalo_branco@50x1.4; <jesus_rei/cavalo_branco; fx luz; som trombeta .7; limpa; g:FIEL E VERDADEIRO] Aí o céu abre: um *cavalo branco*, e quem monta se chama *Fiel* e Verdadeiro! [fx brilhos; limpa; y:REI DOS REIS] *Rei* dos reis e Senhor dos senhores!"
+ },
+ {
+  "ref": "Ap 21",
+  "peso": 3,
+  "fundo": "ceu",
+  "etiqueta": "Apocalipse 21",
+  "roteiro": "[=joao_velho@16.cima; fx luz; v:TUDO NOVO!] João vê um *novo* céu e uma nova *terra*. [cena nova_jerusalem; =joao_velho@16.susto; fx brilhos; limpa; a:RUA DE OURO] A cidade desce, com portas de *pérola* e rua de *ouro*! [=povo@62.chora; limpa; b:DEUS ENXUGA CADA LÁGRIMA] E Deus *enxuga* cada lágrima. [povo.festa; joao_velho.festa; fx confete; lista:SEM MORTE/SEM CHORO/SEM DOR; item+] Não tem mais *morte*, [item+] nem choro, [item+] nem *dor*. [fx coracoes; limpa; g:EU FAÇO NOVAS; b:TODAS AS COISAS] Eu faço *novas* todas as coisas!"
+ },
+ {
   "ref": "FINAL 1",
   "peso": 3,
   "fundo": "festa",
